@@ -138,3 +138,7 @@ footer a{color:var(--crimson);font-weight:600}
 /* Watch live school links */
 .watch-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .watch-links .btn{font-size:13px;padding:8px 12px;min-height:40px}
+
+/* Team rows are links to each school's ArbiterLive page */
+a.team{text-decoration:none;color:inherit}
+.team-go{margin-left:auto;flex:0 0 auto;font-size:12px;font-weight:700;color:var(--crimson);white-space:nowrap}
