@@ -47,7 +47,25 @@ function filterTeams(){
      status            "scheduled" (no score yet) or "final"
      away_score, home_score, winner ("away" | "home"), note
    Finals blocks: {type:"group", label, games:[...], note?}
-                  {type:"note", text}                     */
+                  {type:"note", text}
+   Team links: a team name in a game links to that school's ArbiterLive
+   Teams page, but only for the 15 Region 1 schools below (verified
+   Dec 8, 2026 via the KHSAA member directory). Opponents from outside
+   Region 1 have no verified ArbiterLive page, so they render as plain
+   text. St. Mary 20079 is directory-sourced, not visually confirmed. */
+var TEAM_LINKS = {
+  'Carlisle County': 3287, 'Fulton City': 8142, 'Fulton County': 8140,
+  'Hickman County': 9964, 'Community Christian': 29203,
+  'McCracken County': 42966, 'Paducah Tilghman': 17402, 'St. Mary': 20079,
+  'Ballard Memorial': 1147, 'Graves County': 8924, 'Mayfield': 14136,
+  'Calloway County': 2964, 'Christian Fellowship': 4262,
+  'Marshall County': 13948, 'Murray': 15520
+};
+function teamLink(name){
+  var id = TEAM_LINKS[name];
+  if(!id) return esc(name);
+  return '<a class="team-link" href="https://arbiterlive.com/Teams?entityId=' + id + '" target="_blank" rel="noopener">' + esc(name) + '</a>';
+}
 function esc(s){
   return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 }
@@ -75,7 +93,7 @@ function matchupHTML(g){
   var conn = (g.connector === 'vs') ? 'vs' : 'at';
   function teamHTML(t){
     var cls = (g.winner && g.winner === t.side) ? ' class="winner"' : '';
-    return '<span' + cls + '>' + esc(t.name) + '</span>';
+    return '<span' + cls + '>' + teamLink(t.name) + '</span>';
   }
   return teamHTML(first) + ' <span class="vs">' + conn + '</span> ' + teamHTML(second);
 }

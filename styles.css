@@ -142,3 +142,6 @@ footer a{color:var(--crimson);font-weight:600}
 /* Team rows are links to each school's ArbiterLive page */
 a.team{text-decoration:none;color:inherit}
 .team-go{margin-left:auto;flex:0 0 auto;font-size:12px;font-weight:700;color:var(--crimson);white-space:nowrap}
+
+/* Team names inside game rows link to that school's ArbiterLive page */
+.game a.team-link{color:inherit;text-decoration:underline;text-underline-offset:2px}

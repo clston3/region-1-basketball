@@ -11,7 +11,11 @@ static file server.
   links and footer are hardcoded here (they change rarely).
 - `styles.css` — all styling (crimson/black, light + dark mode).
 - `app.js` — Boys/Girls toggle, district chips, team search, and the
-  scores renderer. Loads `scores.json` on page load.
+  scores renderer. Loads `scores.json` on page load. Team names in game
+  rows link to that school's ArbiterLive Teams page for the 15 Region 1
+  schools (map `TEAM_LINKS` in app.js); opponents from outside Region 1
+  render as plain text. The team directory rows in `index.html` link the
+  same way.
 - `scores.json` — ALL time-sensitive data: today's slate, recent finals,
   the ledes, and the "updated as of" timestamp. This is the only file an
   hourly refresh job needs to rewrite.
