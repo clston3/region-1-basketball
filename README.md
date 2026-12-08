@@ -1,0 +1,75 @@
+# Region 1 Basketball — standalone website
+
+A self-contained static copy of the Region 1 Basketball hub. No server,
+no build step, no external requests at runtime (system font stacks only).
+Open `index.html` from any static host, or serve the folder with any
+static file server.
+
+## Files
+
+- `index.html` — page markup. Teams, rankings, spotlight, live-score
+  links and footer are hardcoded here (they change rarely).
+- `styles.css` — all styling (crimson/black, light + dark mode).
+- `app.js` — Boys/Girls toggle, district chips, team search, and the
+  scores renderer. Loads `scores.json` on page load.
+- `scores.json` — ALL time-sensitive data: today's slate, recent finals,
+  the ledes, and the "updated as of" timestamp. This is the only file an
+  hourly refresh job needs to rewrite.
+
+## Updating scores (for the hourly job)
+
+Rewrite `scores.json` only — never touch the markup. Keep this schema:
+
+```json
+{
+  "updated_as_of": "Tuesday, December 8, 2026, 1:48 AM CT",
+  "today_label": "Tuesday, December 8, 2026",
+  "today_lede": "Tuesday, December 8, 2026 — slate via the Kentucky High School Sports scoreboard. Times are Central.",
+  "today": {
+    "boys":  [ {"away","home","connector","time","status"} ... ],
+    "girls": [ ... ]
+  },
+  "finals_lede": "Monday, December 7, ... — Region 1 results via ...",
+  "finals": [ blocks ... ]
+}
+```
+
+Game object fields:
+
+- `away`, `home` — team names (away = visitor, home = host).
+- `connector` — `"at"` renders "Away at Home" (away listed first,
+  score away–home); `"vs"` renders finals winner-first (score
+  winner–loser) and scheduled games home-first. Use `"vs"` only when
+  the source lists the teams that way (neutral-site / Hoopfest
+  style games).
+- `time` — e.g. `"7:30 PM"` or `"TBA"` (shown in the time chip).
+- `status` — `"scheduled"` (no score yet) or `"final"`.
+- Finals only: `away_score`, `home_score`, `winner` (`"away"` or
+  `"home"` — the winner's name renders in crimson), `note` (short
+  recap line, plain text).
+
+Finals blocks, in display order:
+
+- `{"type":"group","label":"Boys — Final · Monday, Dec. 7","games":[...]}`
+  — a date-label row followed by game cards. A group may also carry a
+  `"note"` rendered as a paragraph under its games.
+- `{"type":"note","text":"..."}` — a standalone note paragraph
+  (e.g. "Still awaiting a reported score…").
+
+## Standing corrections — do not reintroduce scoreboard errors
+
+- **McCracken County Dec 5 played Charleston, 3:30 PM, at Vienna.**
+  The scoreboard lists this as "McCracken County at South Laurel" or
+  "TBA" — both are wrong. Never put South Laurel back for Dec 5.
+- Dec 4 Hoopfest opponents are TBA on the scoreboard; the verified
+  matchups are McCracken vs Huntsville (AL) and Marshall vs McCallie
+  (TN). Keep those instead of "TBA".
+
+## Known issues carried over from the artifact (not fixed here)
+
+- The Mustangs Spotlight still describes Dec 4 games as "Tonight"
+  (10:00 PM vs Huntsville, girls vs Henderson County) even though
+  both are already finals. Refresh the spotlight text in `index.html`
+  before publishing.
+- The footer still says "This page doesn't update itself." Remove or
+  reword that sentence once the hourly `scores.json` update is live.

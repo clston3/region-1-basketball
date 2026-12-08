@@ -1,0 +1,429 @@
+{
+  "finals": [
+    {
+      "games": [
+        {
+          "away": "University Heights",
+          "away_score": 58,
+          "connector": "at",
+          "home": "Murray",
+          "home_score": 84,
+          "note": "Tigers roll at home in Murray",
+          "winner": "home"
+        },
+        {
+          "away": "Ballard Memorial",
+          "away_score": 54,
+          "connector": "at",
+          "home": "St. Mary",
+          "home_score": 79,
+          "note": "Vikings win at home in Paducah",
+          "winner": "home"
+        }
+      ],
+      "label": "Boys — Final · Monday, Dec. 7",
+      "type": "group"
+    },
+    {
+      "games": [
+        {
+          "away": "Ballard Memorial",
+          "away_score": 47,
+          "connector": "at",
+          "home": "St. Mary",
+          "home_score": 56,
+          "note": "Lady Vikings win at home in Paducah",
+          "winner": "home"
+        },
+        {
+          "away": "Carlisle County",
+          "away_score": 48,
+          "connector": "at",
+          "home": "Mayfield",
+          "home_score": 38,
+          "note": "Lady Comets win on the road at Mayfield",
+          "winner": "away"
+        }
+      ],
+      "label": "Girls — Final · Monday, Dec. 7",
+      "type": "group"
+    },
+    {
+      "text": "Still awaiting a reported score from Monday, Dec. 7: Girls — Vienna/Goreville (IL) at Paducah Tilghman (6:00 PM).",
+      "type": "note"
+    },
+    {
+      "games": [],
+      "label": "Sunday, Dec. 6",
+      "note": "No Region 1 games were played on Sunday, Dec. 6 — no finals and no scheduled games on the scoreboard.",
+      "type": "group"
+    },
+    {
+      "games": [
+        {
+          "away": "North Hardin",
+          "away_score": 86,
+          "connector": "at",
+          "home": "St. Mary",
+          "home_score": 83,
+          "note": "Trojans edge the Vikings in a close one in Paducah",
+          "winner": "away"
+        },
+        {
+          "away": "Crittenden County",
+          "away_score": 34,
+          "connector": "at",
+          "home": "Mayfield",
+          "home_score": 82,
+          "note": "Cardinals run away from the Rockets at home",
+          "winner": "home"
+        },
+        {
+          "away": "Lake County (TN)",
+          "away_score": 76,
+          "connector": "at",
+          "home": "Fulton County",
+          "home_score": 99,
+          "note": "Pilots pour it on at home in Hickman",
+          "winner": "home"
+        },
+        {
+          "away": "Graves County",
+          "away_score": 67,
+          "connector": "at",
+          "home": "Bullitt Central",
+          "home_score": 60,
+          "note": "Eagles win on the road in Shepherdsville",
+          "winner": "away"
+        }
+      ],
+      "label": "Boys — Final · Saturday, Dec. 5",
+      "type": "group"
+    },
+    {
+      "games": [
+        {
+          "away": "Carlisle County",
+          "away_score": 39,
+          "connector": "vs",
+          "home": "Marshall County",
+          "home_score": 66,
+          "note": "Lady Marshals pull away in Benton",
+          "winner": "home"
+        },
+        {
+          "away": "Lyon County",
+          "away_score": 64,
+          "connector": "at",
+          "home": "Calloway County",
+          "home_score": 66,
+          "note": "Lady Lakers hold off Lyon County in Murray",
+          "winner": "home"
+        },
+        {
+          "away": "McCracken County",
+          "away_score": 56,
+          "connector": "at",
+          "home": "Daviess County",
+          "home_score": 40,
+          "note": "Lady Mustangs win on the road in Owensboro to move to 3–0",
+          "winner": "away"
+        },
+        {
+          "away": "Lake County (TN)",
+          "away_score": 55,
+          "connector": "at",
+          "home": "Fulton County",
+          "home_score": 30,
+          "note": "Lady Falcons handle the Lady Pilots in Hickman",
+          "winner": "away"
+        }
+      ],
+      "label": "Girls — Final · Saturday, Dec. 5",
+      "type": "group"
+    },
+    {
+      "games": [
+        {
+          "away": "Triad",
+          "connector": "at",
+          "home": "Murray",
+          "note": "Tigers host Triad at home · score not reported yet",
+          "status": "scheduled",
+          "time": "2:15 PM"
+        },
+        {
+          "away": "Charleston",
+          "connector": "vs",
+          "home": "McCracken County",
+          "note": "Mustangs take on Charleston at Vienna · score not reported yet",
+          "status": "scheduled",
+          "time": "3:30 PM"
+        },
+        {
+          "away": "Dyer County (TN)",
+          "connector": "at",
+          "home": "Calloway County",
+          "note": "Lakers host a Tennessee border matchup in Murray · score not reported yet",
+          "status": "scheduled",
+          "time": "5:30 PM"
+        },
+        {
+          "away": "Clarksville (TN)",
+          "connector": "at",
+          "home": "Marshall County",
+          "note": "Marshals at home in Benton · score not reported yet",
+          "status": "scheduled",
+          "time": "7:30 PM"
+        },
+        {
+          "away": "McLean County",
+          "connector": "at",
+          "home": "Christian Fellowship",
+          "note": "Eagles host the Cougars in Benton · tip time TBA · score not reported yet",
+          "status": "scheduled",
+          "time": "TBA"
+        }
+      ],
+      "label": "Boys — Saturday, Dec. 5 · No score reported yet",
+      "type": "group"
+    },
+    {
+      "games": [
+        {
+          "away": "Opponent TBA",
+          "connector": "at",
+          "home": "Murray",
+          "note": "Lady Tigers at home in Murray · opponent to be announced · score not reported yet",
+          "status": "scheduled",
+          "time": "1:30 PM"
+        }
+      ],
+      "label": "Girls — Saturday, Dec. 5 · No score reported yet",
+      "type": "group"
+    },
+    {
+      "games": [
+        {
+          "away": "Fulton City",
+          "away_score": 20,
+          "connector": "vs",
+          "home": "Ballard Memorial",
+          "home_score": 77,
+          "note": "Bombers roll in Barlow",
+          "winner": "home"
+        },
+        {
+          "away": "Mayfield",
+          "away_score": 64,
+          "connector": "at",
+          "home": "Fulton County",
+          "home_score": 40,
+          "note": "Cardinals handle the Pilots on the road in Hickman",
+          "winner": "away"
+        },
+        {
+          "away": "Livingston Central",
+          "away_score": 64,
+          "connector": "at",
+          "home": "Christian Fellowship",
+          "home_score": 49,
+          "note": "Cardinals top the Eagles in Benton",
+          "winner": "away"
+        },
+        {
+          "away": "McCallie (TN)",
+          "away_score": 55,
+          "connector": "vs",
+          "home": "Marshall County",
+          "home_score": 44,
+          "note": "Marshals fall to the Tennessee visitors at the Hoopfest in Benton",
+          "winner": "away"
+        },
+        {
+          "away": "Huntsville (AL)",
+          "away_score": 68,
+          "connector": "vs",
+          "home": "McCracken County",
+          "home_score": 62,
+          "note": "Mustangs come up short in the 10:00 PM Hoopfest game at Marshall County",
+          "winner": "away"
+        }
+      ],
+      "label": "Boys — Final · Friday, Dec. 4",
+      "type": "group"
+    },
+    {
+      "games": [
+        {
+          "away": "Fulton City",
+          "away_score": 16,
+          "connector": "vs",
+          "home": "Ballard Memorial",
+          "home_score": 60,
+          "note": "Lady Bombers cruise in Barlow",
+          "winner": "home"
+        },
+        {
+          "away": "Mayfield",
+          "away_score": 59,
+          "connector": "at",
+          "home": "Fulton County",
+          "home_score": 19,
+          "note": "Lady Cardinals win big on the road in Hickman",
+          "winner": "away"
+        },
+        {
+          "away": "McCracken County",
+          "away_score": 41,
+          "connector": "vs",
+          "home": "Henderson County",
+          "home_score": 40,
+          "note": "Lady Mustangs survive a one-point thriller in Paducah",
+          "winner": "away"
+        },
+        {
+          "away": "Union City (TN)",
+          "away_score": 42,
+          "connector": "vs",
+          "home": "Calloway County",
+          "home_score": 64,
+          "note": "Lady Lakers handle the Tennessee visitors in Murray",
+          "winner": "home"
+        },
+        {
+          "away": "Livingston Central",
+          "away_score": 70,
+          "connector": "at",
+          "home": "Christian Fellowship",
+          "home_score": 28,
+          "note": "Lady Cardinals roll past the Eagles in Benton",
+          "winner": "away"
+        },
+        {
+          "away": "Crittenden County",
+          "away_score": 52,
+          "connector": "vs",
+          "home": "Murray",
+          "home_score": 47,
+          "note": "Lady Rockets edge the Lady Tigers",
+          "winner": "away"
+        }
+      ],
+      "label": "Girls — Final · Friday, Dec. 4",
+      "type": "group"
+    },
+    {
+      "text": "Score not reported yet for this Dec. 4 game: Boys — Union City (TN) at Calloway County (7:30 PM).",
+      "type": "note"
+    }
+  ],
+  "finals_lede": "Monday, December 7, Saturday, December 5 and Friday, December 4, 2026 — Region 1 results via the Kentucky High School Sports scoreboard. A few Saturday games still have no score reported — they're listed below the finals.",
+  "today": {
+    "boys": [
+      {
+        "away": "Graves County",
+        "connector": "at",
+        "home": "Calloway County",
+        "status": "scheduled",
+        "time": "7:30 PM"
+      },
+      {
+        "away": "Marshall County",
+        "connector": "at",
+        "home": "Carlisle County",
+        "status": "scheduled",
+        "time": "7:30 PM"
+      },
+      {
+        "away": "Murray",
+        "connector": "at",
+        "home": "Fulton City",
+        "status": "scheduled",
+        "time": "7:30 PM"
+      },
+      {
+        "away": "TBA",
+        "connector": "at",
+        "home": "Fulton County",
+        "status": "scheduled",
+        "time": "7:30 PM"
+      },
+      {
+        "away": "Christian Fellowship",
+        "connector": "at",
+        "home": "Hickman County",
+        "status": "scheduled",
+        "time": "7:30 PM"
+      },
+      {
+        "away": "Community Christian",
+        "connector": "at",
+        "home": "McCracken County",
+        "status": "scheduled",
+        "time": "7:30 PM"
+      }
+    ],
+    "girls": [
+      {
+        "away": "Graves County",
+        "connector": "at",
+        "home": "Calloway County",
+        "status": "scheduled",
+        "time": "6:00 PM"
+      },
+      {
+        "away": "Murray",
+        "connector": "at",
+        "home": "Fulton City",
+        "status": "scheduled",
+        "time": "6:00 PM"
+      },
+      {
+        "away": "TBA",
+        "connector": "at",
+        "home": "Fulton County",
+        "status": "scheduled",
+        "time": "6:00 PM"
+      },
+      {
+        "away": "Christian Fellowship",
+        "connector": "at",
+        "home": "Hickman County",
+        "status": "scheduled",
+        "time": "6:00 PM"
+      },
+      {
+        "away": "Community Christian",
+        "connector": "at",
+        "home": "McCracken County",
+        "status": "scheduled",
+        "time": "6:00 PM"
+      },
+      {
+        "away": "TBA",
+        "connector": "at",
+        "home": "Paducah Tilghman",
+        "status": "scheduled",
+        "time": "5:30 PM"
+      },
+      {
+        "away": "Marshall County",
+        "connector": "at",
+        "home": "Todd County Central",
+        "status": "scheduled",
+        "time": "7:30 PM"
+      },
+      {
+        "away": "Mayfield",
+        "connector": "at",
+        "home": "Trigg County",
+        "status": "scheduled",
+        "time": "7:30 PM"
+      }
+    ]
+  },
+  "today_label": "Tuesday, December 8, 2026",
+  "today_lede": "Tuesday, December 8, 2026 — slate via the Kentucky High School Sports scoreboard. Times are Central.",
+  "updated_as_of": "Tuesday, December 8, 2026, 1:48 AM CT"
+}

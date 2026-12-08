@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Region 1 Basketball — Kentucky</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <p class="kicker">KHSAA · Western Kentucky</p>
+    <h1>Region 1<br><span>Basketball</span></h1>
+    <p class="sub">Every team, every district — plus tonight's games, the latest finals, and the fastest places to check live scores on your phone.</p>
+    <div class="hero-meta">
+      <span>15 teams</span><span>4 districts</span><span>Boys + Girls</span><span>2026–27 season</span>
+    </div>
+  </header>
+
+  <nav class="quick" aria-label="Quick links">
+    <div class="quick-row">
+      <a class="btn primary" href="https://kyhssports.com/?date=2026-12-01" target="_blank" rel="noopener">● Live Scoreboard</a>
+      <a class="btn" href="#tonight">Tonight</a>
+      <a class="btn" href="#teams">All Teams</a>
+      <a class="btn" href="#rankings">Rankings</a>
+      <a class="btn" href="https://www.maxpreps.com/ky/kentucky/basketball/scores/?date=12/4/2026" target="_blank" rel="noopener">MaxPreps ↗</a>
+    </div>
+  </nav>
+
+  <!-- TONIGHT -->
+  <section id="tonight">
+    <h2>Today in <span class="accent">Region 1</span></h2>
+    <p class="lede" id="tonight-lede">Tuesday, December 8, 2026 — slate via the Kentucky High School Sports scoreboard. Times are Central.</p>
+    <p class="updated" id="updated-pill">Updated as of Tuesday, December 8, 2026, 1:48 AM CT</p>
+
+    <div id="today-games"></div>
+    <noscript><p class="note">Scores need JavaScript enabled — use the live scoreboards below.</p></noscript>
+
+  </section>
+
+  <!-- LATEST FINALS -->
+  <section id="finals">
+    <h2>Latest <span class="accent">Finals</span></h2>
+    <p class="lede" id="finals-lede">Monday, December 7, Saturday, December 5 and Friday, December 4, 2026 — Region 1 results via the Kentucky High School Sports scoreboard. A few Saturday games still have no score reported — they're listed below the finals.</p>
+
+    <div id="finals-content"></div>
+    <noscript><p class="note">Finals need JavaScript enabled — use the live scoreboards below.</p></noscript>
+  </section>
+
+  <!-- CHECK SCORES -->
+  <section id="scores">
+    <h2>Check scores <span class="accent">live</span></h2>
+    <p class="lede">Bookmark these two — they update while games are being played. This page is your hub; these are the live boards.</p>
+    <div class="sources">
+      <a class="source" href="https://kyhssports.com/?date=2026-12-01" target="_blank" rel="noopener"><b>KYHS Sports Scoreboard</b><p>Every Kentucky score, schedule and standing — updated live during games. Free, no account.</p><span class="go">Open live board →</span></a>
+      <a class="source" href="https://www.maxpreps.com/ky/basketball/scores/?date=12/5/2026&mobile=1" target="_blank" rel="noopener"><b>MaxPreps — Kentucky</b><p>Boys scores and schedules statewide. Use the date picker there to jump to any night.</p><span class="go">Open MaxPreps →</span></a>
+      <a class="source" href="https://www.maxpreps.com/ky/basketball/girls/scores/?date=12%2F3%2F2026" target="_blank" rel="noopener"><b>MaxPreps — Girls</b><p>Girls scores and schedules statewide, with district standings for every Region 1 district.</p><span class="go">Open girls board →</span></a>
+      <a class="source" href="https://khsaa.org/01-12-26-initial-rpi-rankings-released-for-basketball/" target="_blank" rel="noopener"><b>KHSAA / Riherds</b><p>Official RPI rankings and the KHSAA scoreboard source that feeds the other boards.</p><span class="go">Open KHSAA →</span></a>
+    </div>
+  </section>
+
+  <!-- MUSTANGS SPOTLIGHT -->
+  <section>
+    <div class="spotlight">
+      <h3>Mustangs <span>Spotlight</span> — McCracken County</h3>
+      <p style="margin:6px 0 0;font-size:14px;color:var(--muted)">Preseason No. 1 in Region 1 for both boys and girls in the Courier Journal coaches poll (92 boys coaches, 73 girls coaches voting).</p>
+      <ul>
+        <li><b>Boys:</b> Beat Hickman County 75–30 on Dec. 2 · Tonight 10:00 PM vs. Huntsville (AL) at Hoopfest</li>
+        <li><b>Girls:</b> Tonight vs. Henderson County, 7:30 PM at home · Dec. 8 vs. Community Christian · Dec. 11 vs. Marshall County</li>
+        <li><b>Players to watch:</b> Aaron Adams &amp; Garrett Miller (boys) · Ava Hughes (girls)</li>
+      </ul>
+      <p style="margin:12px 0 0;display:flex;gap:8px;flex-wrap:wrap">
+        <a class="btn primary" href="https://www.maxpreps.com/ky/paducah/mccracken-county-mustangs/basketball/" target="_blank" rel="noopener" style="min-height:44px">Mustangs boys on MaxPreps →</a>
+        <a class="btn" href="https://www.maxpreps.com/ky/paducah/mccracken-county-mustangs/basketball/girls/schedule/" target="_blank" rel="noopener">Girls schedule →</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- RANKINGS -->
+  <section id="rankings">
+    <h2>Preseason <span class="accent">Top 10</span></h2>
+    <p class="lede">Courier Journal coaches poll for 2026–27, published Nov. 18, 2026. This is the pecking order heading into the season — not current standings.</p>
+    <div class="toggle" role="tablist" aria-label="Boys or girls rankings">
+      <button id="btn-boys" class="active" onclick="showRank('boys')">Boys</button>
+      <button id="btn-girls" onclick="showRank('girls')">Girls</button>
+    </div>
+
+    <div id="rank-boys">
+      <div class="rank-list">
+        <div class="rank-row top"><div class="rank-num">1</div><div class="rank-team">McCracken County<small>Mustangs · Paducah · District 2</small></div></div>
+        <div class="rank-row top"><div class="rank-num">2</div><div class="rank-team">Marshall County<small>Marshals · Benton · District 4</small></div></div>
+        <div class="rank-row top"><div class="rank-num">3</div><div class="rank-team">St. Mary<small>Vikings · Paducah · District 2</small></div></div>
+        <div class="rank-row"><div class="rank-num">4</div><div class="rank-team">Graves County<small>Eagles · Mayfield · District 3</small></div></div>
+        <div class="rank-row"><div class="rank-num">5</div><div class="rank-team">Paducah Tilghman<small>Blue Tornado · Paducah · District 2</small></div></div>
+        <div class="rank-row"><div class="rank-num">6</div><div class="rank-team">Carlisle County<small>Comets · Bardwell · District 1</small></div></div>
+        <div class="rank-row"><div class="rank-num">7</div><div class="rank-team">Mayfield<small>Cardinals · Mayfield · District 3</small></div></div>
+        <div class="rank-row"><div class="rank-num">8</div><div class="rank-team">Murray<small>Tigers · Murray · District 4</small></div></div>
+        <div class="rank-row"><div class="rank-num">9</div><div class="rank-team">Calloway County<small>Lakers · Murray · District 4</small></div></div>
+        <div class="rank-row"><div class="rank-num">10</div><div class="rank-team">Ballard Memorial<small>Bombers · Barlow · District 3</small></div></div>
+      </div>
+      <div class="players"><h3>Boys players to watch</h3><ol>
+        <li>Matthew Langhi — Marshall County</li><li>Wyatt Rickard — Carlisle County</li><li>Aaron Adams — McCracken County</li><li>Griffin Mayes — St. Mary</li><li>Ty Cavette — Graves County</li><li>Jude Harmon — St. Mary</li><li>Garrett Miller — McCracken County</li><li>Luke Armstrong — Calloway County</li><li>Avery Thompson — Paducah Tilghman</li><li>Silas Kreuter — St. Mary</li>
+      </ol></div>
+    </div>
+
+    <div id="rank-girls" class="hidden">
+      <div class="rank-list">
+        <div class="rank-row top"><div class="rank-num">1</div><div class="rank-team">McCracken County<small>Lady Mustangs · Paducah · District 2</small></div></div>
+        <div class="rank-row top"><div class="rank-num">2</div><div class="rank-team">Marshall County<small>Lady Marshals · Benton · District 4</small></div></div>
+        <div class="rank-row top"><div class="rank-num">3</div><div class="rank-team">Carlisle County<small>Comets · Bardwell · District 1</small></div></div>
+        <div class="rank-row"><div class="rank-num">4</div><div class="rank-team">Graves County<small>Eagles · Mayfield · District 3</small></div></div>
+        <div class="rank-row"><div class="rank-num">5</div><div class="rank-team">Calloway County<small>Lakers · Murray · District 4</small></div></div>
+        <div class="rank-row"><div class="rank-num">6</div><div class="rank-team">Ballard Memorial<small>Bombers · Barlow · District 3</small></div></div>
+        <div class="rank-row"><div class="rank-num">7</div><div class="rank-team">St. Mary<small>Vikings · Paducah · District 2</small></div></div>
+        <div class="rank-row"><div class="rank-num">8</div><div class="rank-team">Hickman County<small>Falcons · Clinton · District 1</small></div></div>
+        <div class="rank-row"><div class="rank-num">9</div><div class="rank-team">Mayfield<small>Cardinals · Mayfield · District 3</small></div></div>
+        <div class="rank-row"><div class="rank-num">10</div><div class="rank-team">Murray<small>Tigers · Murray · District 4</small></div></div>
+      </div>
+      <div class="players"><h3>Girls players to watch</h3><ol>
+        <li>Ava Hughes — McCracken County</li><li>Macee Hogancamp — Carlisle County</li><li>Carli Goatley — Graves County</li><li>Kenzlee Terry — Marshall County</li><li>Annabelle O'Neill — St. Mary</li><li>Josie Haynes — Calloway County</li><li>Rylan Darnall — Marshall County</li><li>Mayla Smith — Murray</li><li>Kallie Franklin — Calloway County</li><li>Hailyn Hughes — Paducah Tilghman</li>
+      </ol></div>
+    </div>
+    <p class="note">Full polls: <a href="https://www.courier-journal.com/story/sports/high-school/khsaa/2026/11/18/khsaa-boys-basketball-rankings-top-teams-players-by-region-2026-27/92515794007/" target="_blank" rel="noopener">Boys — Courier Journal</a> · <a href="https://www.courier-journal.com/story/sports/high-school/khsaa/2026/11/18/khsaa-girls-basketball-rankings-top-10-teams-players-by-region-2026-27/92515853007/" target="_blank" rel="noopener">Girls — Courier Journal</a></p>
+  </section>
+
+  <!-- TEAMS -->
+  <section id="teams">
+    <h2>All 15 teams <span class="accent">by district</span></h2>
+    <p class="lede">Official KHSAA alignment. District winners and runners-up advance to the Region 1 Tournament — and one trip to Rupp Arena.</p>
+    <input class="search" id="teamSearch" type="search" placeholder="Search a school, mascot, or town…" aria-label="Search teams" oninput="filterTeams()">
+    <div class="chips" role="group" aria-label="Filter by district">
+      <button class="chip active" data-dist="all" onclick="setDist(this)">All</button>
+      <button class="chip" data-dist="1" onclick="setDist(this)">District 1</button>
+      <button class="chip" data-dist="2" onclick="setDist(this)">District 2</button>
+      <button class="chip" data-dist="3" onclick="setDist(this)">District 3</button>
+      <button class="chip" data-dist="4" onclick="setDist(this)">District 4</button>
+    </div>
+
+    <div class="district" data-district="1">
+      <div class="district-head"><b>District 1</b><span>4 teams · Far west</span></div>
+      <div class="team" data-name="carlisle county comets bardwell"><div class="monogram">CC</div><div class="team-info"><b>Carlisle County</b><small>Comets · Bardwell</small></div></div>
+      <div class="team" data-name="fulton city bulldogs fulton"><div class="monogram">FC</div><div class="team-info"><b>Fulton City</b><small>Bulldogs · Fulton</small></div></div>
+      <div class="team" data-name="fulton county pilots hickman"><div class="monogram">FuC</div><div class="team-info"><b>Fulton County</b><small>Pilots · Hickman</small></div></div>
+      <div class="team" data-name="hickman county falcons clinton"><div class="monogram">HC</div><div class="team-info"><b>Hickman County</b><small>Falcons · Clinton</small></div></div>
+    </div>
+
+    <div class="district" data-district="2">
+      <div class="district-head"><b>District 2</b><span>4 teams · Paducah</span></div>
+      <div class="team" data-name="community christian warriors paducah cca"><div class="monogram">CCA</div><div class="team-info"><b>Community Christian</b><small>Warriors · Paducah</small></div></div>
+      <div class="team" data-name="mccracken county mustangs paducah"><div class="monogram">MC</div><div class="team-info"><b>McCracken County</b><small>Mustangs · Paducah</small></div></div>
+      <div class="team" data-name="paducah tilghman blue tornado paducah"><div class="monogram">PT</div><div class="team-info"><b>Paducah Tilghman</b><small>Blue Tornado · Paducah</small></div></div>
+      <div class="team" data-name="st mary vikings paducah"><div class="monogram">SM</div><div class="team-info"><b>St. Mary</b><small>Vikings · Paducah</small></div></div>
+    </div>
+
+    <div class="district" data-district="3">
+      <div class="district-head"><b>District 3</b><span>3 teams · Graves / Mayfield</span></div>
+      <div class="team" data-name="ballard memorial bombers barlow"><div class="monogram">BM</div><div class="team-info"><b>Ballard Memorial</b><small>Bombers · Barlow</small></div></div>
+      <div class="team" data-name="graves county eagles mayfield"><div class="monogram">GC</div><div class="team-info"><b>Graves County</b><small>Eagles · Mayfield</small></div></div>
+      <div class="team" data-name="mayfield cardinals mayfield"><div class="monogram">May</div><div class="team-info"><b>Mayfield</b><small>Cardinals · Mayfield</small></div></div>
+    </div>
+
+    <div class="district" data-district="4">
+      <div class="district-head"><b>District 4</b><span>4 teams · Murray / Marshall</span></div>
+      <div class="team" data-name="calloway county lakers murray"><div class="monogram">Cal</div><div class="team-info"><b>Calloway County</b><small>Lakers · Murray</small></div></div>
+      <div class="team" data-name="christian fellowship eagles benton cfs"><div class="monogram">CFS</div><div class="team-info"><b>Christian Fellowship</b><small>Eagles · Benton</small></div></div>
+      <div class="team" data-name="marshall county marshals benton"><div class="monogram">Mar</div><div class="team-info"><b>Marshall County</b><small>Marshals · Benton</small></div></div>
+      <div class="team" data-name="murray tigers murray"><div class="monogram">Mur</div><div class="team-info"><b>Murray</b><small>Tigers · Murray</small></div></div>
+    </div>
+    <div class="no-results hidden" id="noResults">No team matches that search. Try a school name, mascot, or town.</div>
+    <p class="note">Alignment source: <a href="https://khsbb.com/districts" target="_blank" rel="noopener">KHSBB district alignment, 2026–27</a> · KHSAA.</p>
+  </section>
+
+  <footer>
+    <p><b>About this snapshot:</b> Scores pulled <span id="footer-updated">Tuesday, December 8, 2026, 1:48 AM CT</span> from the Kentucky High School Sports scoreboard (kyhssports.com). This page doesn't update itself — for scores after today, use the live boards above. Rankings are the Courier Journal preseason coaches polls (Nov. 18, 2026).</p>
+    <p>Sources: <a href="https://www.facebook.com/permalink.php?story_fbid=pfbid02CPQCM6jZKVJL2GGHS8bTjdMD6pPBtwNj1sJkWXbANNLv2xP6XMJiLbVgZUQ5MDm8l&id=61583484086534" target="_blank" rel="noopener">Tonight's games</a> · <a href="https://www.facebook.com/permalink.php?story_fbid=pfbid02v7H3fLsYTH61NR6iwtv8Y1oin3atsK4Ua8ojSPojzaPcnGuqm3nhMkad3C92ib8Tl&id=61583484086534" target="_blank" rel="noopener">Dec. 2 finals</a> · <a href="https://khsbb.com/districts" target="_blank" rel="noopener">Districts</a></p>
+  </footer>
+</div>
+
+<script src="app.js" defer></script>
+</body>
+</html>
