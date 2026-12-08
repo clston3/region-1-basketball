@@ -122,3 +122,14 @@ h2 .accent{color:var(--crimson)}
 footer{margin-top:30px;border-top:1px solid var(--line);padding-top:14px;font-size:12.5px;color:var(--muted)}
 footer a{color:var(--crimson);font-weight:600}
 .note{font-size:12.5px;color:var(--muted);margin-top:8px}
+
+/* Sponsor banner */
+.sponsor{display:flex;align-items:center;gap:12px;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:var(--radius);padding:12px 14px;margin:14px 0 0;text-decoration:none;box-shadow:var(--shadow)}
+.sponsor-tag{flex:0 0 auto;font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;background:#fdf0d5;color:#7a5200;border:1px solid #ecd28a;padding:3px 8px;border-radius:999px}
+@media (prefers-color-scheme: dark){ .sponsor-tag{background:#3a2f10;color:#f2c14e;border-color:#6b5516} }
+.sponsor-main{flex:1;min-width:0;display:flex;flex-direction:column}
+.sponsor-label{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.sponsor-name{font-family:var(--font-condensed);font-size:26px;font-weight:700;text-transform:uppercase;line-height:1.05;color:var(--crimson)}
+.sponsor-meta{font-size:13px;color:var(--muted)}
+.sponsor-cta{flex:0 0 auto;font-weight:700;font-size:13px;color:var(--crimson);white-space:nowrap}
+@media (max-width:560px){ .sponsor{flex-wrap:wrap;gap:8px} .sponsor-cta{margin-left:0} }
