@@ -326,7 +326,8 @@
         "connector": "at",
         "home": "Calloway County",
         "status": "scheduled",
-        "time": "7:30 PM"
+        "time": "LIVE 3rd 4:45",
+        "note": "Live in the 3rd — Calloway County leads Graves County 31–21"
       },
       {
         "away": "Marshall County",
@@ -361,7 +362,8 @@
         "connector": "at",
         "home": "McCracken County",
         "status": "scheduled",
-        "time": "7:30 PM"
+        "time": "LIVE 2nd 0:10",
+        "note": "Live in the 2nd — score not posted yet on the scoreboard"
       }
     ],
     "girls": [
@@ -370,14 +372,16 @@
         "connector": "at",
         "home": "Calloway County",
         "status": "scheduled",
-        "time": "6:00 PM"
+        "time": "LIVE 3rd 6:45",
+        "note": "Live in the 3rd — Calloway County leads Graves County 34–22"
       },
       {
         "away": "Murray",
         "connector": "at",
         "home": "Fulton City",
         "status": "scheduled",
-        "time": "6:00 PM"
+        "time": "LIVE Halftime",
+        "note": "Live at halftime — Murray leads Fulton City 25–5"
       },
       {
         "away": "TBA",
@@ -398,7 +402,8 @@
         "connector": "at",
         "home": "McCracken County",
         "status": "scheduled",
-        "time": "6:00 PM"
+        "time": "LIVE 2nd",
+        "note": "Live in the 2nd — McCracken County leads Community Christian 48–0"
       },
       {
         "away": "TBA",
@@ -412,7 +417,8 @@
         "connector": "at",
         "home": "Todd County Central",
         "status": "scheduled",
-        "time": "7:30 PM"
+        "time": "LIVE 1st 2:48",
+        "note": "Live in the 1st — Marshall County leads Todd County Central 8–6"
       },
       {
         "away": "Mayfield",
@@ -425,5 +431,5 @@
   },
   "today_label": "Tuesday, December 8, 2026",
   "today_lede": "Tuesday, December 8, 2026 — slate via the Kentucky High School Sports scoreboard. Times are Central.",
-  "updated_as_of": "Tuesday, December 8, 2026, 1:48 AM CT"
+  "updated_as_of": "Tuesday, December 8, 2026, 6:48 PM CT"
 }
