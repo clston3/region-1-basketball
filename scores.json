@@ -3,6 +3,30 @@
     {
       "games": [
         {
+          "away": "Murray",
+          "away_score": 95,
+          "connector": "at",
+          "home": "Fulton City",
+          "home_score": 32,
+          "note": "Tigers roll big on the road in Fulton",
+          "winner": "away"
+        },
+        {
+          "away": "Community Christian",
+          "away_score": 50,
+          "connector": "at",
+          "home": "McCracken County",
+          "home_score": 86,
+          "note": "Mustangs roll at home in Paducah",
+          "winner": "home"
+        }
+      ],
+      "label": "Boys \u2014 Final \u00b7 Tuesday, Dec. 8",
+      "type": "group"
+    },
+    {
+      "games": [
+        {
           "away": "Graves County",
           "away_score": 43,
           "connector": "at",
@@ -27,6 +51,24 @@
           "home": "McCracken County",
           "home_score": 61,
           "note": "Lady Mustangs roll at home in Paducah",
+          "winner": "home"
+        },
+        {
+          "away": "Marshall County",
+          "away_score": 52,
+          "connector": "at",
+          "home": "Todd County Central",
+          "home_score": 34,
+          "note": "Lady Marshals win on the road in Elkton",
+          "winner": "away"
+        },
+        {
+          "away": "Mayfield",
+          "away_score": 47,
+          "connector": "at",
+          "home": "Trigg County",
+          "home_score": 49,
+          "note": "Lady Cardinals fall in a close one on the road in Cadiz",
           "winner": "home"
         }
       ],
@@ -358,25 +400,17 @@
         "away": "Graves County",
         "connector": "at",
         "home": "Calloway County",
-        "note": "Live in the 1st \u2014 Graves County leads Calloway County 11\u20138",
+        "note": "Live in the 4th \u2014 Graves County leads Calloway County 66\u201343",
         "status": "scheduled",
-        "time": "LIVE 1st 3:21"
+        "time": "LIVE 4th 5:19"
       },
       {
         "away": "Marshall County",
         "connector": "at",
         "home": "Carlisle County",
-        "note": "Live in the 2nd \u2014 Carlisle County leads Marshall County 18\u201310",
+        "note": "Live in the 4th \u2014 Marshall County leads Carlisle County 59\u201354",
         "status": "scheduled",
-        "time": "LIVE 2nd"
-      },
-      {
-        "away": "Murray",
-        "connector": "at",
-        "home": "Fulton City",
-        "note": "Live in the 1st \u2014 Murray leads Fulton City 37\u201310",
-        "status": "scheduled",
-        "time": "LIVE 1st 1:26"
+        "time": "LIVE 4th 2:36"
       },
       {
         "away": "TBA",
@@ -391,25 +425,9 @@
         "home": "Hickman County",
         "status": "scheduled",
         "time": "7:30 PM"
-      },
-      {
-        "away": "Community Christian",
-        "connector": "at",
-        "home": "McCracken County",
-        "note": "Live in the 2nd \u2014 McCracken County leads Community Christian 37\u201319",
-        "status": "scheduled",
-        "time": "LIVE 2nd"
       }
     ],
     "girls": [
-      {
-        "away": "Marshall County",
-        "connector": "at",
-        "home": "Todd County Central",
-        "note": "Live in the 4th \u2014 Marshall County leads Todd County Central 48\u201330",
-        "status": "scheduled",
-        "time": "LIVE 4th 6:02"
-      },
       {
         "away": "TBA",
         "connector": "at",
@@ -430,17 +448,10 @@
         "home": "Paducah Tilghman",
         "status": "scheduled",
         "time": "5:30 PM"
-      },
-      {
-        "away": "Mayfield",
-        "connector": "at",
-        "home": "Trigg County",
-        "status": "scheduled",
-        "time": "7:30 PM"
       }
     ]
   },
   "today_label": "Tuesday, December 8, 2026",
   "today_lede": "Tuesday, December 8, 2026 \u2014 slate via the Kentucky High School Sports scoreboard. Times are Central.",
-  "updated_as_of": "Tuesday, December 8, 2026, 7:48 PM CT"
+  "updated_as_of": "Tuesday, December 8, 2026, 8:48 PM CT"
 }
