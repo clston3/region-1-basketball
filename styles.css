@@ -139,7 +139,7 @@ footer a{color:var(--crimson);font-weight:600}
    Venmo QR stays scannable in dark mode. Text colors are fixed dark
    values to match the white card. */
 .tip{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--line);border-left:4px solid var(--crimson);border-radius:var(--radius);padding:12px 14px;margin-top:26px;text-decoration:none;box-shadow:var(--shadow)}
-.tip-qr{flex:0 0 auto;width:88px;height:88px;border-radius:8px;display:block}
+.tip-qr{flex:0 0 auto;width:72px;height:72px;border-radius:8px;display:block}
 .tip-main{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px}
 .tip-label{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#6b6257}
 .tip-name{font-size:16px;font-weight:700;color:#17130e}
