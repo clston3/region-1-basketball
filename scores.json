@@ -30,6 +30,15 @@
           "winner": "away"
         },
         {
+          "away": "Christian Fellowship",
+          "away_score": 48,
+          "connector": "at",
+          "home": "Hickman County",
+          "home_score": 100,
+          "note": "Falcons roll big at home in Clinton",
+          "winner": "home"
+        },
+        {
           "away": "Community Christian",
           "away_score": 50,
           "connector": "at",
@@ -109,14 +118,6 @@
           "connector": "at",
           "home": "Fulton County",
           "note": "Pilots at home in Hickman · opponent to be announced · score not reported yet",
-          "status": "scheduled",
-          "time": "7:30 PM"
-        },
-        {
-          "away": "Christian Fellowship",
-          "connector": "at",
-          "home": "Hickman County",
-          "note": "Eagles on the road in Clinton · score not reported yet",
           "status": "scheduled",
           "time": "7:30 PM"
         }
@@ -471,5 +472,5 @@
   },
   "today_label": "Wednesday, December 9, 2026",
   "today_lede": "Wednesday, December 9, 2026 — no Region 1 games are scheduled today. Slate via the Kentucky High School Sports scoreboard.",
-  "updated_as_of": "Wednesday, December 9, 2026, 8:48 AM CT"
+  "updated_as_of": "Wednesday, December 9, 2026, 1:48 PM CT"
 }
