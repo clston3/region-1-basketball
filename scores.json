@@ -3,6 +3,39 @@
     {
       "games": [
         {
+          "away": "Graves County",
+          "away_score": 43,
+          "connector": "at",
+          "home": "Calloway County",
+          "home_score": 62,
+          "note": "Lady Lakers win at home in Murray",
+          "winner": "home"
+        },
+        {
+          "away": "Murray",
+          "away_score": 44,
+          "connector": "at",
+          "home": "Fulton City",
+          "home_score": 14,
+          "note": "Lady Tigers win big on the road in Fulton",
+          "winner": "away"
+        },
+        {
+          "away": "Community Christian",
+          "away_score": 10,
+          "connector": "at",
+          "home": "McCracken County",
+          "home_score": 61,
+          "note": "Lady Mustangs roll at home in Paducah",
+          "winner": "home"
+        }
+      ],
+      "label": "Girls \u2014 Final \u00b7 Tuesday, Dec. 8",
+      "type": "group"
+    },
+    {
+      "games": [
+        {
           "away": "University Heights",
           "away_score": 58,
           "connector": "at",
@@ -21,7 +54,7 @@
           "winner": "home"
         }
       ],
-      "label": "Boys — Final · Monday, Dec. 7",
+      "label": "Boys \u2014 Final \u00b7 Monday, Dec. 7",
       "type": "group"
     },
     {
@@ -45,17 +78,17 @@
           "winner": "away"
         }
       ],
-      "label": "Girls — Final · Monday, Dec. 7",
+      "label": "Girls \u2014 Final \u00b7 Monday, Dec. 7",
       "type": "group"
     },
     {
-      "text": "Still awaiting a reported score from Monday, Dec. 7: Girls — Vienna/Goreville (IL) at Paducah Tilghman (6:00 PM).",
+      "text": "Still awaiting a reported score from Monday, Dec. 7: Girls \u2014 Vienna/Goreville (IL) at Paducah Tilghman (6:00 PM).",
       "type": "note"
     },
     {
       "games": [],
       "label": "Sunday, Dec. 6",
-      "note": "No Region 1 games were played on Sunday, Dec. 6 — no finals and no scheduled games on the scoreboard.",
+      "note": "No Region 1 games were played on Sunday, Dec. 6 \u2014 no finals and no scheduled games on the scoreboard.",
       "type": "group"
     },
     {
@@ -97,7 +130,7 @@
           "winner": "away"
         }
       ],
-      "label": "Boys — Final · Saturday, Dec. 5",
+      "label": "Boys \u2014 Final \u00b7 Saturday, Dec. 5",
       "type": "group"
     },
     {
@@ -126,7 +159,7 @@
           "connector": "at",
           "home": "Daviess County",
           "home_score": 40,
-          "note": "Lady Mustangs win on the road in Owensboro to move to 3–0",
+          "note": "Lady Mustangs win on the road in Owensboro to move to 3\u20130",
           "winner": "away"
         },
         {
@@ -139,7 +172,7 @@
           "winner": "away"
         }
       ],
-      "label": "Girls — Final · Saturday, Dec. 5",
+      "label": "Girls \u2014 Final \u00b7 Saturday, Dec. 5",
       "type": "group"
     },
     {
@@ -148,7 +181,7 @@
           "away": "Triad",
           "connector": "at",
           "home": "Murray",
-          "note": "Tigers host Triad at home · score not reported yet",
+          "note": "Tigers host Triad at home \u00b7 score not reported yet",
           "status": "scheduled",
           "time": "2:15 PM"
         },
@@ -156,7 +189,7 @@
           "away": "Charleston",
           "connector": "vs",
           "home": "McCracken County",
-          "note": "Mustangs take on Charleston at Vienna · score not reported yet",
+          "note": "Mustangs take on Charleston at Vienna \u00b7 score not reported yet",
           "status": "scheduled",
           "time": "3:30 PM"
         },
@@ -164,7 +197,7 @@
           "away": "Dyer County (TN)",
           "connector": "at",
           "home": "Calloway County",
-          "note": "Lakers host a Tennessee border matchup in Murray · score not reported yet",
+          "note": "Lakers host a Tennessee border matchup in Murray \u00b7 score not reported yet",
           "status": "scheduled",
           "time": "5:30 PM"
         },
@@ -172,7 +205,7 @@
           "away": "Clarksville (TN)",
           "connector": "at",
           "home": "Marshall County",
-          "note": "Marshals at home in Benton · score not reported yet",
+          "note": "Marshals at home in Benton \u00b7 score not reported yet",
           "status": "scheduled",
           "time": "7:30 PM"
         },
@@ -180,12 +213,12 @@
           "away": "McLean County",
           "connector": "at",
           "home": "Christian Fellowship",
-          "note": "Eagles host the Cougars in Benton · tip time TBA · score not reported yet",
+          "note": "Eagles host the Cougars in Benton \u00b7 tip time TBA \u00b7 score not reported yet",
           "status": "scheduled",
           "time": "TBA"
         }
       ],
-      "label": "Boys — Saturday, Dec. 5 · No score reported yet",
+      "label": "Boys \u2014 Saturday, Dec. 5 \u00b7 No score reported yet",
       "type": "group"
     },
     {
@@ -194,12 +227,12 @@
           "away": "Opponent TBA",
           "connector": "at",
           "home": "Murray",
-          "note": "Lady Tigers at home in Murray · opponent to be announced · score not reported yet",
+          "note": "Lady Tigers at home in Murray \u00b7 opponent to be announced \u00b7 score not reported yet",
           "status": "scheduled",
           "time": "1:30 PM"
         }
       ],
-      "label": "Girls — Saturday, Dec. 5 · No score reported yet",
+      "label": "Girls \u2014 Saturday, Dec. 5 \u00b7 No score reported yet",
       "type": "group"
     },
     {
@@ -250,7 +283,7 @@
           "winner": "away"
         }
       ],
-      "label": "Boys — Final · Friday, Dec. 4",
+      "label": "Boys \u2014 Final \u00b7 Friday, Dec. 4",
       "type": "group"
     },
     {
@@ -310,38 +343,40 @@
           "winner": "away"
         }
       ],
-      "label": "Girls — Final · Friday, Dec. 4",
+      "label": "Girls \u2014 Final \u00b7 Friday, Dec. 4",
       "type": "group"
     },
     {
-      "text": "Score not reported yet for this Dec. 4 game: Boys — Union City (TN) at Calloway County (7:30 PM).",
+      "text": "Score not reported yet for this Dec. 4 game: Boys \u2014 Union City (TN) at Calloway County (7:30 PM).",
       "type": "note"
     }
   ],
-  "finals_lede": "Monday, December 7, Saturday, December 5 and Friday, December 4, 2026 — Region 1 results via the Kentucky High School Sports scoreboard. A few Saturday games still have no score reported — they're listed below the finals.",
+  "finals_lede": "Tuesday, December 8, Monday, December 7, Saturday, December 5 and Friday, December 4, 2026 \u2014 Region 1 results via the Kentucky High School Sports scoreboard. A few Saturday games still have no score reported \u2014 they're listed below the finals.",
   "today": {
     "boys": [
       {
         "away": "Graves County",
         "connector": "at",
         "home": "Calloway County",
+        "note": "Live in the 1st \u2014 Graves County leads Calloway County 11\u20138",
         "status": "scheduled",
-        "time": "LIVE 3rd 4:45",
-        "note": "Live in the 3rd — Calloway County leads Graves County 31–21"
+        "time": "LIVE 1st 3:21"
       },
       {
         "away": "Marshall County",
         "connector": "at",
         "home": "Carlisle County",
+        "note": "Live in the 2nd \u2014 Carlisle County leads Marshall County 18\u201310",
         "status": "scheduled",
-        "time": "7:30 PM"
+        "time": "LIVE 2nd"
       },
       {
         "away": "Murray",
         "connector": "at",
         "home": "Fulton City",
+        "note": "Live in the 1st \u2014 Murray leads Fulton City 37\u201310",
         "status": "scheduled",
-        "time": "7:30 PM"
+        "time": "LIVE 1st 1:26"
       },
       {
         "away": "TBA",
@@ -361,27 +396,19 @@
         "away": "Community Christian",
         "connector": "at",
         "home": "McCracken County",
+        "note": "Live in the 2nd \u2014 McCracken County leads Community Christian 37\u201319",
         "status": "scheduled",
-        "time": "LIVE 2nd 0:10",
-        "note": "Live in the 2nd — score not posted yet on the scoreboard"
+        "time": "LIVE 2nd"
       }
     ],
     "girls": [
       {
-        "away": "Graves County",
+        "away": "Marshall County",
         "connector": "at",
-        "home": "Calloway County",
+        "home": "Todd County Central",
+        "note": "Live in the 4th \u2014 Marshall County leads Todd County Central 48\u201330",
         "status": "scheduled",
-        "time": "LIVE 3rd 6:45",
-        "note": "Live in the 3rd — Calloway County leads Graves County 34–22"
-      },
-      {
-        "away": "Murray",
-        "connector": "at",
-        "home": "Fulton City",
-        "status": "scheduled",
-        "time": "LIVE Halftime",
-        "note": "Live at halftime — Murray leads Fulton City 25–5"
+        "time": "LIVE 4th 6:02"
       },
       {
         "away": "TBA",
@@ -396,14 +423,6 @@
         "home": "Hickman County",
         "status": "scheduled",
         "time": "6:00 PM"
-      },
-      {
-        "away": "Community Christian",
-        "connector": "at",
-        "home": "McCracken County",
-        "status": "scheduled",
-        "time": "LIVE 2nd",
-        "note": "Live in the 2nd — McCracken County leads Community Christian 48–0"
       },
       {
         "away": "TBA",
@@ -411,14 +430,6 @@
         "home": "Paducah Tilghman",
         "status": "scheduled",
         "time": "5:30 PM"
-      },
-      {
-        "away": "Marshall County",
-        "connector": "at",
-        "home": "Todd County Central",
-        "status": "scheduled",
-        "time": "LIVE 1st 2:48",
-        "note": "Live in the 1st — Marshall County leads Todd County Central 8–6"
       },
       {
         "away": "Mayfield",
@@ -430,6 +441,6 @@
     ]
   },
   "today_label": "Tuesday, December 8, 2026",
-  "today_lede": "Tuesday, December 8, 2026 — slate via the Kentucky High School Sports scoreboard. Times are Central.",
-  "updated_as_of": "Tuesday, December 8, 2026, 6:48 PM CT"
+  "today_lede": "Tuesday, December 8, 2026 \u2014 slate via the Kentucky High School Sports scoreboard. Times are Central.",
+  "updated_as_of": "Tuesday, December 8, 2026, 7:48 PM CT"
 }
