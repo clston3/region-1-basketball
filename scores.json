@@ -3,6 +3,24 @@
     {
       "games": [
         {
+          "away": "Graves County",
+          "away_score": 74,
+          "connector": "at",
+          "home": "Calloway County",
+          "home_score": 48,
+          "note": "Eagles win big on the road in Murray",
+          "winner": "away"
+        },
+        {
+          "away": "Marshall County",
+          "away_score": 68,
+          "connector": "at",
+          "home": "Carlisle County",
+          "home_score": 63,
+          "note": "Marshals hold on for a close win on the road in Bardwell",
+          "winner": "away"
+        },
+        {
           "away": "Murray",
           "away_score": 95,
           "connector": "at",
@@ -55,10 +73,10 @@
         },
         {
           "away": "Marshall County",
-          "away_score": 52,
+          "away_score": 59,
           "connector": "at",
           "home": "Todd County Central",
-          "home_score": 34,
+          "home_score": 35,
           "note": "Lady Marshals win on the road in Elkton",
           "winner": "away"
         },
@@ -397,22 +415,6 @@
   "today": {
     "boys": [
       {
-        "away": "Graves County",
-        "connector": "at",
-        "home": "Calloway County",
-        "note": "Live in the 4th \u2014 Graves County leads Calloway County 66\u201343",
-        "status": "scheduled",
-        "time": "LIVE 4th 5:19"
-      },
-      {
-        "away": "Marshall County",
-        "connector": "at",
-        "home": "Carlisle County",
-        "note": "Live in the 4th \u2014 Marshall County leads Carlisle County 59\u201354",
-        "status": "scheduled",
-        "time": "LIVE 4th 2:36"
-      },
-      {
         "away": "TBA",
         "connector": "at",
         "home": "Fulton County",
@@ -453,5 +455,5 @@
   },
   "today_label": "Tuesday, December 8, 2026",
   "today_lede": "Tuesday, December 8, 2026 \u2014 slate via the Kentucky High School Sports scoreboard. Times are Central.",
-  "updated_as_of": "Tuesday, December 8, 2026, 8:48 PM CT"
+  "updated_as_of": "Tuesday, December 8, 2026, 9:48 PM CT"
 }
