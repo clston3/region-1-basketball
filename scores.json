@@ -96,6 +96,58 @@
     {
       "games": [
         {
+          "away": "Opponent TBA",
+          "connector": "at",
+          "home": "Fulton County",
+          "note": "Pilots at home in Hickman \u00b7 opponent to be announced \u00b7 score not reported yet",
+          "status": "scheduled",
+          "time": "7:30 PM"
+        },
+        {
+          "away": "Christian Fellowship",
+          "connector": "at",
+          "home": "Hickman County",
+          "note": "Eagles on the road in Clinton \u00b7 score not reported yet",
+          "status": "scheduled",
+          "time": "7:30 PM"
+        }
+      ],
+      "label": "Boys \u2014 Tuesday, Dec. 8 \u00b7 No score reported yet",
+      "type": "group"
+    },
+    {
+      "games": [
+        {
+          "away": "Opponent TBA",
+          "connector": "at",
+          "home": "Fulton County",
+          "note": "Lady Pilots at home in Hickman \u00b7 opponent to be announced \u00b7 score not reported yet",
+          "status": "scheduled",
+          "time": "6:00 PM"
+        },
+        {
+          "away": "Christian Fellowship",
+          "connector": "at",
+          "home": "Hickman County",
+          "note": "Lady Eagles on the road in Clinton \u00b7 score not reported yet",
+          "status": "scheduled",
+          "time": "6:00 PM"
+        },
+        {
+          "away": "Opponent TBA",
+          "connector": "at",
+          "home": "Paducah Tilghman",
+          "note": "Lady Tornado at home in Paducah \u00b7 opponent to be announced \u00b7 score not reported yet",
+          "status": "scheduled",
+          "time": "5:30 PM"
+        }
+      ],
+      "label": "Girls \u2014 Tuesday, Dec. 8 \u00b7 No score reported yet",
+      "type": "group"
+    },
+    {
+      "games": [
+        {
           "away": "University Heights",
           "away_score": 58,
           "connector": "at",
@@ -411,49 +463,12 @@
       "type": "note"
     }
   ],
-  "finals_lede": "Tuesday, December 8, Monday, December 7, Saturday, December 5 and Friday, December 4, 2026 \u2014 Region 1 results via the Kentucky High School Sports scoreboard. A few Saturday games still have no score reported \u2014 they're listed below the finals.",
+  "finals_lede": "Tuesday, December 8, Monday, December 7, Saturday, December 5 and Friday, December 4, 2026 \u2014 Region 1 results via the Kentucky High School Sports scoreboard. A few Saturday and Tuesday games still have no score reported \u2014 they\u2019re listed below the finals.",
   "today": {
-    "boys": [
-      {
-        "away": "TBA",
-        "connector": "at",
-        "home": "Fulton County",
-        "status": "scheduled",
-        "time": "7:30 PM"
-      },
-      {
-        "away": "Christian Fellowship",
-        "connector": "at",
-        "home": "Hickman County",
-        "status": "scheduled",
-        "time": "7:30 PM"
-      }
-    ],
-    "girls": [
-      {
-        "away": "TBA",
-        "connector": "at",
-        "home": "Fulton County",
-        "status": "scheduled",
-        "time": "6:00 PM"
-      },
-      {
-        "away": "Christian Fellowship",
-        "connector": "at",
-        "home": "Hickman County",
-        "status": "scheduled",
-        "time": "6:00 PM"
-      },
-      {
-        "away": "TBA",
-        "connector": "at",
-        "home": "Paducah Tilghman",
-        "status": "scheduled",
-        "time": "5:30 PM"
-      }
-    ]
+    "boys": [],
+    "girls": []
   },
-  "today_label": "Tuesday, December 8, 2026",
-  "today_lede": "Tuesday, December 8, 2026 \u2014 slate via the Kentucky High School Sports scoreboard. Times are Central.",
-  "updated_as_of": "Tuesday, December 8, 2026, 9:48 PM CT"
+  "today_label": "Wednesday, December 9, 2026",
+  "today_lede": "Wednesday, December 9, 2026 \u2014 no Region 1 games are scheduled today. Slate via the Kentucky High School Sports scoreboard.",
+  "updated_as_of": "Wednesday, December 9, 2026, 12:48 AM CT"
 }
