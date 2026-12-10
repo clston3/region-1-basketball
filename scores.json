@@ -1,6 +1,12 @@
 {
   "finals": [
     {
+      "games": [],
+      "label": "Wednesday, Dec. 9",
+      "note": "No Region 1 games were played on Wednesday, Dec. 9 — no finals and no scheduled games on the scoreboard.",
+      "type": "group"
+    },
+    {
       "games": [
         {
           "away": "Graves County",
@@ -467,10 +473,68 @@
   ],
   "finals_lede": "Tuesday, December 8, Monday, December 7, Saturday, December 5 and Friday, December 4, 2026 — Region 1 results via the Kentucky High School Sports scoreboard. A few Saturday and Tuesday games still have no score reported — they’re listed below the finals.",
   "today": {
-    "boys": [],
-    "girls": []
+    "boys": [
+      {
+        "away": "Mayfield",
+        "connector": "at",
+        "home": "Dawson Springs",
+        "status": "scheduled",
+        "time": "7:30 PM"
+      },
+      {
+        "away": "Murray",
+        "connector": "at",
+        "home": "Fulton County",
+        "status": "scheduled",
+        "time": "7:30 PM"
+      },
+      {
+        "away": "Carlisle County",
+        "connector": "at",
+        "home": "Paducah Tilghman",
+        "status": "scheduled",
+        "time": "7:30 PM"
+      }
+    ],
+    "girls": [
+      {
+        "away": "Mayfield",
+        "connector": "at",
+        "home": "Dawson Springs",
+        "status": "scheduled",
+        "time": "6:00 PM"
+      },
+      {
+        "away": "Paducah Tilghman",
+        "connector": "at",
+        "home": "Fort Campbell",
+        "status": "scheduled",
+        "time": "7:30 PM"
+      },
+      {
+        "away": "Murray",
+        "connector": "at",
+        "home": "Fulton County",
+        "status": "scheduled",
+        "time": "6:00 PM"
+      },
+      {
+        "away": "Opponent TBA",
+        "connector": "at",
+        "home": "Graves County",
+        "status": "scheduled",
+        "time": "6:00 PM"
+      },
+      {
+        "away": "Trigg County",
+        "connector": "at",
+        "home": "Graves County",
+        "status": "scheduled",
+        "time": "6:00 PM"
+      }
+    ]
   },
-  "today_label": "Wednesday, December 9, 2026",
-  "today_lede": "Wednesday, December 9, 2026 — no Region 1 games are scheduled today. Slate via the Kentucky High School Sports scoreboard.",
-  "updated_as_of": "Wednesday, December 9, 2026, 1:48 PM CT"
+  "today_label": "Thursday, December 10, 2026",
+  "today_lede": "Thursday, December 10, 2026 — slate via the Kentucky High School Sports scoreboard. Times are Central.",
+  "updated_as_of": "Thursday, December 10, 2026, 12:51 AM CT"
 }
