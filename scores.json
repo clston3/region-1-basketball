@@ -76,6 +76,20 @@
       "type": "group"
     },
     {
+      "games": [
+        {
+          "away": "Opponent TBA",
+          "connector": "at",
+          "home": "Graves County",
+          "note": "Lady Eagles at home in Mayfield \u00b7 opponent to be announced \u00b7 score not reported yet",
+          "status": "scheduled",
+          "time": "6:00 PM"
+        }
+      ],
+      "label": "Girls \u2014 Thursday, Dec. 10 \u00b7 No score reported yet",
+      "type": "group"
+    },
+    {
       "games": [],
       "label": "Wednesday, Dec. 9",
       "note": "No Region 1 games were played on Wednesday, Dec. 9 \u2014 no finals and no scheduled games on the scoreboard.",
@@ -548,18 +562,103 @@
   ],
   "finals_lede": "Thursday, December 10, Tuesday, December 8, Monday, December 7, Saturday, December 5 and Friday, December 4, 2026 \u2014 Region 1 results via the Kentucky High School Sports scoreboard. A few Saturday and Tuesday games still have no score reported \u2014 they\u2019re listed below the finals.",
   "today": {
-    "boys": [],
+    "boys": [
+      {
+        "away": "Hickman County",
+        "connector": "at",
+        "home": "Carlisle County",
+        "status": "scheduled",
+        "time": "7:30 PM"
+      },
+      {
+        "away": "Ballard Memorial",
+        "connector": "at",
+        "home": "Christian Fellowship",
+        "status": "scheduled",
+        "time": "7:30 PM"
+      },
+      {
+        "away": "Fulton County",
+        "connector": "at",
+        "home": "Community Christian",
+        "status": "scheduled",
+        "time": "7:30 PM"
+      },
+      {
+        "away": "Calloway County",
+        "connector": "at",
+        "home": "Henry County TN",
+        "status": "scheduled",
+        "time": "7:30 PM"
+      },
+      {
+        "away": "Marshall County",
+        "connector": "at",
+        "home": "McCracken County",
+        "status": "scheduled",
+        "time": "7:30 PM"
+      },
+      {
+        "away": "Graves County",
+        "connector": "at",
+        "home": "St. Mary",
+        "status": "scheduled",
+        "time": "7:30 PM"
+      }
+    ],
     "girls": [
       {
-        "away": "Opponent TBA",
+        "away": "Hickman County",
         "connector": "at",
-        "home": "Graves County",
+        "home": "Carlisle County",
+        "status": "scheduled",
+        "time": "6:00 PM"
+      },
+      {
+        "away": "Ballard Memorial",
+        "connector": "at",
+        "home": "Christian Fellowship",
+        "status": "scheduled",
+        "time": "6:00 PM"
+      },
+      {
+        "away": "Fulton County",
+        "connector": "at",
+        "home": "Community Christian",
+        "status": "scheduled",
+        "time": "6:00 PM"
+      },
+      {
+        "away": "Calloway County",
+        "connector": "at",
+        "home": "Henry County TN",
+        "status": "scheduled",
+        "time": "6:00 PM"
+      },
+      {
+        "away": "Marshall County",
+        "connector": "at",
+        "home": "McCracken County",
+        "status": "scheduled",
+        "time": "6:00 PM"
+      },
+      {
+        "away": "Paducah Tilghman",
+        "connector": "at",
+        "home": "Muhlenberg County",
+        "status": "scheduled",
+        "time": "6:00 PM"
+      },
+      {
+        "away": "Graves County",
+        "connector": "at",
+        "home": "St. Mary",
         "status": "scheduled",
         "time": "6:00 PM"
       }
     ]
   },
-  "today_label": "Thursday, December 10, 2026",
-  "today_lede": "Thursday, December 10, 2026 \u2014 slate via the Kentucky High School Sports scoreboard. Times are Central.",
-  "updated_as_of": "Thursday, December 10, 2026, 9:48 PM CT"
+  "today_label": "Friday, December 11, 2026",
+  "today_lede": "Friday, December 11, 2026 \u2014 slate via the Kentucky High School Sports scoreboard. Times are Central.",
+  "updated_as_of": "Friday, December 11, 2026, 12:50 AM CT"
 }
