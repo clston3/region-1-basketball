@@ -1,6 +1,21 @@
 {
   "finals": [
     {
+      "type": "group",
+      "label": "Boys — Final · Thursday, Dec. 10",
+      "games": [
+        {
+          "away": "Carlisle County",
+          "away_score": 52,
+          "connector": "at",
+          "home": "Paducah Tilghman",
+          "home_score": 60,
+          "note": "Tornado win at home in Paducah",
+          "winner": "home"
+        }
+      ]
+    },
+    {
       "games": [
         {
           "away": "Mayfield",
@@ -19,6 +34,24 @@
           "home_score": 40,
           "note": "Lady Tigers win on the road in Hickman",
           "winner": "away"
+        },
+        {
+          "away": "Paducah Tilghman",
+          "away_score": 50,
+          "connector": "at",
+          "home": "Fort Campbell",
+          "home_score": 30,
+          "note": "Lady Tornado win on the road at Fort Campbell",
+          "winner": "away"
+        },
+        {
+          "away": "Trigg County",
+          "away_score": 32,
+          "connector": "at",
+          "home": "Graves County",
+          "home_score": 71,
+          "note": "Lady Eagles roll at home in Mayfield",
+          "winner": "home"
         }
       ],
       "label": "Girls — Final · Thursday, Dec. 10",
@@ -502,15 +535,7 @@
         "away": "Murray",
         "connector": "at",
         "home": "Fulton County",
-        "note": "LIVE · 1st 2:40 — Murray leads 16–11",
-        "status": "live",
-        "time": "7:30 PM"
-      },
-      {
-        "away": "Carlisle County",
-        "connector": "at",
-        "home": "Paducah Tilghman",
-        "note": "LIVE · 2nd — Carlisle County leads 16–13",
+        "note": "LIVE · 4th 2:22 — Murray leads 88–58",
         "status": "live",
         "time": "7:30 PM"
       },
@@ -524,21 +549,6 @@
     ],
     "girls": [
       {
-        "away": "Paducah Tilghman",
-        "connector": "at",
-        "home": "Fort Campbell",
-        "status": "scheduled",
-        "time": "7:30 PM"
-      },
-      {
-        "away": "Trigg County",
-        "connector": "at",
-        "home": "Graves County",
-        "note": "LIVE · 2nd 1:45 — Graves County leads 39–13",
-        "status": "live",
-        "time": "6:00 PM"
-      },
-      {
         "away": "Opponent TBA",
         "connector": "at",
         "home": "Graves County",
@@ -549,5 +559,5 @@
   },
   "today_label": "Thursday, December 10, 2026",
   "today_lede": "Thursday, December 10, 2026 — slate via the Kentucky High School Sports scoreboard. Times are Central.",
-  "updated_as_of": "Thursday, December 10, 2026, 7:48 PM CT"
+  "updated_as_of": "Thursday, December 10, 2026, 8:48 PM CT"
 }
