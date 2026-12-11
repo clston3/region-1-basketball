@@ -1,6 +1,30 @@
 {
   "finals": [
     {
+      "games": [
+        {
+          "away": "Mayfield",
+          "away_score": 49,
+          "connector": "at",
+          "home": "Dawson Springs",
+          "home_score": 23,
+          "note": "Lady Cardinals win on the road in Dawson Springs",
+          "winner": "away"
+        },
+        {
+          "away": "Murray",
+          "away_score": 61,
+          "connector": "at",
+          "home": "Fulton County",
+          "home_score": 40,
+          "note": "Lady Tigers win on the road in Hickman",
+          "winner": "away"
+        }
+      ],
+      "label": "Girls — Final · Thursday, Dec. 10",
+      "type": "group"
+    },
+    {
       "games": [],
       "label": "Wednesday, Dec. 9",
       "note": "No Region 1 games were played on Wednesday, Dec. 9 — no finals and no scheduled games on the scoreboard.",
@@ -471,39 +495,34 @@
       "type": "note"
     }
   ],
-  "finals_lede": "Tuesday, December 8, Monday, December 7, Saturday, December 5 and Friday, December 4, 2026 — Region 1 results via the Kentucky High School Sports scoreboard. A few Saturday and Tuesday games still have no score reported — they’re listed below the finals.",
+  "finals_lede": "Thursday, December 10, Tuesday, December 8, Monday, December 7, Saturday, December 5 and Friday, December 4, 2026 — Region 1 results via the Kentucky High School Sports scoreboard. A few Saturday and Tuesday games still have no score reported — they’re listed below the finals.",
   "today": {
     "boys": [
-      {
-        "away": "Mayfield",
-        "connector": "at",
-        "home": "Dawson Springs",
-        "status": "scheduled",
-        "time": "7:30 PM"
-      },
       {
         "away": "Murray",
         "connector": "at",
         "home": "Fulton County",
-        "status": "scheduled",
+        "note": "LIVE · 1st 2:40 — Murray leads 16–11",
+        "status": "live",
         "time": "7:30 PM"
       },
       {
         "away": "Carlisle County",
         "connector": "at",
         "home": "Paducah Tilghman",
-        "status": "scheduled",
+        "note": "LIVE · 2nd — Carlisle County leads 16–13",
+        "status": "live",
         "time": "7:30 PM"
-      }
-    ],
-    "girls": [
+      },
       {
         "away": "Mayfield",
         "connector": "at",
         "home": "Dawson Springs",
         "status": "scheduled",
-        "time": "6:00 PM"
-      },
+        "time": "7:30 PM"
+      }
+    ],
+    "girls": [
       {
         "away": "Paducah Tilghman",
         "connector": "at",
@@ -512,22 +531,15 @@
         "time": "7:30 PM"
       },
       {
-        "away": "Murray",
-        "connector": "at",
-        "home": "Fulton County",
-        "status": "live",
-        "time": "6:00 PM",
-        "note": "LIVE · 2nd quarter — Murray leads 30–11"
-      },
-      {
-        "away": "Opponent TBA",
+        "away": "Trigg County",
         "connector": "at",
         "home": "Graves County",
-        "status": "scheduled",
+        "note": "LIVE · 2nd 1:45 — Graves County leads 39–13",
+        "status": "live",
         "time": "6:00 PM"
       },
       {
-        "away": "Trigg County",
+        "away": "Opponent TBA",
         "connector": "at",
         "home": "Graves County",
         "status": "scheduled",
@@ -537,5 +549,5 @@
   },
   "today_label": "Thursday, December 10, 2026",
   "today_lede": "Thursday, December 10, 2026 — slate via the Kentucky High School Sports scoreboard. Times are Central.",
-  "updated_as_of": "Thursday, December 10, 2026, 6:48 PM CT"
+  "updated_as_of": "Thursday, December 10, 2026, 7:48 PM CT"
 }
