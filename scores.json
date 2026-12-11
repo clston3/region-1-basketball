@@ -515,8 +515,9 @@
         "away": "Murray",
         "connector": "at",
         "home": "Fulton County",
-        "status": "scheduled",
-        "time": "6:00 PM"
+        "status": "live",
+        "time": "6:00 PM",
+        "note": "LIVE · 2nd quarter — Murray leads 30–11"
       },
       {
         "away": "Opponent TBA",
@@ -536,5 +537,5 @@
   },
   "today_label": "Thursday, December 10, 2026",
   "today_lede": "Thursday, December 10, 2026 — slate via the Kentucky High School Sports scoreboard. Times are Central.",
-  "updated_as_of": "Thursday, December 10, 2026, 12:51 AM CT"
+  "updated_as_of": "Thursday, December 10, 2026, 6:48 PM CT"
 }
