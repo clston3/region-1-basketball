@@ -68,6 +68,9 @@ Finals blocks, in display order:
 - Dec 4 Hoopfest opponents are TBA on the scoreboard; the verified
   matchups are McCracken vs Huntsville (AL) and Marshall vs McCallie
   (TN). Keep those instead of "TBA".
+- **Dec 11 boys: Graves County 80, St. Mary 70** (verified on
+  ArbiterLive, flagged by Cory Dec 12). The scoreboard lists it as
+  64–61 — wrong. Never put 64–61 back for that game.
 
 ## Known issues carried over from the artifact (not fixed here)
 
