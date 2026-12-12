@@ -75,6 +75,7 @@ h2 .accent{color:var(--crimson)}
 .source b{font-size:16px;display:block}
 .source p{margin:4px 0 8px;font-size:13px;color:var(--muted)}
 .source .go{font-weight:700;font-size:13px;color:var(--crimson)}
+.source.stat{border-left:6px solid var(--gold)}
 
 /* Spotlight */
 .spotlight{background:var(--surface);border:2px solid var(--crimson);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow)}
