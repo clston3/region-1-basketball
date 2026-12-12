@@ -572,10 +572,14 @@
       },
       {
         "away": "Ballard Memorial",
+        "away_score": 59,
         "connector": "at",
         "home": "Christian Fellowship",
-        "status": "scheduled",
-        "time": "7:30 PM"
+        "home_score": 21,
+        "note": "Bombers roll big on the road",
+        "status": "final",
+        "time": "7:30 PM",
+        "winner": "away"
       },
       {
         "away": "Fulton County",
@@ -692,5 +696,5 @@
   },
   "today_label": "Friday, December 11, 2026",
   "today_lede": "Friday, December 11, 2026 \u2014 slate via the Kentucky High School Sports scoreboard. Times are Central.",
-  "updated_as_of": "Friday, December 11, 2026, 9:48 PM CT"
+  "updated_as_of": "Friday, December 11, 2026, 10:48 PM CT"
 }
