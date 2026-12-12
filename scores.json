@@ -593,28 +593,38 @@
       },
       {
         "away": "Marshall County",
+        "away_score": 25,
         "connector": "at",
         "home": "McCracken County",
-        "note": "LIVE \u00b7 4th 2:45 \u2014 McCracken County leads 32\u201319",
-        "status": "live",
-        "time": "7:30 PM"
+        "home_score": 36,
+        "note": "Mustangs close it out at home in Paducah",
+        "status": "final",
+        "time": "7:30 PM",
+        "winner": "home"
       },
       {
         "away": "Graves County",
+        "away_score": 64,
         "connector": "at",
         "home": "St. Mary",
-        "note": "LIVE \u00b7 4th \u2014 tied 43\u201343",
-        "status": "live",
-        "time": "7:30 PM"
+        "home_score": 61,
+        "note": "Eagles edge the Vikings in a close one in Paducah",
+        "status": "final",
+        "time": "7:30 PM",
+        "winner": "away"
       }
     ],
     "girls": [
       {
         "away": "Hickman County",
+        "away_score": 38,
         "connector": "at",
         "home": "Carlisle County",
-        "status": "scheduled",
-        "time": "6:00 PM"
+        "home_score": 63,
+        "note": "Lady Comets win big at home in Bardwell",
+        "status": "final",
+        "time": "6:00 PM",
+        "winner": "home"
       },
       {
         "away": "Ballard Memorial",
@@ -682,5 +692,5 @@
   },
   "today_label": "Friday, December 11, 2026",
   "today_lede": "Friday, December 11, 2026 \u2014 slate via the Kentucky High School Sports scoreboard. Times are Central.",
-  "updated_as_of": "Friday, December 11, 2026, 8:48 PM CT"
+  "updated_as_of": "Friday, December 11, 2026, 9:48 PM CT"
 }
