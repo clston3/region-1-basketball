@@ -76,6 +76,11 @@ Finals blocks, in display order:
   Independence, KY, at the John Turner Classic in Newport. Paducah
   Community Christian does not play Dec 12. Never list a Roger
   Bacon–Community Christian game or final as a Region 1 game.
+- **Dec 12 boys: Marshall County's opponent is Southwind (TN),**
+  7:30 PM at Reed Conder Gym (MC Showcase; MaxPreps lists it from
+  both schools' sides). Arbiter's Charleston entry is wrong —
+  Charleston (MO) has no Dec 12 game. Never list Charleston for
+  this game.
 
 ## Known issues carried over from the artifact (not fixed here)
 
