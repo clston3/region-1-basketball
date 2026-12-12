@@ -22,11 +22,11 @@
         },
         {
           "away": "Graves County",
-          "away_score": 64,
+          "away_score": 80,
           "connector": "at",
           "home": "St. Mary",
-          "home_score": 61,
-          "note": "Eagles edge the Vikings in a close one in Paducah",
+          "home_score": 70,
+          "note": "Eagles win on the road in Paducah",
           "winner": "away"
         }
       ],
@@ -777,5 +777,5 @@
   },
   "today_label": "Saturday, December 12, 2026",
   "today_lede": "Saturday, December 12, 2026 — slate via the Kentucky High School Sports scoreboard. Times are Central.",
-  "updated_as_of": "Saturday, December 12, 2026, 8:48 AM CT"
+  "updated_as_of": "Saturday, December 12, 2026, 9:33 AM CT"
 }
