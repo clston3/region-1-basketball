@@ -12,6 +12,15 @@
           "winner": "away"
         },
         {
+          "away": "Fulton County",
+          "away_score": 67,
+          "connector": "at",
+          "home": "Community Christian",
+          "home_score": 56,
+          "note": "Pilots win on the road in Paducah",
+          "winner": "away"
+        },
+        {
           "away": "Marshall County",
           "away_score": 25,
           "connector": "at",
@@ -118,14 +127,6 @@
     },
     {
       "games": [
-        {
-          "away": "Fulton County",
-          "connector": "at",
-          "home": "Community Christian",
-          "note": "Pilots on the road in Paducah · score not reported yet",
-          "status": "scheduled",
-          "time": "7:30 PM"
-        },
         {
           "away": "Calloway County",
           "connector": "at",
@@ -777,5 +778,5 @@
   },
   "today_label": "Saturday, December 12, 2026",
   "today_lede": "Saturday, December 12, 2026 — slate via the Kentucky High School Sports scoreboard. Times are Central.",
-  "updated_as_of": "Saturday, December 12, 2026, 9:33 AM CT"
+  "updated_as_of": "Saturday, December 12, 2026, 10:48 AM CT"
 }
