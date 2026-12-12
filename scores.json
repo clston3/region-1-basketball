@@ -639,7 +639,8 @@
         "away": "Marshall County",
         "connector": "at",
         "home": "McCracken County",
-        "status": "scheduled",
+        "note": "LIVE \u00b7 3rd \u2014 Marshall County leads 26\u201321",
+        "status": "live",
         "time": "6:00 PM"
       },
       {
@@ -653,12 +654,13 @@
         "away": "Graves County",
         "connector": "at",
         "home": "St. Mary",
-        "status": "scheduled",
+        "note": "LIVE \u00b7 3rd \u2014 Graves County leads 29\u201320",
+        "status": "live",
         "time": "6:00 PM"
       }
     ]
   },
   "today_label": "Friday, December 11, 2026",
   "today_lede": "Friday, December 11, 2026 \u2014 slate via the Kentucky High School Sports scoreboard. Times are Central.",
-  "updated_as_of": "Friday, December 11, 2026, 12:50 AM CT"
+  "updated_as_of": "Friday, December 11, 2026, 6:48 PM CT"
 }
