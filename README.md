@@ -71,6 +71,11 @@ Finals blocks, in display order:
 - **Dec 11 boys: Graves County 80, St. Mary 70** (verified on
   ArbiterLive, flagged by Cory Dec 12). The scoreboard lists it as
   64–61 — wrong. Never put 64–61 back for that game.
+- **Dec 12: Roger Bacon vs Community Christian is NOT Paducah.**
+  Roger Bacon's Dec 12 opponent is Community Christian Academy of
+  Independence, KY, at the John Turner Classic in Newport. Paducah
+  Community Christian does not play Dec 12. Never list a Roger
+  Bacon–Community Christian game or final as a Region 1 game.
 
 ## Known issues carried over from the artifact (not fixed here)
 
