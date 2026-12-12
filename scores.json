@@ -1,8 +1,6 @@
 {
   "finals": [
     {
-      "type": "group",
-      "label": "Boys — Final · Friday, Dec. 11",
       "games": [
         {
           "away": "Ballard Memorial",
@@ -31,11 +29,11 @@
           "note": "Eagles edge the Vikings in a close one in Paducah",
           "winner": "away"
         }
-      ]
+      ],
+      "label": "Boys — Final · Friday, Dec. 11",
+      "type": "group"
     },
     {
-      "type": "group",
-      "label": "Girls — Final · Friday, Dec. 11",
       "games": [
         {
           "away": "Hickman County",
@@ -100,20 +98,26 @@
           "note": "Lady Eagles win on the road in Paducah",
           "winner": "away"
         }
-      ]
+      ],
+      "label": "Girls — Final · Friday, Dec. 11",
+      "type": "group"
     },
     {
-      "type": "group",
-      "label": "Boys — Friday, Dec. 11 · No score reported yet",
       "games": [
         {
           "away": "Hickman County",
           "connector": "at",
           "home": "Carlisle County",
-          "note": "Falcons on the road in Bardwell · score not reported yet",
-          "status": "scheduled",
+          "note": "Comets 61, Falcons 46 in Bardwell · score reported, final not yet confirmed on the scoreboard",
+          "status": "in_progress",
           "time": "7:30 PM"
-        },
+        }
+      ],
+      "label": "Boys — Friday, Dec. 11 · Awaiting final confirmation",
+      "type": "group"
+    },
+    {
+      "games": [
         {
           "away": "Fulton County",
           "connector": "at",
@@ -130,7 +134,9 @@
           "status": "scheduled",
           "time": "7:30 PM"
         }
-      ]
+      ],
+      "label": "Boys — Friday, Dec. 11 · No score reported yet",
+      "type": "group"
     },
     {
       "games": [
@@ -771,5 +777,5 @@
   },
   "today_label": "Saturday, December 12, 2026",
   "today_lede": "Saturday, December 12, 2026 — slate via the Kentucky High School Sports scoreboard. Times are Central.",
-  "updated_as_of": "Saturday, December 12, 2026, 12:48 AM CT"
+  "updated_as_of": "Saturday, December 12, 2026, 8:48 AM CT"
 }
