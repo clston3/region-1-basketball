@@ -706,7 +706,8 @@
         "away": "Madisonville-North Hopkins",
         "connector": "at",
         "home": "Paducah Tilghman",
-        "status": "scheduled",
+        "note": "LIVE · 4th quarter: Paducah Tilghman 61, Madisonville-North Hopkins 27",
+        "status": "in_progress",
         "time": "3:30 PM"
       },
       {
@@ -756,11 +757,14 @@
       },
       {
         "away": "Muhlenberg County",
+        "away_score": 33,
         "connector": "at",
         "home": "Graves County",
-        "note": "LIVE · 4th quarter, 1:29 left: Graves County 34, Muhlenberg County 29",
-        "status": "in_progress",
-        "time": "2:30 PM"
+        "home_score": 37,
+        "note": "Lady Eagles win at home in Mayfield",
+        "status": "final",
+        "time": "2:30 PM",
+        "winner": "home"
       },
       {
         "away": "Evansville Reitz",
@@ -780,5 +784,5 @@
   },
   "today_label": "Saturday, December 12, 2026",
   "today_lede": "Saturday, December 12, 2026 — slate via the Kentucky High School Sports scoreboard. Times are Central.",
-  "updated_as_of": "Saturday, December 12, 2026, 3:49 PM CT"
+  "updated_as_of": "Saturday, December 12, 2026, 4:49 PM CT"
 }
