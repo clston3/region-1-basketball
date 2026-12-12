@@ -703,13 +703,6 @@
   "today": {
     "boys": [
       {
-        "away": "Roger Bacon (OH)",
-        "connector": "at",
-        "home": "Community Christian",
-        "status": "scheduled",
-        "time": "12:00 PM"
-      },
-      {
         "away": "Madisonville-North Hopkins",
         "connector": "at",
         "home": "Paducah Tilghman",
@@ -778,5 +771,5 @@
   },
   "today_label": "Saturday, December 12, 2026",
   "today_lede": "Saturday, December 12, 2026 — slate via the Kentucky High School Sports scoreboard. Times are Central.",
-  "updated_as_of": "Saturday, December 12, 2026, 10:48 AM CT"
+  "updated_as_of": "Saturday, December 12, 2026, 12:57 PM CT"
 }
