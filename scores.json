@@ -595,7 +595,7 @@
         "away": "Marshall County",
         "connector": "at",
         "home": "McCracken County",
-        "note": "LIVE \u00b7 1st 4:41 \u2014 McCracken County leads 2\u20130",
+        "note": "LIVE \u00b7 4th 2:45 \u2014 McCracken County leads 32\u201319",
         "status": "live",
         "time": "7:30 PM"
       },
@@ -603,7 +603,7 @@
         "away": "Graves County",
         "connector": "at",
         "home": "St. Mary",
-        "note": "LIVE \u00b7 0:09 left in the quarter \u2014 St. Mary leads 4\u20133",
+        "note": "LIVE \u00b7 4th \u2014 tied 43\u201343",
         "status": "live",
         "time": "7:30 PM"
       }
@@ -618,17 +618,25 @@
       },
       {
         "away": "Ballard Memorial",
+        "away_score": 53,
         "connector": "at",
         "home": "Christian Fellowship",
-        "status": "scheduled",
-        "time": "6:00 PM"
+        "home_score": 15,
+        "note": "Lady Bombers roll big on the road",
+        "status": "final",
+        "time": "6:00 PM",
+        "winner": "away"
       },
       {
         "away": "Fulton County",
+        "away_score": 54,
         "connector": "at",
         "home": "Community Christian",
-        "status": "scheduled",
-        "time": "6:00 PM"
+        "home_score": 27,
+        "note": "Lady Pilots win big on the road in Paducah",
+        "status": "final",
+        "time": "6:00 PM",
+        "winner": "away"
       },
       {
         "away": "Calloway County",
@@ -650,10 +658,14 @@
       },
       {
         "away": "Paducah Tilghman",
+        "away_score": 51,
         "connector": "at",
         "home": "Muhlenberg County",
-        "status": "scheduled",
-        "time": "6:00 PM"
+        "home_score": 60,
+        "note": "Lady Tornado fall on the road",
+        "status": "final",
+        "time": "6:00 PM",
+        "winner": "home"
       },
       {
         "away": "Graves County",
@@ -670,5 +682,5 @@
   },
   "today_label": "Friday, December 11, 2026",
   "today_lede": "Friday, December 11, 2026 \u2014 slate via the Kentucky High School Sports scoreboard. Times are Central.",
-  "updated_as_of": "Friday, December 11, 2026, 7:48 PM CT"
+  "updated_as_of": "Friday, December 11, 2026, 8:48 PM CT"
 }
