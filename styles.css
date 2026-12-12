@@ -158,3 +158,68 @@ a.team{text-decoration:none;color:inherit}
 
 /* Team names inside game rows link to that school's ArbiterLive page */
 .game a.team-link{color:inherit;text-decoration:underline;text-underline-offset:2px}
+
+/* ===== Sports Page theme (Layout B, published Dec 12, 2026) ===== */
+:root{
+  --bg:#f7f2e7; --surface:#fdfaf2; --surface2:#efe7d6; --ink:#1a1611; --muted:#60564a;
+  --line:#cbbfa5; --crimson:#b30f2a; --crimson-dark:#8a0b20; --gold:#c9970d; --navy:#14213d;
+  --chip:#fdfaf2; --shadow:none; --radius:4px;
+  --font-body:Georgia,"Times New Roman",Times,serif;
+  --font-condensed:Georgia,"Times New Roman",Times,serif;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#f7f2e7; --surface:#fdfaf2; --surface2:#efe7d6; --ink:#1a1611; --muted:#60564a;
+    --line:#cbbfa5; --crimson:#b30f2a; --crimson-dark:#8a0b20; --gold:#c9970d; --navy:#14213d;
+    --chip:#fdfaf2; --shadow:none; }
+}
+body{background:var(--bg)}
+.hero{background:transparent;color:var(--ink);text-align:center;padding:26px 8px 18px;
+  border-top:5px solid var(--ink);border-bottom:5px double var(--ink);margin-top:14px}
+.hero::before,.hero::after{display:none}
+.hero h1{font-family:Georgia,"Times New Roman",serif;font-size:42px;text-transform:none;letter-spacing:0;line-height:1.05}
+.hero h1 span{color:var(--ink)}
+.hero p.sub{color:var(--muted);font-style:italic;margin:10px auto 0;max-width:560px;font-size:15px}
+.hero-meta{justify-content:center}
+.hero-meta span{background:transparent;border:1px solid var(--line);color:var(--muted);border-radius:2px;
+  font-family:-apple-system,"Segoe UI",Arial,sans-serif;font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+.sponsor{background:var(--surface);border:2px solid var(--ink);border-left:2px solid var(--ink);border-radius:2px}
+.sponsor-name{font-family:Georgia,serif;font-size:17px}
+.sponsor-cta{border-radius:2px}
+.quick{background:var(--bg);border-bottom:2px solid var(--ink)}
+.btn{border-radius:2px;background:transparent;border-color:var(--ink);
+  font-family:-apple-system,"Segoe UI",Arial,sans-serif;font-size:13px;letter-spacing:.03em}
+.btn.primary{background:var(--crimson);border-color:var(--crimson)}
+section{margin-top:30px;border-top:2px solid var(--ink);padding-top:16px}
+h2{font-family:Georgia,serif;font-size:30px;text-transform:none;letter-spacing:0}
+.lede{font-style:italic;font-size:14.5px}
+.date-label{font-family:-apple-system,"Segoe UI",Arial,sans-serif}
+.updated{background:transparent;border:1px solid var(--line);border-radius:2px;font-style:italic}
+.game{background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:11px 2px;margin-bottom:0}
+.time{background:transparent;border-right:1px solid var(--line);border-radius:0}
+.time b{font-family:Georgia,serif}
+.matchup{font-size:16.5px}
+.tag{background:transparent;border-color:var(--gold);color:#7a5200;border-radius:2px}
+@media (prefers-color-scheme: dark){ .tag{background:transparent;color:#7a5200;border-color:var(--gold)} }
+.final-score{font-family:Georgia,serif}
+.source{background:var(--surface);border:1px solid var(--ink);border-radius:2px}
+.source b{font-family:Georgia,serif;font-size:17px}
+.source .go{font-family:-apple-system,"Segoe UI",Arial,sans-serif}
+.spotlight{background:var(--surface);border:2px solid var(--ink);border-radius:2px}
+.spotlight h3{font-family:Georgia,serif;text-transform:none;font-size:25px}
+.toggle{background:transparent;border:1px solid var(--ink);border-radius:2px}
+.toggle button{border-radius:2px;font-family:-apple-system,"Segoe UI",Arial,sans-serif}
+.toggle button.active{background:var(--ink);color:var(--bg)}
+.rank-list,.players,.district{background:var(--surface);border:1px solid var(--ink);border-radius:2px}
+.rank-num{font-family:Georgia,serif}
+.players h3{font-family:Georgia,serif;text-transform:none}
+.search{border-radius:2px;border-color:var(--ink);background:var(--surface)}
+.chip{border-radius:2px;border-color:var(--ink);font-family:-apple-system,"Segoe UI",Arial,sans-serif;font-size:13px}
+.chip.active{background:var(--ink);color:var(--bg)}
+.district-head{background:var(--surface2)}
+.district-head b{font-family:Georgia,serif;text-transform:none}
+.monogram{background:var(--ink);border-radius:2px;font-family:Georgia,serif}
+@media (prefers-color-scheme: dark){ .monogram{background:var(--ink)} }
+.tip{background:var(--surface);border:2px solid var(--ink);border-left:2px solid var(--ink);border-radius:2px}
+.tip-name{font-family:Georgia,serif}
+.tip-cta{border-radius:2px}
+footer{border-top:2px solid var(--ink);font-style:italic}
