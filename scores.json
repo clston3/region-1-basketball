@@ -595,14 +595,16 @@
         "away": "Marshall County",
         "connector": "at",
         "home": "McCracken County",
-        "status": "scheduled",
+        "note": "LIVE \u00b7 1st 4:41 \u2014 McCracken County leads 2\u20130",
+        "status": "live",
         "time": "7:30 PM"
       },
       {
         "away": "Graves County",
         "connector": "at",
         "home": "St. Mary",
-        "status": "scheduled",
+        "note": "LIVE \u00b7 0:09 left in the quarter \u2014 St. Mary leads 4\u20133",
+        "status": "live",
         "time": "7:30 PM"
       }
     ],
@@ -637,11 +639,14 @@
       },
       {
         "away": "Marshall County",
+        "away_score": 48,
         "connector": "at",
         "home": "McCracken County",
-        "note": "LIVE \u00b7 3rd \u2014 Marshall County leads 26\u201321",
-        "status": "live",
-        "time": "6:00 PM"
+        "home_score": 47,
+        "note": "Lady Marshals edge the Lady Mustangs by one in Paducah",
+        "status": "final",
+        "time": "6:00 PM",
+        "winner": "away"
       },
       {
         "away": "Paducah Tilghman",
@@ -652,15 +657,18 @@
       },
       {
         "away": "Graves County",
+        "away_score": 52,
         "connector": "at",
         "home": "St. Mary",
-        "note": "LIVE \u00b7 3rd \u2014 Graves County leads 29\u201320",
-        "status": "live",
-        "time": "6:00 PM"
+        "home_score": 33,
+        "note": "Lady Eagles win on the road in Paducah",
+        "status": "final",
+        "time": "6:00 PM",
+        "winner": "away"
       }
     ]
   },
   "today_label": "Friday, December 11, 2026",
   "today_lede": "Friday, December 11, 2026 \u2014 slate via the Kentucky High School Sports scoreboard. Times are Central.",
-  "updated_as_of": "Friday, December 11, 2026, 6:48 PM CT"
+  "updated_as_of": "Friday, December 11, 2026, 7:48 PM CT"
 }
