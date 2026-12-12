@@ -49,17 +49,35 @@ function filterTeams(){
    Finals blocks: {type:"group", label, games:[...], note?}
                   {type:"note", text}
    Team links: a team name in a game links to that school's ArbiterLive
-   Teams page, but only for the 15 Region 1 schools below (verified
-   Dec 8, 2026 via the KHSAA member directory). Opponents from outside
-   Region 1 have no verified ArbiterLive page, so they render as plain
-   text. St. Mary 20079 is directory-sourced, not visually confirmed. */
+   Teams page. The 15 Region 1 schools were verified Dec 8, 2026 via
+   the KHSAA member directory; opponent schools below were verified
+   Dec 12, 2026 the same way (Kentucky schools) or by opening their
+   ArbiterLive schedule (Tennessee schools). Opponents with no
+   ArbiterLive page (checked Dec 12, 2026: Dyer County TN, Union City
+   TN, Huntsville AL, Triad IL, Charleston MO, Roger Bacon OH,
+   Evansville Reitz IN) render as plain text, as does "Opponent TBA".
+   Add new opponents here as they appear on the slate. */
 var TEAM_LINKS = {
+  /* Region 1 */
   'Carlisle County': 3287, 'Fulton City': 8142, 'Fulton County': 8140,
   'Hickman County': 9964, 'Community Christian': 29203,
   'McCracken County': 42966, 'Paducah Tilghman': 17402, 'St. Mary': 20079,
   'Ballard Memorial': 1147, 'Graves County': 8924, 'Mayfield': 14136,
   'Calloway County': 2964, 'Christian Fellowship': 4262,
-  'Marshall County': 13948, 'Murray': 15520
+  'Marshall County': 13948, 'Murray': 15520,
+  /* Opponents — Kentucky */
+  'Muhlenberg County': 36732, 'Dawson Springs': 5612,
+  'Fort Campbell': 7751, 'Trigg County': 23662,
+  'Todd County Central': 23498, 'University Heights': 24070,
+  'North Hardin': 16217, 'Crittenden County': 5311,
+  'Bullitt Central': 2723, 'Lyon County': 13447,
+  'Daviess County': 5593, 'McLean County': 14203,
+  'Livingston Central': 13082, 'Henderson County': 9810,
+  'Madisonville-North Hopkins': 13564,
+  /* Opponents — Tennessee */
+  'Henry County TN': 9827, 'Lake County (TN)': 12142,
+  'Clarksville (TN)': 4430, 'McCallie (TN)': 14172,
+  'Obion County Central TN': 16880, 'Obion Co. Central TN': 16880
 };
 function teamLink(name){
   var id = TEAM_LINKS[name];
