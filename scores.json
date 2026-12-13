@@ -3,6 +3,107 @@
     {
       "games": [
         {
+          "away": "Madisonville-North Hopkins",
+          "away_score": 38,
+          "connector": "at",
+          "home": "Paducah Tilghman",
+          "home_score": 81,
+          "note": "Tornado roll big at home in Paducah",
+          "winner": "home"
+        }
+      ],
+      "label": "Boys — Final · Saturday, Dec. 12",
+      "type": "group"
+    },
+    {
+      "games": [
+        {
+          "away": "Obion County Central TN",
+          "away_score": 35,
+          "connector": "at",
+          "home": "Calloway County",
+          "home_score": 68,
+          "note": "Lady Lakers roll at home in Murray",
+          "winner": "home"
+        },
+        {
+          "away": "Henderson County",
+          "away_score": 35,
+          "connector": "at",
+          "home": "Carlisle County",
+          "home_score": 39,
+          "note": "Lady Comets win at home in Bardwell",
+          "winner": "home"
+        },
+        {
+          "away": "Madisonville-North Hopkins",
+          "away_score": 39,
+          "connector": "at",
+          "home": "Paducah Tilghman",
+          "home_score": 44,
+          "note": "Lady Tornado win at home in Paducah",
+          "winner": "home"
+        },
+        {
+          "away": "Muhlenberg County",
+          "away_score": 33,
+          "connector": "at",
+          "home": "Graves County",
+          "home_score": 37,
+          "note": "Lady Eagles win at home in Mayfield",
+          "winner": "home"
+        }
+      ],
+      "label": "Girls — Final · Saturday, Dec. 12",
+      "type": "group"
+    },
+    {
+      "games": [
+        {
+          "away": "Obion Co. Central TN",
+          "connector": "at",
+          "home": "Calloway County",
+          "note": "Lakers at home in Murray · score not reported yet",
+          "status": "scheduled",
+          "time": "4:00 PM"
+        },
+        {
+          "away": "Southwind (TN)",
+          "connector": "at",
+          "home": "Marshall County",
+          "note": "Marshals at home in Benton · score not reported yet",
+          "status": "scheduled",
+          "time": "7:30 PM"
+        }
+      ],
+      "label": "Boys — Saturday, Dec. 12 · No score reported yet",
+      "type": "group"
+    },
+    {
+      "games": [
+        {
+          "away": "Evansville Reitz",
+          "connector": "at",
+          "home": "McCracken County",
+          "note": "Lady Mustangs at home in Paducah · score not reported yet",
+          "status": "scheduled",
+          "time": "5:30 PM"
+        },
+        {
+          "away": "Trigg County",
+          "connector": "at",
+          "home": "Marshall County",
+          "note": "Lady Marshals at home in Benton · tip time TBA · score not reported yet",
+          "status": "scheduled",
+          "time": "TBA"
+        }
+      ],
+      "label": "Girls — Saturday, Dec. 12 · No score reported yet",
+      "type": "group"
+    },
+    {
+      "games": [
+        {
           "away": "Hickman County",
           "away_score": 46,
           "connector": "at",
@@ -694,97 +795,12 @@
       "type": "note"
     }
   ],
-  "finals_lede": "Friday, December 11, Thursday, December 10, Tuesday, December 8, Monday, December 7, Saturday, December 5 and Friday, December 4, 2026 — Region 1 results via the Kentucky High School Sports scoreboard. A few Friday, Saturday and Tuesday games still have no score reported — they’re listed below the finals.",
+  "finals_lede": "Saturday, December 12, Friday, December 11, Thursday, December 10, Tuesday, December 8, Monday, December 7, Saturday, December 5 and Friday, December 4, 2026 — Region 1 results via the Kentucky High School Sports scoreboard. A few Saturday, Friday and Tuesday games still have no score reported — they’re listed below the finals.",
   "today": {
-    "boys": [
-      {
-        "away": "Madisonville-North Hopkins",
-        "away_score": 38,
-        "connector": "at",
-        "home": "Paducah Tilghman",
-        "home_score": 81,
-        "note": "Tornado roll big at home in Paducah",
-        "status": "final",
-        "time": "3:30 PM",
-        "winner": "home"
-      },
-      {
-        "away": "Obion Co. Central TN",
-        "connector": "at",
-        "home": "Calloway County",
-        "status": "scheduled",
-        "time": "4:00 PM"
-      },
-      {
-        "away": "Southwind (TN)",
-        "connector": "at",
-        "home": "Marshall County",
-        "status": "scheduled",
-        "time": "7:30 PM"
-      }
-    ],
-    "girls": [
-      {
-        "away": "Obion County Central TN",
-        "away_score": 35,
-        "connector": "at",
-        "home": "Calloway County",
-        "home_score": 68,
-        "note": "Lady Lakers roll at home in Murray",
-        "status": "final",
-        "time": "1:00 PM",
-        "winner": "home"
-      },
-      {
-        "away": "Henderson County",
-        "away_score": 35,
-        "connector": "at",
-        "home": "Carlisle County",
-        "home_score": 39,
-        "note": "Lady Comets win at home in Bardwell",
-        "status": "final",
-        "time": "1:00 PM",
-        "winner": "home"
-      },
-      {
-        "away": "Madisonville-North Hopkins",
-        "away_score": 39,
-        "connector": "at",
-        "home": "Paducah Tilghman",
-        "home_score": 44,
-        "note": "Lady Tornado win at home in Paducah",
-        "status": "final",
-        "time": "2:00 PM",
-        "winner": "home"
-      },
-      {
-        "away": "Muhlenberg County",
-        "away_score": 33,
-        "connector": "at",
-        "home": "Graves County",
-        "home_score": 37,
-        "note": "Lady Eagles win at home in Mayfield",
-        "status": "final",
-        "time": "2:30 PM",
-        "winner": "home"
-      },
-      {
-        "away": "Evansville Reitz",
-        "connector": "at",
-        "home": "McCracken County",
-        "status": "scheduled",
-        "time": "5:30 PM"
-      },
-      {
-        "away": "Trigg County",
-        "connector": "at",
-        "home": "Marshall County",
-        "status": "scheduled",
-        "time": "TBA"
-      }
-    ]
+    "boys": [],
+    "girls": []
   },
-  "today_label": "Saturday, December 12, 2026",
-  "today_lede": "Saturday, December 12, 2026 — slate via the Kentucky High School Sports scoreboard. Times are Central.",
-  "updated_as_of": "Saturday, December 12, 2026, 9:33 PM CT"
+  "today_label": "Sunday, December 13, 2026",
+  "today_lede": "Sunday, December 13, 2026 — no Region 1 games on the Kentucky High School Sports scoreboard today.",
+  "updated_as_of": "Sunday, December 13, 2026, 12:48 AM CT"
 }
