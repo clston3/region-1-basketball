@@ -10,6 +10,15 @@
           "home_score": 81,
           "note": "Tornado roll big at home in Paducah",
           "winner": "home"
+        },
+        {
+          "away": "Obion Co. Central TN",
+          "away_score": 43,
+          "connector": "at",
+          "home": "Calloway County",
+          "home_score": 66,
+          "note": "Lakers win at home in Murray",
+          "winner": "home"
         }
       ],
       "label": "Boys — Final · Saturday, Dec. 12",
@@ -59,14 +68,6 @@
     },
     {
       "games": [
-        {
-          "away": "Obion Co. Central TN",
-          "connector": "at",
-          "home": "Calloway County",
-          "note": "Lakers at home in Murray · score not reported yet",
-          "status": "scheduled",
-          "time": "4:00 PM"
-        },
         {
           "away": "Southwind (TN)",
           "connector": "at",
@@ -868,5 +869,5 @@
   },
   "today_label": "Sunday, December 13, 2026",
   "today_lede": "Sunday, December 13, 2026 — no Region 1 games today. Next up Monday, December 14 — slate below via the Kentucky High School Sports scoreboard. Times are Central.",
-  "updated_as_of": "Sunday, December 13, 2026, 4:05 PM CT"
+  "updated_as_of": "Sunday, December 13, 2026, 5:49 PM CT"
 }
