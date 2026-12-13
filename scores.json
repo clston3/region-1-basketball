@@ -3,6 +3,15 @@
     {
       "games": [
         {
+          "away": "Hickman County",
+          "away_score": 46,
+          "connector": "at",
+          "home": "Carlisle County",
+          "home_score": 61,
+          "note": "Comets win at home in Bardwell",
+          "winner": "home"
+        },
+        {
           "away": "Ballard Memorial",
           "away_score": 59,
           "connector": "at",
@@ -109,20 +118,6 @@
         }
       ],
       "label": "Girls — Final · Friday, Dec. 11",
-      "type": "group"
-    },
-    {
-      "games": [
-        {
-          "away": "Hickman County",
-          "connector": "at",
-          "home": "Carlisle County",
-          "note": "Comets 61, Falcons 46 in Bardwell · score reported, final not yet confirmed on the scoreboard",
-          "status": "in_progress",
-          "time": "7:30 PM"
-        }
-      ],
-      "label": "Boys — Friday, Dec. 11 · Awaiting final confirmation",
       "type": "group"
     },
     {
@@ -731,14 +726,14 @@
     "girls": [
       {
         "away": "Obion County Central TN",
+        "away_score": 35,
         "connector": "at",
         "home": "Calloway County",
+        "home_score": 68,
+        "note": "Lady Lakers roll at home in Murray",
         "status": "final",
         "time": "1:00 PM",
-        "away_score": 35,
-        "home_score": 68,
-        "winner": "home",
-        "note": "Lady Lakers roll at home in Murray"
+        "winner": "home"
       },
       {
         "away": "Henderson County",
@@ -791,5 +786,5 @@
   },
   "today_label": "Saturday, December 12, 2026",
   "today_lede": "Saturday, December 12, 2026 — slate via the Kentucky High School Sports scoreboard. Times are Central.",
-  "updated_as_of": "Saturday, December 12, 2026, 6:35 PM CT"
+  "updated_as_of": "Saturday, December 12, 2026, 9:33 PM CT"
 }
