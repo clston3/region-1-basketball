@@ -733,8 +733,12 @@
         "away": "Obion County Central TN",
         "connector": "at",
         "home": "Calloway County",
-        "status": "scheduled",
-        "time": "1:00 PM"
+        "status": "final",
+        "time": "1:00 PM",
+        "away_score": 35,
+        "home_score": 68,
+        "winner": "home",
+        "note": "Lady Lakers roll at home in Murray"
       },
       {
         "away": "Henderson County",
@@ -787,5 +791,5 @@
   },
   "today_label": "Saturday, December 12, 2026",
   "today_lede": "Saturday, December 12, 2026 — slate via the Kentucky High School Sports scoreboard. Times are Central.",
-  "updated_as_of": "Saturday, December 12, 2026, 5:55 PM CT"
+  "updated_as_of": "Saturday, December 12, 2026, 6:35 PM CT"
 }
