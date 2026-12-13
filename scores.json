@@ -797,10 +797,76 @@
   ],
   "finals_lede": "Saturday, December 12, Friday, December 11, Thursday, December 10, Tuesday, December 8, Monday, December 7, Saturday, December 5 and Friday, December 4, 2026 — Region 1 results via the Kentucky High School Sports scoreboard. A few Saturday, Friday and Tuesday games still have no score reported — they’re listed below the finals.",
   "today": {
-    "boys": [],
-    "girls": []
+    "boys": [
+      {
+        "away": "Ballard Memorial",
+        "connector": "at",
+        "home": "Livingston Central",
+        "note": "Bombers on the road at Livingston Central",
+        "status": "scheduled",
+        "time": "7:15 PM"
+      },
+      {
+        "away": "Community Christian",
+        "connector": "at",
+        "home": "Paducah Tilghman",
+        "note": "Region 1 matchup in Paducah",
+        "status": "scheduled",
+        "time": "7:30 PM"
+      }
+    ],
+    "girls": [
+      {
+        "away": "Opponent TBA",
+        "connector": "at",
+        "home": "Fulton City",
+        "note": "Fulton City at home in Fulton · opponent to be announced",
+        "status": "scheduled",
+        "time": "6:00 PM"
+      },
+      {
+        "away": "Opponent TBA",
+        "connector": "at",
+        "home": "Graves County",
+        "note": "Lady Eagles at home in Mayfield · opponent to be announced",
+        "status": "scheduled",
+        "time": "6:00 PM"
+      },
+      {
+        "away": "Westview (TN)",
+        "connector": "at",
+        "home": "Graves County",
+        "note": "Lady Eagles at home in Mayfield",
+        "status": "scheduled",
+        "time": "6:00 PM"
+      },
+      {
+        "away": "Ballard Memorial",
+        "connector": "at",
+        "home": "Livingston Central",
+        "note": "Lady Bombers on the road at Livingston Central",
+        "status": "scheduled",
+        "time": "6:00 PM"
+      },
+      {
+        "away": "Christian Fellowship",
+        "connector": "at",
+        "home": "Mayfield",
+        "note": "Region 1 matchup at Mayfield",
+        "status": "scheduled",
+        "time": "6:00 PM"
+      },
+      {
+        "away": "Community Christian",
+        "connector": "at",
+        "home": "Paducah Tilghman",
+        "note": "Region 1 matchup in Paducah",
+        "status": "scheduled",
+        "time": "6:00 PM"
+      }
+    ]
   },
   "today_label": "Sunday, December 13, 2026",
-  "today_lede": "Sunday, December 13, 2026 — no Region 1 games on the Kentucky High School Sports scoreboard today.",
-  "updated_as_of": "Sunday, December 13, 2026, 12:48 AM CT"
+  "today_lede": "Sunday, December 13, 2026 — slate via the Kentucky High School Sports scoreboard. Times are Central.",
+  "updated_as_of": "Sunday, December 13, 2026, 2:19 PM CT"
 }
