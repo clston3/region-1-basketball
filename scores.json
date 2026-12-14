@@ -1,6 +1,12 @@
 {
   "finals": [
     {
+      "games": [],
+      "label": "Sunday, Dec. 13",
+      "note": "No Region 1 games were played on Sunday, Dec. 13 \u2014 no finals and no scheduled games on the scoreboard.",
+      "type": "group"
+    },
+    {
       "games": [
         {
           "away": "Madisonville-North Hopkins",
@@ -862,7 +868,7 @@
       }
     ]
   },
-  "today_label": "Sunday, December 13, 2026",
-  "today_lede": "Sunday, December 13, 2026 \u2014 no Region 1 games today. Next up Monday, December 14 \u2014 slate below via the Kentucky High School Sports scoreboard. Times are Central.",
-  "updated_as_of": "Sunday, December 13, 2026, 9:19 PM CT"
+  "today_label": "Monday, December 14, 2026",
+  "today_lede": "Monday, December 14, 2026 \u2014 slate via the Kentucky High School Sports scoreboard. Times are Central.",
+  "updated_as_of": "Monday, December 14, 2026, 4:51 AM CT"
 }
