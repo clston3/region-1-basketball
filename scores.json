@@ -804,7 +804,7 @@
         "away": "Community Christian",
         "connector": "at",
         "home": "Paducah Tilghman",
-        "note": "Region 1 matchup in Paducah \u00b7 LIVE 2nd \u00b7 Community Christian 12, Paducah Tilghman 17",
+        "note": "Region 1 matchup in Paducah \u00b7 LIVE 2nd \u00b7 Community Christian 24, Paducah Tilghman 35",
         "status": "live",
         "time": "LIVE 2nd"
       },
@@ -848,9 +848,9 @@
         "away": "Westview (TN)",
         "connector": "at",
         "home": "Graves County",
-        "note": "Lady Eagles at home in Mayfield \u00b7 LIVE 2nd \u00b7 Westview (TN) 31, Graves County 11",
+        "note": "Lady Eagles at home in Mayfield \u00b7 LIVE 4th 7:17 \u00b7 Westview (TN) 47, Graves County 19",
         "status": "live",
-        "time": "LIVE 2nd"
+        "time": "LIVE 4th 7:17"
       },
       {
         "away": "Ballard Memorial",
@@ -874,5 +874,5 @@
   },
   "today_label": "Monday, December 14, 2026",
   "today_lede": "Monday, December 14, 2026 \u2014 slate via the Kentucky High School Sports scoreboard. Times are Central.",
-  "updated_as_of": "Monday, December 14, 2026, 8:04 PM CT"
+  "updated_as_of": "Monday, December 14, 2026, 8:19 PM CT"
 }
