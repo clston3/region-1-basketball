@@ -1,6 +1,94 @@
 {
   "finals": [
     {
+      "games": [
+        {
+          "away": "Community Christian",
+          "away_score": 42,
+          "connector": "at",
+          "home": "Paducah Tilghman",
+          "home_score": 58,
+          "note": "Tornado win at home in Paducah",
+          "winner": "home"
+        },
+        {
+          "away": "Ballard Memorial",
+          "away_score": 80,
+          "connector": "at",
+          "home": "Livingston Central",
+          "home_score": 29,
+          "note": "Bombers roll big on the road at Livingston Central",
+          "winner": "away"
+        }
+      ],
+      "label": "Boys \u2014 Final \u00b7 Monday, Dec. 14",
+      "type": "group"
+    },
+    {
+      "games": [
+        {
+          "away": "Community Christian",
+          "away_score": 23,
+          "connector": "at",
+          "home": "Paducah Tilghman",
+          "home_score": 62,
+          "note": "Lady Tornado roll at home in Paducah",
+          "winner": "home"
+        },
+        {
+          "away": "Westview (TN)",
+          "away_score": 58,
+          "connector": "at",
+          "home": "Graves County",
+          "home_score": 28,
+          "note": "Lady Eagles fall at home in Mayfield",
+          "winner": "away"
+        },
+        {
+          "away": "Ballard Memorial",
+          "away_score": 65,
+          "connector": "at",
+          "home": "Livingston Central",
+          "home_score": 46,
+          "note": "Lady Bombers win on the road at Livingston Central",
+          "winner": "away"
+        },
+        {
+          "away": "Christian Fellowship",
+          "away_score": 43,
+          "connector": "at",
+          "home": "Mayfield",
+          "home_score": 80,
+          "note": "Lady Cardinals roll big at home in Mayfield",
+          "winner": "home"
+        }
+      ],
+      "label": "Girls \u2014 Final \u00b7 Monday, Dec. 14",
+      "type": "group"
+    },
+    {
+      "games": [
+        {
+          "away": "Opponent TBA",
+          "connector": "at",
+          "home": "Fulton City",
+          "note": "Fulton City at home in Fulton \u00b7 opponent to be announced \u00b7 score not reported yet",
+          "status": "scheduled",
+          "time": "6:00 PM"
+        },
+        {
+          "away": "Opponent TBA",
+          "connector": "at",
+          "home": "Graves County",
+          "note": "Lady Eagles at home in Mayfield \u00b7 opponent to be announced \u00b7 score not reported yet",
+          "status": "scheduled",
+          "time": "6:00 PM"
+        }
+      ],
+      "label": "Girls \u2014 Monday, Dec. 14 \u00b7 No score reported yet",
+      "type": "group"
+    },
+    {
       "games": [],
       "label": "Sunday, Dec. 13",
       "note": "No Region 1 games were played on Sunday, Dec. 13 \u2014 no finals and no scheduled games on the scoreboard.",
@@ -797,90 +885,118 @@
       "type": "note"
     }
   ],
-  "finals_lede": "Saturday, December 12, Friday, December 11, Thursday, December 10, Tuesday, December 8, Monday, December 7, Saturday, December 5 and Friday, December 4, 2026 \u2014 Region 1 results via the Kentucky High School Sports scoreboard. A few Saturday, Friday and Tuesday games still have no score reported \u2014 they\u2019re listed below the finals.",
+  "finals_lede": "Monday, December 14, Saturday, December 12, Friday, December 11, Thursday, December 10, Tuesday, December 8, Monday, December 7, Saturday, December 5 and Friday, December 4, 2026 \u2014 Region 1 results via the Kentucky High School Sports scoreboard. A few Monday, Saturday, Friday and Tuesday games still have no score reported \u2014 they\u2019re listed below the finals.",
   "today": {
     "boys": [
       {
-        "away": "Community Christian",
-        "away_score": 42,
+        "away": "Hickman County",
         "connector": "at",
-        "home": "Paducah Tilghman",
-        "home_score": 58,
-        "note": "Tornado win at home in Paducah",
-        "status": "final",
-        "winner": "home"
+        "home": "Ballard Memorial",
+        "note": "Falcons on the road in Barlow",
+        "status": "scheduled",
+        "time": "7:30 PM"
       },
       {
-        "away": "Ballard Memorial",
-        "away_score": 80,
+        "away": "Trigg County",
         "connector": "at",
-        "home": "Livingston Central",
-        "home_score": 29,
-        "note": "Bombers roll big on the road at Livingston Central",
-        "status": "final",
-        "winner": "away"
+        "home": "Christian Fellowship",
+        "note": "Eagles at home in Benton",
+        "status": "scheduled",
+        "time": "7:30 PM"
+      },
+      {
+        "away": "Carlisle County",
+        "connector": "at",
+        "home": "Fulton City",
+        "note": "Comets on the road in Fulton",
+        "status": "scheduled",
+        "time": "7:30 PM"
+      },
+      {
+        "away": "Henderson County",
+        "connector": "at",
+        "home": "Graves County",
+        "note": "Eagles at home in Mayfield",
+        "status": "scheduled",
+        "time": "7:30 PM"
+      },
+      {
+        "away": "Murray",
+        "connector": "at",
+        "home": "Marshall County",
+        "note": "Tigers on the road in Benton",
+        "status": "scheduled",
+        "time": "7:30 PM"
+      },
+      {
+        "away": "McCracken County",
+        "connector": "at",
+        "home": "Mayfield",
+        "note": "Mustangs on the road in Mayfield",
+        "status": "scheduled",
+        "time": "7:30 PM"
+      },
+      {
+        "away": "Paducah Tilghman",
+        "connector": "at",
+        "home": "Webster County",
+        "note": "Tornado on the road at Webster County",
+        "status": "scheduled",
+        "time": "7:30 PM"
       }
     ],
     "girls": [
       {
-        "away": "Community Christian",
-        "away_score": 23,
+        "away": "Hickman County",
         "connector": "at",
-        "home": "Paducah Tilghman",
-        "home_score": 62,
-        "note": "Lady Tornado roll at home in Paducah",
-        "status": "final",
-        "winner": "home"
+        "home": "Ballard Memorial",
+        "note": "Lady Falcons on the road in Barlow",
+        "status": "scheduled",
+        "time": "6:00 PM"
       },
       {
-        "away": "Opponent TBA",
+        "away": "Livingston Central",
+        "connector": "at",
+        "home": "Calloway County",
+        "note": "Lady Lakers at home in Murray",
+        "status": "scheduled",
+        "time": "6:00 PM"
+      },
+      {
+        "away": "Carlisle County",
         "connector": "at",
         "home": "Fulton City",
-        "note": "Fulton City at home in Fulton \u00b7 opponent to be announced",
+        "note": "Lady Comets on the road in Fulton",
         "status": "scheduled",
         "time": "6:00 PM"
       },
       {
-        "away": "Opponent TBA",
+        "away": "Murray",
         "connector": "at",
-        "home": "Graves County",
-        "note": "Lady Eagles at home in Mayfield \u00b7 opponent to be announced",
+        "home": "Marshall County",
+        "note": "Lady Tigers on the road in Benton",
         "status": "scheduled",
         "time": "6:00 PM"
       },
       {
-        "away": "Westview (TN)",
-        "away_score": 58,
-        "connector": "at",
-        "home": "Graves County",
-        "home_score": 28,
-        "note": "Lady Eagles fall at home in Mayfield",
-        "status": "final",
-        "winner": "away"
-      },
-      {
-        "away": "Ballard Memorial",
-        "away_score": 65,
-        "connector": "at",
-        "home": "Livingston Central",
-        "home_score": 46,
-        "note": "Lady Bombers win on the road at Livingston Central",
-        "status": "final",
-        "winner": "away"
-      },
-      {
-        "away": "Christian Fellowship",
-        "away_score": 43,
+        "away": "McCracken County",
         "connector": "at",
         "home": "Mayfield",
-        "home_score": 80,
-        "note": "Lady Cardinals roll big at home in Mayfield",
-        "status": "final",
-        "winner": "home"
+        "note": "Lady Mustangs on the road in Mayfield",
+        "status": "scheduled",
+        "time": "6:00 PM"
+      },
+      {
+        "away": "St. Mary",
+        "connector": "at",
+        "home": "Crittenden County",
+        "note": "Lady Vikings on the road at Crittenden County",
+        "status": "scheduled",
+        "time": "7:30 PM"
       }
     ]
   },
-  "today_label": "Monday, December 14, 2026",
-  "today_lede": "Monday, December 14, 2026 \u2014 slate via the Kentucky High School Sports scoreboard. Times are Central.",
-  "updated_as_of": "Monday, December 14, 2026, 10:48 PM CT"
+  "today_label": "Tuesday, December 15, 2026",
+  "today_lede": "Tuesday, December 15, 2026 \u2014 slate via the Kentucky High School Sports scoreboard. Times are Central.",
+  "updated_as_of": "Tuesday, December 15, 2026, 12:48 AM CT"
 }
