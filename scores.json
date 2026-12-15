@@ -804,9 +804,9 @@
         "away": "Community Christian",
         "connector": "at",
         "home": "Paducah Tilghman",
-        "note": "Region 1 matchup in Paducah \u00b7 LIVE 1st 3:30 \u00b7 Community Christian 0, Paducah Tilghman 0",
-        "status": "live",
-        "time": "LIVE 1st 3:30"
+        "note": "Region 1 matchup in Paducah",
+        "status": "scheduled",
+        "time": "7:30 PM"
       },
       {
         "away": "Ballard Memorial",
@@ -822,9 +822,9 @@
         "away": "Community Christian",
         "connector": "at",
         "home": "Paducah Tilghman",
-        "note": "Region 1 matchup in Paducah \u00b7 LIVE 1st 4:50 \u00b7 Community Christian 2, Paducah Tilghman 8",
+        "note": "Region 1 matchup in Paducah \u00b7 LIVE 2nd \u00b7 Community Christian 4, Paducah Tilghman 29",
         "status": "live",
-        "time": "LIVE 1st 4:50"
+        "time": "LIVE 2nd"
       },
       {
         "away": "Opponent TBA",
@@ -870,5 +870,5 @@
   },
   "today_label": "Monday, December 14, 2026",
   "today_lede": "Monday, December 14, 2026 \u2014 slate via the Kentucky High School Sports scoreboard. Times are Central.",
-  "updated_as_of": "Monday, December 14, 2026, 6:18 PM CT"
+  "updated_as_of": "Monday, December 14, 2026, 6:33 PM CT"
 }
