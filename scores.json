@@ -67,28 +67,6 @@
       "type": "group"
     },
     {
-      "games": [
-        {
-          "away": "Opponent TBA",
-          "connector": "at",
-          "home": "Fulton City",
-          "note": "Fulton City at home in Fulton \u00b7 opponent to be announced \u00b7 score not reported yet",
-          "status": "scheduled",
-          "time": "6:00 PM"
-        },
-        {
-          "away": "Opponent TBA",
-          "connector": "at",
-          "home": "Graves County",
-          "note": "Lady Eagles at home in Mayfield \u00b7 opponent to be announced \u00b7 score not reported yet",
-          "status": "scheduled",
-          "time": "6:00 PM"
-        }
-      ],
-      "label": "Girls \u2014 Monday, Dec. 14 \u00b7 No score reported yet",
-      "type": "group"
-    },
-    {
       "games": [],
       "label": "Sunday, Dec. 13",
       "note": "No Region 1 games were played on Sunday, Dec. 13 \u2014 no finals and no scheduled games on the scoreboard.",
@@ -885,7 +863,7 @@
       "type": "note"
     }
   ],
-  "finals_lede": "Monday, December 14, Saturday, December 12, Friday, December 11, Thursday, December 10, Tuesday, December 8, Monday, December 7, Saturday, December 5 and Friday, December 4, 2026 \u2014 Region 1 results via the Kentucky High School Sports scoreboard. A few Monday, Saturday, Friday and Tuesday games still have no score reported \u2014 they\u2019re listed below the finals.",
+  "finals_lede": "Monday, December 14, Saturday, December 12, Friday, December 11, Thursday, December 10, Tuesday, December 8, Monday, December 7, Saturday, December 5 and Friday, December 4, 2026 \u2014 Region 1 results via the Kentucky High School Sports scoreboard. A few Saturday, Friday and Tuesday games still have no score reported \u2014 they\u2019re listed below the finals.",
   "today": {
     "boys": [
       {
@@ -998,5 +976,5 @@
   },
   "today_label": "Tuesday, December 15, 2026",
   "today_lede": "Tuesday, December 15, 2026 \u2014 slate via the Kentucky High School Sports scoreboard. Times are Central.",
-  "updated_as_of": "Tuesday, December 15, 2026, 12:48 AM CT"
+  "updated_as_of": "Tuesday, December 15, 2026, 5:05 PM CT"
 }
