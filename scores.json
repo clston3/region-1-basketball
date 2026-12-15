@@ -802,11 +802,13 @@
     "boys": [
       {
         "away": "Community Christian",
+        "away_score": 42,
         "connector": "at",
         "home": "Paducah Tilghman",
-        "note": "Region 1 matchup in Paducah \u00b7 LIVE 2nd 6:19 \u00b7 Community Christian 32, Paducah Tilghman 51",
-        "status": "live",
-        "time": "LIVE 2nd 6:19"
+        "home_score": 58,
+        "note": "Tornado win at home in Paducah",
+        "status": "final",
+        "winner": "home"
       },
       {
         "away": "Ballard Memorial",
@@ -876,5 +878,5 @@
   },
   "today_label": "Monday, December 14, 2026",
   "today_lede": "Monday, December 14, 2026 \u2014 slate via the Kentucky High School Sports scoreboard. Times are Central.",
-  "updated_as_of": "Monday, December 14, 2026, 8:34 PM CT"
+  "updated_as_of": "Monday, December 14, 2026, 8:48 PM CT"
 }
