@@ -812,11 +812,13 @@
       },
       {
         "away": "Ballard Memorial",
+        "away_score": 80,
         "connector": "at",
         "home": "Livingston Central",
-        "note": "Bombers on the road at Livingston Central",
-        "status": "scheduled",
-        "time": "7:15 PM"
+        "home_score": 29,
+        "note": "Bombers roll big on the road at Livingston Central",
+        "status": "final",
+        "winner": "away"
       }
     ],
     "girls": [
@@ -858,11 +860,13 @@
       },
       {
         "away": "Ballard Memorial",
+        "away_score": 65,
         "connector": "at",
         "home": "Livingston Central",
-        "note": "Lady Bombers on the road at Livingston Central",
-        "status": "scheduled",
-        "time": "6:00 PM"
+        "home_score": 46,
+        "note": "Lady Bombers win on the road at Livingston Central",
+        "status": "final",
+        "winner": "away"
       },
       {
         "away": "Christian Fellowship",
@@ -878,5 +882,5 @@
   },
   "today_label": "Monday, December 14, 2026",
   "today_lede": "Monday, December 14, 2026 \u2014 slate via the Kentucky High School Sports scoreboard. Times are Central.",
-  "updated_as_of": "Monday, December 14, 2026, 8:48 PM CT"
+  "updated_as_of": "Monday, December 14, 2026, 10:48 PM CT"
 }
