@@ -918,25 +918,25 @@
         "away": "Henderson County",
         "connector": "at",
         "home": "Graves County",
-        "note": "Live in Mayfield \u00b7 Graves County 22, Henderson County 24 in the 2nd",
+        "note": "Live in Mayfield \u00b7 Graves County 22, Henderson County 24 in the 3rd",
         "status": "live",
-        "time": "LIVE 2nd"
+        "time": "LIVE 3rd"
       },
       {
         "away": "Murray",
         "connector": "at",
         "home": "Marshall County",
-        "note": "Live in Benton \u00b7 Murray 28, Marshall County 26 in the 3rd",
+        "note": "Live in Benton \u00b7 Murray 41, Marshall County 43 in the 4th",
         "status": "live",
-        "time": "LIVE 3rd"
+        "time": "LIVE 4th"
       },
       {
         "away": "McCracken County",
         "connector": "at",
         "home": "Mayfield",
-        "note": "Live in Mayfield \u00b7 McCracken County 35, Mayfield 33 in the 3rd",
+        "note": "Live in Mayfield \u00b7 McCracken County 55, Mayfield 40 in the 4th",
         "status": "live",
-        "time": "LIVE 3rd"
+        "time": "LIVE 4th"
       },
       {
         "away": "Paducah Tilghman",
@@ -958,11 +958,13 @@
       },
       {
         "away": "Livingston Central",
+        "away_score": 40,
         "connector": "at",
         "home": "Calloway County",
-        "note": "Lady Lakers at home in Murray",
-        "status": "scheduled",
-        "time": "6:00 PM"
+        "home_score": 80,
+        "note": "Lady Lakers roll big at home in Murray",
+        "status": "final",
+        "winner": "home"
       },
       {
         "away": "Carlisle County",
@@ -1006,5 +1008,5 @@
   },
   "today_label": "Tuesday, December 15, 2026",
   "today_lede": "Tuesday, December 15, 2026 \u2014 slate via the Kentucky High School Sports scoreboard. Times are Central.",
-  "updated_as_of": "Tuesday, December 15, 2026, 8:34 PM CT"
+  "updated_as_of": "Tuesday, December 15, 2026, 8:49 PM CT"
 }
