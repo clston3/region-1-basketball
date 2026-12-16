@@ -87,6 +87,13 @@ Finals blocks, in display order:
   74, Christian Fellowship 31 at Trigg County (Wildcat Gym — the
   scoreboard had the site reversed). Never revert these to
   "no score reported."
+- **Wed Dec 16: no Region 1 games.** The scoreboard's Dec 16 page
+  duplicates Thu Dec 17's slate (Fulton City at Crittenden County,
+  Graves County at Paducah Tilghman, Christian Fellowship at the
+  CCA Christmas Tournament — all Dec 17, verified on ArbiterLive/
+  MaxPreps and flagged by Cory Dec 16). Never list those three
+  as Dec 16 games. Watch for the feed duplicating the next day's
+  slate onto today again.
 
 ## Known issues carried over from the artifact (not fixed here)
 
