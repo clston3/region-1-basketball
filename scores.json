@@ -924,11 +924,13 @@
       },
       {
         "away": "Murray",
+        "away_score": 52,
         "connector": "at",
         "home": "Marshall County",
-        "note": "Live in Benton \u00b7 Murray 50, Marshall County 51 in the 4th",
-        "status": "live",
-        "time": "LIVE 4th"
+        "home_score": 51,
+        "note": "Tigers edge the Marshals by one on the road in Benton",
+        "status": "final",
+        "winner": "away"
       },
       {
         "away": "McCracken County",
@@ -952,11 +954,13 @@
     "girls": [
       {
         "away": "Hickman County",
+        "away_score": 28,
         "connector": "at",
         "home": "Ballard Memorial",
-        "note": "Lady Falcons on the road in Barlow",
-        "status": "scheduled",
-        "time": "6:00 PM"
+        "home_score": 57,
+        "note": "Lady Bombers roll at home in Barlow",
+        "status": "final",
+        "winner": "home"
       },
       {
         "away": "Livingston Central",
@@ -1010,5 +1014,5 @@
   },
   "today_label": "Tuesday, December 15, 2026",
   "today_lede": "Tuesday, December 15, 2026 \u2014 slate via the Kentucky High School Sports scoreboard. Times are Central.",
-  "updated_as_of": "Tuesday, December 15, 2026, 9:04 PM CT"
+  "updated_as_of": "Tuesday, December 15, 2026, 9:19 PM CT"
 }
