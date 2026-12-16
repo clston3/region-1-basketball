@@ -81,6 +81,12 @@ Finals blocks, in display order:
   both schools' sides). Arbiter's Charleston entry is wrong —
   Charleston (MO) has no Dec 12 game. Never list Charleston for
   this game.
+- **Dec 15 boys finals (scoreboard never posted them; verified
+  Dec 16 from Ballard Memorial Sports Pics and YourSportsEdge):**
+  Hickman County 55, Ballard Memorial 38 at Barlow; Trigg County
+  74, Christian Fellowship 31 at Trigg County (Wildcat Gym — the
+  scoreboard had the site reversed). Never revert these to
+  "no score reported."
 
 ## Known issues carried over from the artifact (not fixed here)
 
