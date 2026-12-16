@@ -916,25 +916,25 @@
         "away": "Henderson County",
         "connector": "at",
         "home": "Graves County",
-        "note": "Eagles at home in Mayfield",
-        "status": "scheduled",
-        "time": "7:30 PM"
+        "note": "Live in Mayfield \u00b7 Graves County 13, Henderson County 11",
+        "status": "live",
+        "time": "LIVE"
       },
       {
         "away": "Murray",
         "connector": "at",
         "home": "Marshall County",
-        "note": "Live in Benton \u00b7 Marshall County 5, Murray 2 in the 1st",
+        "note": "Live in Benton \u00b7 Marshall County 21, Murray 19 in the 2nd",
         "status": "live",
-        "time": "LIVE 1st 4:25"
+        "time": "LIVE 2nd 5:55"
       },
       {
         "away": "McCracken County",
         "connector": "at",
         "home": "Mayfield",
-        "note": "Live in Mayfield \u00b7 Mayfield 7, McCracken County 6 in the 1st",
+        "note": "Live in Mayfield \u00b7 McCracken County 24, Mayfield 14 in the 2nd",
         "status": "live",
-        "time": "LIVE 1st 3:34"
+        "time": "LIVE 2nd 3:41"
       },
       {
         "away": "Paducah Tilghman",
@@ -964,11 +964,13 @@
       },
       {
         "away": "Carlisle County",
+        "away_score": 78,
         "connector": "at",
         "home": "Fulton City",
-        "note": "Lady Comets on the road in Fulton",
-        "status": "scheduled",
-        "time": "6:00 PM"
+        "home_score": 6,
+        "note": "Lady Comets roll big on the road in Fulton",
+        "status": "final",
+        "winner": "away"
       },
       {
         "away": "Murray",
@@ -1002,5 +1004,5 @@
   },
   "today_label": "Tuesday, December 15, 2026",
   "today_lede": "Tuesday, December 15, 2026 \u2014 slate via the Kentucky High School Sports scoreboard. Times are Central.",
-  "updated_as_of": "Tuesday, December 15, 2026, 7:49 PM CT"
+  "updated_as_of": "Tuesday, December 15, 2026, 8:04 PM CT"
 }
