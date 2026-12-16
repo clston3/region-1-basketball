@@ -926,17 +926,19 @@
         "away": "Murray",
         "connector": "at",
         "home": "Marshall County",
-        "note": "Live in Benton \u00b7 Murray 41, Marshall County 43 in the 4th",
+        "note": "Live in Benton \u00b7 Murray 50, Marshall County 51 in the 4th",
         "status": "live",
         "time": "LIVE 4th"
       },
       {
         "away": "McCracken County",
+        "away_score": 57,
         "connector": "at",
         "home": "Mayfield",
-        "note": "Live in Mayfield \u00b7 McCracken County 55, Mayfield 40 in the 4th",
-        "status": "live",
-        "time": "LIVE 4th"
+        "home_score": 40,
+        "note": "Mustangs win on the road in Mayfield",
+        "status": "final",
+        "winner": "away"
       },
       {
         "away": "Paducah Tilghman",
@@ -1008,5 +1010,5 @@
   },
   "today_label": "Tuesday, December 15, 2026",
   "today_lede": "Tuesday, December 15, 2026 \u2014 slate via the Kentucky High School Sports scoreboard. Times are Central.",
-  "updated_as_of": "Tuesday, December 15, 2026, 8:49 PM CT"
+  "updated_as_of": "Tuesday, December 15, 2026, 9:04 PM CT"
 }
