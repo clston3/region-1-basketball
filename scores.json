@@ -1016,35 +1016,10 @@
   ],
   "finals_lede": "Tuesday, December 15, Monday, December 14, Saturday, December 12, Friday, December 11, Thursday, December 10, Tuesday, December 8, Monday, December 7, Saturday, December 5 and Friday, December 4, 2026 — Region 1 results via the Kentucky High School Sports scoreboard. A few Monday, Saturday, Friday and Tuesday games still have no score reported — they’re listed below the finals.",
   "today": {
-    "boys": [
-      {
-        "away": "Fulton City",
-        "home": "Crittenden County",
-        "connector": "at",
-        "time": "7:30 PM",
-        "status": "scheduled",
-        "note": "Bulldogs on the road at Crittenden County"
-      },
-      {
-        "away": "Graves County",
-        "home": "Paducah Tilghman",
-        "connector": "at",
-        "time": "7:30 PM",
-        "status": "scheduled",
-        "note": "Eagles on the road in Paducah"
-      },
-      {
-        "away": "Christian Fellowship",
-        "home": "Opponent TBA",
-        "connector": "vs",
-        "time": "TBA",
-        "status": "scheduled",
-        "note": "Eagles at the CCA Christmas Tournament · opponent and tip time to be announced"
-      }
-    ],
+    "boys": [],
     "girls": []
   },
   "today_label": "Wednesday, December 16, 2026",
-  "today_lede": "Wednesday, December 16, 2026 — three Region 1 boys games on the Kentucky High School Sports scoreboard today; no girls games. Times are Central.",
-  "updated_as_of": "Wednesday, December 16, 2026, 7:48 AM CT"
+  "today_lede": "Wednesday, December 16, 2026 — no Region 1 games today. Times are Central.",
+  "updated_as_of": "Wednesday, December 16, 2026, 10:20 AM CT"
 }
