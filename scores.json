@@ -916,11 +916,13 @@
       },
       {
         "away": "Henderson County",
+        "away_score": 61,
         "connector": "at",
         "home": "Graves County",
-        "note": "Live in Mayfield \u00b7 Graves County 22, Henderson County 24 in the 3rd",
-        "status": "live",
-        "time": "LIVE 3rd"
+        "home_score": 54,
+        "note": "Eagles fall at home in Mayfield",
+        "status": "final",
+        "winner": "away"
       },
       {
         "away": "Murray",
@@ -944,11 +946,13 @@
       },
       {
         "away": "Paducah Tilghman",
+        "away_score": 53,
         "connector": "at",
         "home": "Webster County",
-        "note": "Tornado on the road at Webster County",
-        "status": "scheduled",
-        "time": "7:30 PM"
+        "home_score": 63,
+        "note": "Tornado fall on the road at Webster County",
+        "status": "final",
+        "winner": "home"
       }
     ],
     "girls": [
@@ -1014,5 +1018,5 @@
   },
   "today_label": "Tuesday, December 15, 2026",
   "today_lede": "Tuesday, December 15, 2026 \u2014 slate via the Kentucky High School Sports scoreboard. Times are Central.",
-  "updated_as_of": "Tuesday, December 15, 2026, 9:19 PM CT"
+  "updated_as_of": "Tuesday, December 15, 2026, 9:34 PM CT"
 }
