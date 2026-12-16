@@ -223,3 +223,8 @@ h2{font-family:Georgia,serif;font-size:30px;text-transform:none;letter-spacing:0
 .tip-name{font-family:Georgia,serif}
 .tip-cta{border-radius:2px}
 footer{border-top:2px solid var(--ink);font-style:italic}
+.promo{margin-top:22px;border:2px solid var(--ink);background:var(--surface);padding:14px}
+.promo-kicker{font-family:-apple-system,"Segoe UI",Arial,sans-serif;font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--crimson);text-transform:uppercase;margin:0 0 10px}
+.promo img{display:block;width:100%;height:auto;border:1px solid var(--ink)}
+.promo h2{margin:14px 0 4px}
+.promo p{margin:0;font-size:15px}
