@@ -1008,15 +1008,17 @@
       },
       {
         "away": "St. Mary",
+        "away_score": 46,
         "connector": "at",
         "home": "Crittenden County",
-        "note": "Lady Vikings on the road at Crittenden County",
-        "status": "scheduled",
-        "time": "7:30 PM"
+        "home_score": 47,
+        "note": "Lady Vikings fall by one on the road at Crittenden County",
+        "status": "final",
+        "winner": "home"
       }
     ]
   },
   "today_label": "Tuesday, December 15, 2026",
   "today_lede": "Tuesday, December 15, 2026 \u2014 slate via the Kentucky High School Sports scoreboard. Times are Central.",
-  "updated_as_of": "Tuesday, December 15, 2026, 9:34 PM CT"
+  "updated_as_of": "Tuesday, December 15, 2026, 11:48 PM CT"
 }
