@@ -974,17 +974,17 @@
         "away": "Murray",
         "connector": "at",
         "home": "Marshall County",
-        "note": "Lady Tigers on the road in Benton",
-        "status": "scheduled",
-        "time": "6:00 PM"
+        "note": "Lady Tigers on the road in Benton \u00b7 LIVE 1st 2:48 \u00b7 Marshall County 15, Murray 7",
+        "status": "live",
+        "time": "LIVE 1st 2:48"
       },
       {
         "away": "McCracken County",
         "connector": "at",
         "home": "Mayfield",
-        "note": "Lady Mustangs on the road in Mayfield",
-        "status": "scheduled",
-        "time": "6:00 PM"
+        "note": "Lady Mustangs on the road in Mayfield \u00b7 LIVE 1st 0:49 \u00b7 McCracken County 12, Mayfield 3",
+        "status": "live",
+        "time": "LIVE 1st 0:49"
       },
       {
         "away": "St. Mary",
@@ -998,5 +998,5 @@
   },
   "today_label": "Tuesday, December 15, 2026",
   "today_lede": "Tuesday, December 15, 2026 \u2014 slate via the Kentucky High School Sports scoreboard. Times are Central.",
-  "updated_as_of": "Tuesday, December 15, 2026, 5:19 PM CT"
+  "updated_as_of": "Tuesday, December 15, 2026, 6:19 PM CT"
 }
