@@ -2,6 +2,12 @@
   "finals": [
     {
       "type": "group",
+      "label": "Wednesday, Dec. 16",
+      "games": [],
+      "note": "No Region 1 games were played on Wednesday, Dec. 16."
+    },
+    {
+      "type": "group",
       "label": "Boys — Final · Tuesday, Dec. 15",
       "games": [
         {
@@ -130,6 +136,8 @@
       ]
     },
     {
+      "type": "group",
+      "label": "Boys — Final · Monday, Dec. 14",
       "games": [
         {
           "away": "Community Christian",
@@ -149,11 +157,11 @@
           "note": "Bombers roll big on the road at Livingston Central",
           "winner": "away"
         }
-      ],
-      "label": "Boys — Final · Monday, Dec. 14",
-      "type": "group"
+      ]
     },
     {
+      "type": "group",
+      "label": "Girls — Final · Monday, Dec. 14",
       "games": [
         {
           "away": "Community Christian",
@@ -191,11 +199,11 @@
           "note": "Lady Cardinals roll big at home in Mayfield",
           "winner": "home"
         }
-      ],
-      "label": "Girls — Final · Monday, Dec. 14",
-      "type": "group"
+      ]
     },
     {
+      "type": "group",
+      "label": "Girls — Monday, Dec. 14 · No score reported yet",
       "games": [
         {
           "away": "Opponent TBA",
@@ -213,17 +221,17 @@
           "status": "scheduled",
           "time": "6:00 PM"
         }
-      ],
-      "label": "Girls — Monday, Dec. 14 · No score reported yet",
-      "type": "group"
+      ]
     },
     {
-      "games": [],
+      "type": "group",
       "label": "Sunday, Dec. 13",
-      "note": "No Region 1 games were played on Sunday, Dec. 13 — no finals and no scheduled games on the scoreboard.",
-      "type": "group"
+      "games": [],
+      "note": "No Region 1 games were played on Sunday, Dec. 13 — no finals and no scheduled games on the scoreboard."
     },
     {
+      "type": "group",
+      "label": "Boys — Final · Saturday, Dec. 12",
       "games": [
         {
           "away": "Madisonville-North Hopkins",
@@ -252,11 +260,11 @@
           "note": "Marshals win at home in Benton",
           "winner": "home"
         }
-      ],
-      "label": "Boys — Final · Saturday, Dec. 12",
-      "type": "group"
+      ]
     },
     {
+      "type": "group",
+      "label": "Girls — Final · Saturday, Dec. 12",
       "games": [
         {
           "away": "Obion County Central TN",
@@ -294,11 +302,11 @@
           "note": "Lady Eagles win at home in Mayfield",
           "winner": "home"
         }
-      ],
-      "label": "Girls — Final · Saturday, Dec. 12",
-      "type": "group"
+      ]
     },
     {
+      "type": "group",
+      "label": "Girls — Saturday, Dec. 12 · No score reported yet",
       "games": [
         {
           "away": "Evansville Reitz",
@@ -316,11 +324,11 @@
           "status": "scheduled",
           "time": "TBA"
         }
-      ],
-      "label": "Girls — Saturday, Dec. 12 · No score reported yet",
-      "type": "group"
+      ]
     },
     {
+      "type": "group",
+      "label": "Boys — Final · Friday, Dec. 11",
       "games": [
         {
           "away": "Hickman County",
@@ -367,11 +375,11 @@
           "note": "Eagles win on the road in Paducah",
           "winner": "away"
         }
-      ],
-      "label": "Boys — Final · Friday, Dec. 11",
-      "type": "group"
+      ]
     },
     {
+      "type": "group",
+      "label": "Girls — Final · Friday, Dec. 11",
       "games": [
         {
           "away": "Hickman County",
@@ -436,11 +444,11 @@
           "note": "Lady Eagles win on the road in Paducah",
           "winner": "away"
         }
-      ],
-      "label": "Girls — Final · Friday, Dec. 11",
-      "type": "group"
+      ]
     },
     {
+      "type": "group",
+      "label": "Boys — Friday, Dec. 11 · No score reported yet",
       "games": [
         {
           "away": "Calloway County",
@@ -450,11 +458,11 @@
           "status": "scheduled",
           "time": "7:30 PM"
         }
-      ],
-      "label": "Boys — Friday, Dec. 11 · No score reported yet",
-      "type": "group"
+      ]
     },
     {
+      "type": "group",
+      "label": "Boys — Final · Thursday, Dec. 10",
       "games": [
         {
           "away": "Carlisle County",
@@ -483,11 +491,11 @@
           "note": "Cardinals roll on the road in Dawson Springs",
           "winner": "away"
         }
-      ],
-      "label": "Boys — Final · Thursday, Dec. 10",
-      "type": "group"
+      ]
     },
     {
+      "type": "group",
+      "label": "Girls — Final · Thursday, Dec. 10",
       "games": [
         {
           "away": "Mayfield",
@@ -525,11 +533,11 @@
           "note": "Lady Eagles roll at home in Mayfield",
           "winner": "home"
         }
-      ],
-      "label": "Girls — Final · Thursday, Dec. 10",
-      "type": "group"
+      ]
     },
     {
+      "type": "group",
+      "label": "Girls — Thursday, Dec. 10 · No score reported yet",
       "games": [
         {
           "away": "Opponent TBA",
@@ -539,17 +547,17 @@
           "status": "scheduled",
           "time": "6:00 PM"
         }
-      ],
-      "label": "Girls — Thursday, Dec. 10 · No score reported yet",
-      "type": "group"
+      ]
     },
     {
-      "games": [],
+      "type": "group",
       "label": "Wednesday, Dec. 9",
-      "note": "No Region 1 games were played on Wednesday, Dec. 9 — no finals and no scheduled games on the scoreboard.",
-      "type": "group"
+      "games": [],
+      "note": "No Region 1 games were played on Wednesday, Dec. 9 — no finals and no scheduled games on the scoreboard."
     },
     {
+      "type": "group",
+      "label": "Boys — Final · Tuesday, Dec. 8",
       "games": [
         {
           "away": "Graves County",
@@ -596,11 +604,11 @@
           "note": "Mustangs roll at home in Paducah",
           "winner": "home"
         }
-      ],
-      "label": "Boys — Final · Tuesday, Dec. 8",
-      "type": "group"
+      ]
     },
     {
+      "type": "group",
+      "label": "Girls — Final · Tuesday, Dec. 8",
       "games": [
         {
           "away": "Graves County",
@@ -656,11 +664,11 @@
           "note": "Lady Tornado roll at home in Paducah",
           "winner": "home"
         }
-      ],
-      "label": "Girls — Final · Tuesday, Dec. 8",
-      "type": "group"
+      ]
     },
     {
+      "type": "group",
+      "label": "Boys — Tuesday, Dec. 8 · No score reported yet",
       "games": [
         {
           "away": "Opponent TBA",
@@ -670,11 +678,11 @@
           "status": "scheduled",
           "time": "7:30 PM"
         }
-      ],
-      "label": "Boys — Tuesday, Dec. 8 · No score reported yet",
-      "type": "group"
+      ]
     },
     {
+      "type": "group",
+      "label": "Girls — Tuesday, Dec. 8 · No score reported yet",
       "games": [
         {
           "away": "Opponent TBA",
@@ -692,11 +700,11 @@
           "status": "scheduled",
           "time": "6:00 PM"
         }
-      ],
-      "label": "Girls — Tuesday, Dec. 8 · No score reported yet",
-      "type": "group"
+      ]
     },
     {
+      "type": "group",
+      "label": "Boys — Final · Monday, Dec. 7",
       "games": [
         {
           "away": "University Heights",
@@ -716,11 +724,11 @@
           "note": "Vikings win at home in Paducah",
           "winner": "home"
         }
-      ],
-      "label": "Boys — Final · Monday, Dec. 7",
-      "type": "group"
+      ]
     },
     {
+      "type": "group",
+      "label": "Girls — Final · Monday, Dec. 7",
       "games": [
         {
           "away": "Ballard Memorial",
@@ -740,21 +748,21 @@
           "note": "Lady Comets win on the road at Mayfield",
           "winner": "away"
         }
-      ],
-      "label": "Girls — Final · Monday, Dec. 7",
-      "type": "group"
+      ]
     },
     {
-      "text": "Still awaiting a reported score from Monday, Dec. 7: Girls — Vienna/Goreville (IL) at Paducah Tilghman (6:00 PM).",
-      "type": "note"
+      "type": "note",
+      "text": "Still awaiting a reported score from Monday, Dec. 7: Girls — Vienna/Goreville (IL) at Paducah Tilghman (6:00 PM)."
     },
     {
-      "games": [],
+      "type": "group",
       "label": "Sunday, Dec. 6",
-      "note": "No Region 1 games were played on Sunday, Dec. 6 — no finals and no scheduled games on the scoreboard.",
-      "type": "group"
+      "games": [],
+      "note": "No Region 1 games were played on Sunday, Dec. 6 — no finals and no scheduled games on the scoreboard."
     },
     {
+      "type": "group",
+      "label": "Boys — Final · Saturday, Dec. 5",
       "games": [
         {
           "away": "North Hardin",
@@ -792,11 +800,11 @@
           "note": "Eagles win on the road in Shepherdsville",
           "winner": "away"
         }
-      ],
-      "label": "Boys — Final · Saturday, Dec. 5",
-      "type": "group"
+      ]
     },
     {
+      "type": "group",
+      "label": "Girls — Final · Saturday, Dec. 5",
       "games": [
         {
           "away": "Carlisle County",
@@ -834,11 +842,11 @@
           "note": "Lady Falcons handle the Lady Pilots in Hickman",
           "winner": "away"
         }
-      ],
-      "label": "Girls — Final · Saturday, Dec. 5",
-      "type": "group"
+      ]
     },
     {
+      "type": "group",
+      "label": "Boys — Saturday, Dec. 5 · No score reported yet",
       "games": [
         {
           "away": "Triad",
@@ -880,11 +888,11 @@
           "status": "scheduled",
           "time": "TBA"
         }
-      ],
-      "label": "Boys — Saturday, Dec. 5 · No score reported yet",
-      "type": "group"
+      ]
     },
     {
+      "type": "group",
+      "label": "Girls — Saturday, Dec. 5 · No score reported yet",
       "games": [
         {
           "away": "Opponent TBA",
@@ -894,11 +902,11 @@
           "status": "scheduled",
           "time": "1:30 PM"
         }
-      ],
-      "label": "Girls — Saturday, Dec. 5 · No score reported yet",
-      "type": "group"
+      ]
     },
     {
+      "type": "group",
+      "label": "Boys — Final · Friday, Dec. 4",
       "games": [
         {
           "away": "Fulton City",
@@ -945,11 +953,11 @@
           "note": "Mustangs come up short in the 10:00 PM Hoopfest game at Marshall County",
           "winner": "away"
         }
-      ],
-      "label": "Boys — Final · Friday, Dec. 4",
-      "type": "group"
+      ]
     },
     {
+      "type": "group",
+      "label": "Girls — Final · Friday, Dec. 4",
       "games": [
         {
           "away": "Fulton City",
@@ -1005,21 +1013,53 @@
           "note": "Lady Rockets edge the Lady Tigers",
           "winner": "away"
         }
-      ],
-      "label": "Girls — Final · Friday, Dec. 4",
-      "type": "group"
+      ]
     },
     {
-      "text": "Score not reported yet for this Dec. 4 game: Boys — Union City (TN) at Calloway County (7:30 PM).",
-      "type": "note"
+      "type": "note",
+      "text": "Score not reported yet for this Dec. 4 game: Boys — Union City (TN) at Calloway County (7:30 PM)."
     }
   ],
   "finals_lede": "Tuesday, December 15, Monday, December 14, Saturday, December 12, Friday, December 11, Thursday, December 10, Tuesday, December 8, Monday, December 7, Saturday, December 5 and Friday, December 4, 2026 — Region 1 results via the Kentucky High School Sports scoreboard. A few Monday, Saturday, Friday and Tuesday games still have no score reported — they’re listed below the finals.",
   "today": {
-    "boys": [],
-    "girls": []
+    "boys": [
+      {
+        "away": "Fulton City",
+        "home": "Crittenden County",
+        "connector": "at",
+        "time": "7:30 PM",
+        "status": "scheduled",
+        "note": "Bulldogs on the road at Crittenden County"
+      },
+      {
+        "away": "Graves County",
+        "home": "Paducah Tilghman",
+        "connector": "at",
+        "time": "7:30 PM",
+        "status": "scheduled",
+        "note": "Eagles on the road in Paducah"
+      },
+      {
+        "away": "Christian Fellowship",
+        "home": "Opponent TBA",
+        "connector": "vs",
+        "time": "TBA",
+        "status": "scheduled",
+        "note": "Eagles at the CCA Christmas Tournament · opponent and tip time to be announced"
+      }
+    ],
+    "girls": [
+      {
+        "away": "Ballard Memorial",
+        "home": "Dawson Springs",
+        "connector": "at",
+        "time": "7:30 PM",
+        "status": "scheduled",
+        "note": "Lady Bombers on the road at Dawson Springs"
+      }
+    ]
   },
-  "today_label": "Wednesday, December 16, 2026",
-  "today_lede": "Wednesday, December 16, 2026 — no Region 1 games today. Times are Central.",
-  "updated_as_of": "Wednesday, December 16, 2026, 10:20 AM CT"
+  "today_label": "Thursday, December 17, 2026",
+  "today_lede": "Thursday, December 17, 2026 — three Region 1 boys games and one girls game on the Kentucky High School Sports scoreboard today. Times are Central.",
+  "updated_as_of": "Thursday, December 17, 2026, 12:48 AM CT"
 }
