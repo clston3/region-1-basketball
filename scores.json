@@ -10,6 +10,15 @@
           "home_score": 63,
           "note": "Tornado win at home in Paducah",
           "winner": "home"
+        },
+        {
+          "away": "Fulton City",
+          "away_score": 10,
+          "connector": "at",
+          "home": "Crittenden County",
+          "home_score": 74,
+          "note": "Bulldogs fall on the road at Crittenden County",
+          "winner": "home"
         }
       ],
       "label": "Boys \u2014 Final \u00b7 Thursday, Dec. 17",
@@ -32,14 +41,6 @@
     },
     {
       "games": [
-        {
-          "away": "Fulton City",
-          "connector": "at",
-          "home": "Crittenden County",
-          "note": "Bulldogs on the road at Crittenden County \u00b7 score not reported yet",
-          "status": "scheduled",
-          "time": "7:30 PM"
-        },
         {
           "away": "Christian Fellowship",
           "connector": "vs",
@@ -1145,5 +1146,5 @@
   },
   "today_label": "Friday, December 18, 2026",
   "today_lede": "Friday, December 18, 2026 \u2014 four Region 1 boys games and four girls games on the Kentucky High School Sports scoreboard today. Times are Central.",
-  "updated_as_of": "Friday, December 18, 2026, 12:51 AM CT"
+  "updated_as_of": "Friday, December 18, 2026, 10:49 AM CT"
 }
