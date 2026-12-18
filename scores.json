@@ -16,6 +16,21 @@
       "type": "group"
     },
     {
+      "games": [
+        {
+          "away": "Ballard Memorial",
+          "away_score": 54,
+          "connector": "at",
+          "home": "Dawson Springs",
+          "home_score": 31,
+          "note": "Lady Bombers win on the road at Dawson Springs",
+          "winner": "away"
+        }
+      ],
+      "label": "Girls \u2014 Final \u00b7 Thursday, Dec. 17",
+      "type": "group"
+    },
+    {
       "games": [],
       "label": "Wednesday, Dec. 16",
       "note": "No Region 1 games were played on Wednesday, Dec. 16.",
@@ -1055,18 +1070,9 @@
         "time": "TBA"
       }
     ],
-    "girls": [
-      {
-        "away": "Ballard Memorial",
-        "connector": "at",
-        "home": "Dawson Springs",
-        "note": "Lady Bombers on the road at Dawson Springs",
-        "status": "scheduled",
-        "time": "7:30 PM"
-      }
-    ]
+    "girls": []
   },
   "today_label": "Thursday, December 17, 2026",
-  "today_lede": "Thursday, December 17, 2026 \u2014 three Region 1 boys games and one girls game on the Kentucky High School Sports scoreboard today. Paducah Tilghman beat Graves County 63\u201352 in Paducah. Times are Central.",
-  "updated_as_of": "Thursday, December 17, 2026, 9:04 PM CT"
+  "today_lede": "Thursday, December 17, 2026 \u2014 three Region 1 boys games and one girls game on the Kentucky High School Sports scoreboard today. Paducah Tilghman beat Graves County 63\u201352 in Paducah, and the Ballard Memorial girls won 54\u201331 at Dawson Springs. Times are Central.",
+  "updated_as_of": "Thursday, December 17, 2026, 9:19 PM CT"
 }
