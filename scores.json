@@ -1077,10 +1077,10 @@
   "today": {
     "boys": [
       {
-        "away": "Opponent TBA",
+        "away": "Cairo (IL)",
         "connector": "at",
         "home": "Fulton County",
-        "note": "Pilots at home in Hickman \u00b7 opponent to be announced",
+        "note": "Pilots at home in Hickman vs Cairo (IL)",
         "status": "scheduled",
         "time": "7:30 PM"
       },
@@ -1119,10 +1119,10 @@
         "time": "3:30 PM"
       },
       {
-        "away": "Opponent TBA",
+        "away": "Cairo (IL)",
         "connector": "at",
         "home": "Fulton County",
-        "note": "Lady Pilots at home in Hickman \u00b7 opponent to be announced",
+        "note": "Lady Pilots at home in Hickman vs Cairo (IL)",
         "status": "scheduled",
         "time": "6:00 PM"
       },
@@ -1141,10 +1141,26 @@
         "note": "Lady Tornado on the road at Crittenden County",
         "status": "scheduled",
         "time": "7:30 PM"
+      },
+      {
+        "away": "Christian Fellowship",
+        "connector": "at",
+        "home": "Lake County (TN)",
+        "note": "Lady Eagles on the road at Lake County (TN)",
+        "status": "scheduled",
+        "time": "TBA"
+      },
+      {
+        "away": "Gleason (TN)",
+        "connector": "at",
+        "home": "St. Mary",
+        "note": "Lady Vikings at home in Paducah vs Gleason (TN)",
+        "status": "scheduled",
+        "time": "TBA"
       }
     ]
   },
   "today_label": "Friday, December 18, 2026",
-  "today_lede": "Friday, December 18, 2026 \u2014 four Region 1 boys games and four girls games on the Kentucky High School Sports scoreboard today. Times are Central.",
-  "updated_as_of": "Friday, December 18, 2026, 10:49 AM CT"
+  "today_lede": "Friday, December 18, 2026 \u2014 four Region 1 boys games and six girls games on the Kentucky High School Sports scoreboard today. Times are Central.",
+  "updated_as_of": "Friday, December 18, 2026, 11:33 AM CT"
 }
