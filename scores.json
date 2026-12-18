@@ -1035,9 +1035,9 @@
         "away": "Graves County",
         "connector": "at",
         "home": "Paducah Tilghman",
-        "note": "LIVE · 2nd 1:03 · Graves County 25, Paducah Tilghman 24 in Paducah",
+        "note": "LIVE · 3rd · Graves County 29, Paducah Tilghman 29 in Paducah",
         "status": "live",
-        "time": "LIVE 2nd"
+        "time": "LIVE 3rd"
       },
       {
         "away": "Christian Fellowship",
@@ -1061,5 +1061,5 @@
   },
   "today_label": "Thursday, December 17, 2026",
   "today_lede": "Thursday, December 17, 2026 — three Region 1 boys games and one girls game on the Kentucky High School Sports scoreboard today. Graves County at Paducah Tilghman is live. Times are Central.",
-  "updated_as_of": "Thursday, December 17, 2026, 8:04 PM CT"
+  "updated_as_of": "Thursday, December 17, 2026, 8:19 PM CT"
 }
