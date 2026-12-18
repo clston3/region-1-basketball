@@ -1107,6 +1107,22 @@
         "note": "Region 1 matchup in Murray",
         "status": "scheduled",
         "time": "7:45 PM"
+      },
+      {
+        "away": "Graves County",
+        "connector": "at",
+        "home": "Dyer County (TN)",
+        "note": "Eagles on the road at Dyer County (TN) \u00b7 tip time TBA",
+        "status": "scheduled",
+        "time": "TBA"
+      },
+      {
+        "away": "McCracken County",
+        "connector": "at",
+        "home": "Obion Co. Central (TN)",
+        "note": "Mustangs on the road at Obion Co. Central (TN) \u00b7 tip time TBA",
+        "status": "scheduled",
+        "time": "TBA"
       }
     ],
     "girls": [
@@ -1157,10 +1173,18 @@
         "note": "Lady Vikings at home in Paducah vs Gleason (TN)",
         "status": "scheduled",
         "time": "TBA"
+      },
+      {
+        "away": "Hickman County",
+        "connector": "at",
+        "home": "Mayfield",
+        "note": "Region 1 matchup in Mayfield \u00b7 tip time TBA",
+        "status": "scheduled",
+        "time": "TBA"
       }
     ]
   },
   "today_label": "Friday, December 18, 2026",
-  "today_lede": "Friday, December 18, 2026 \u2014 four Region 1 boys games and six girls games on the Kentucky High School Sports scoreboard today. Times are Central.",
-  "updated_as_of": "Friday, December 18, 2026, 11:33 AM CT"
+  "today_lede": "Friday, December 18, 2026 \u2014 six Region 1 boys games and seven girls games on the Kentucky High School Sports scoreboard today. Times are Central.",
+  "updated_as_of": "Friday, December 18, 2026, 11:49 AM CT"
 }
