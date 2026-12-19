@@ -95,6 +95,25 @@ Finals blocks, in display order:
   as Dec 16 games. Watch for the feed duplicating the next day's
   slate onto today again.
 
+- **Dec 17/18 girls: Paducah Tilghman at Crittenden County was
+  played Thu Dec 17** (Crittenden County 65, Paducah Tilghman 27,
+  per ArbiterLive). The scoreboard lists that final on its Dec 18
+  page and the Dec 18 7:30 PM game was canceled. Never list it as
+  a Dec 18 game; it belongs in the Dec 17 girls finals.
+- **Sat Dec 19 boys: nine games; the feed misses four and invents
+  one** (flagged by Cory, audited Dec 19 against KyTicker,
+  YourSportsEdge, and MaxPreps). Missing from the feed: Christian
+  Fellowship at Dresden (TN) 12:30 PM CT; Livingston Central at
+  Community Christian (Paducah) 5:00 PM CT; Paducah Tilghman vs
+  Daviess County 5:30 PM CT at the Owensboro Sportscenter;
+  Marshall County vs Louisville Ballard 8:00 PM CT, King of the
+  Bluegrass nightcap at Fairdale. Never drop those four. The
+  feed's "St. Mary at Livingston Central, noon" is wrong: St.
+  Mary hosts Hancock County at 2:00 PM in the St. Mary Christmas
+  Classic in Paducah, and Union County–Hickman County (noon) and
+  Trigg County–Carlisle County (6:00 PM) are neutral-site Classic
+  games in Paducah too.
+
 ## Known issues carried over from the artifact (not fixed here)
 
 - The Mustangs Spotlight still describes Dec 4 games as "Tonight"
