@@ -1299,9 +1299,9 @@
         "away": "Muhlenberg County",
         "connector": "at",
         "home": "Marshall County",
-        "note": "Lady Marshals at home in Benton vs Muhlenberg County",
-        "status": "scheduled",
-        "time": "1:30 PM"
+        "note": "Lady Marshals at home in Benton vs Muhlenberg County \u00b7 LIVE 0\u20130 \u00b7 1:38",
+        "status": "live",
+        "time": "LIVE"
       },
       {
         "away": "Fulton City",
@@ -1339,5 +1339,5 @@
   },
   "today_label": "Saturday, December 19, 2026",
   "today_lede": "Saturday, December 19, 2026 \u2014 nine Region 1 boys games and five girls games today. Times are Central.",
-  "updated_as_of": "Saturday, December 19, 2026, 11:35 AM CT"
+  "updated_as_of": "Saturday, December 19, 2026, 1:20 PM CT"
 }
