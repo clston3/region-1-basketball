@@ -1173,11 +1173,14 @@
       },
       {
         "away": "Christian Fellowship",
+        "away_score": 37,
         "connector": "at",
         "home": "Lake County (TN)",
-        "note": "Lady Eagles on the road at Lake County (TN)",
-        "status": "scheduled",
-        "time": "TBA"
+        "home_score": 57,
+        "note": "Lady Eagles fall on the road at Lake County (TN)",
+        "status": "final",
+        "time": "FINAL",
+        "winner": "home"
       },
       {
         "away": "Gleason (TN)",
@@ -1202,5 +1205,5 @@
   },
   "today_label": "Friday, December 18, 2026",
   "today_lede": "Friday, December 18, 2026 \u2014 six Region 1 boys games and six girls games on the Kentucky High School Sports scoreboard today. Times are Central.",
-  "updated_as_of": "Friday, December 18, 2026, 10:04 PM CT"
+  "updated_as_of": "Friday, December 18, 2026, 11:04 PM CT"
 }
