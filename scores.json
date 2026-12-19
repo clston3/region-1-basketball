@@ -1159,14 +1159,11 @@
       },
       {
         "away": "Paducah Tilghman",
-        "away_score": 27,
         "connector": "at",
         "home": "Crittenden County",
-        "home_score": 65,
-        "note": "Lady Tornado fall on the road at Crittenden County",
-        "status": "final",
-        "time": "FINAL",
-        "winner": "home"
+        "note": "Lady Tornado on the road at Crittenden County",
+        "status": "scheduled",
+        "time": "7:30 PM"
       },
       {
         "away": "Christian Fellowship",
@@ -1196,5 +1193,5 @@
   },
   "today_label": "Friday, December 18, 2026",
   "today_lede": "Friday, December 18, 2026 \u2014 six Region 1 boys games and seven girls games on the Kentucky High School Sports scoreboard today. Times are Central.",
-  "updated_as_of": "Friday, December 18, 2026, 8:49 PM CT"
+  "updated_as_of": "Friday, December 18, 2026, 8:50 PM CT"
 }
