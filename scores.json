@@ -28,6 +28,24 @@
           "home_score": 55,
           "note": "Tigers win at home in Murray",
           "winner": "home"
+        },
+        {
+          "away": "Christian Fellowship",
+          "away_score": 27,
+          "connector": "at",
+          "home": "Community Christian",
+          "home_score": 73,
+          "note": "Community Christian wins big at home in Paducah",
+          "winner": "home"
+        },
+        {
+          "away": "Graves County",
+          "away_score": 51,
+          "connector": "at",
+          "home": "Dyer County (TN)",
+          "home_score": 56,
+          "note": "Eagles fall on the road at Dyer County (TN)",
+          "winner": "home"
         }
       ],
       "label": "Boys \u2014 Final \u00b7 Friday, Dec. 18",
@@ -75,14 +93,6 @@
           "note": "Pilots at home in Hickman vs Cairo (IL) \u00b7 score not reported yet",
           "status": "scheduled",
           "time": "7:30 PM"
-        },
-        {
-          "away": "Graves County",
-          "connector": "at",
-          "home": "Dyer County (TN)",
-          "note": "Eagles on the road at Dyer County (TN) \u00b7 tip time TBA \u00b7 score not reported yet",
-          "status": "scheduled",
-          "time": "TBA"
         },
         {
           "away": "McCracken County",
@@ -1305,5 +1315,5 @@
   },
   "today_label": "Saturday, December 19, 2026",
   "today_lede": "Saturday, December 19, 2026 \u2014 six Region 1 boys games and five girls games on the Kentucky High School Sports scoreboard today. Times are Central.",
-  "updated_as_of": "Saturday, December 19, 2026, 12:48 AM CT"
+  "updated_as_of": "Saturday, December 19, 2026, 8:48 AM CT"
 }
