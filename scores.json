@@ -1146,9 +1146,9 @@
         "away": "Calloway County",
         "connector": "at",
         "home": "Murray",
-        "note": "LIVE 2nd quarter \u00b7 Calloway County 45, Murray 17 \u00b7 Region 1 matchup in Murray",
+        "note": "LIVE 4th quarter \u00b7 Calloway County 60, Murray 30 \u00b7 Region 1 matchup in Murray",
         "status": "live",
-        "time": "LIVE 2nd"
+        "time": "LIVE 4th"
       },
       {
         "away": "Paducah Tilghman",
@@ -1186,5 +1186,5 @@
   },
   "today_label": "Friday, December 18, 2026",
   "today_lede": "Friday, December 18, 2026 \u2014 six Region 1 boys games and seven girls games on the Kentucky High School Sports scoreboard today. Times are Central.",
-  "updated_as_of": "Friday, December 18, 2026, 6:50 PM CT"
+  "updated_as_of": "Friday, December 18, 2026, 7:05 PM CT"
 }
