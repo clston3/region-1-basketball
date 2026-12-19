@@ -1094,23 +1094,23 @@
       },
       {
         "away": "Caldwell County",
-        "away_score": 36,
+        "away_score": 51,
         "connector": "at",
         "home": "Mayfield",
-        "home_score": 38,
-        "note": "Cardinals at home in Mayfield \u00b7 LIVE 4th",
+        "home_score": 52,
+        "note": "Cardinals at home in Mayfield \u00b7 LIVE 4th 0:54",
         "status": "live",
-        "time": "LIVE 4th"
+        "time": "LIVE 4th 0:54"
       },
       {
         "away": "Calloway County",
-        "away_score": 30,
+        "away_score": 40,
         "connector": "at",
         "home": "Murray",
-        "home_score": 42,
-        "note": "Region 1 matchup in Murray \u00b7 LIVE 4th 0:06",
+        "home_score": 50,
+        "note": "Region 1 matchup in Murray \u00b7 LIVE 4th 1:13",
         "status": "live",
-        "time": "LIVE 4th 0:06"
+        "time": "LIVE 4th 1:13"
       },
       {
         "away": "Graves County",
@@ -1159,11 +1159,14 @@
       },
       {
         "away": "Paducah Tilghman",
+        "away_score": 27,
         "connector": "at",
         "home": "Crittenden County",
-        "note": "Lady Tornado on the road at Crittenden County",
-        "status": "scheduled",
-        "time": "7:30 PM"
+        "home_score": 65,
+        "note": "Lady Tornado fall on the road at Crittenden County",
+        "status": "final",
+        "time": "FINAL",
+        "winner": "home"
       },
       {
         "away": "Christian Fellowship",
@@ -1193,5 +1196,5 @@
   },
   "today_label": "Friday, December 18, 2026",
   "today_lede": "Friday, December 18, 2026 \u2014 six Region 1 boys games and seven girls games on the Kentucky High School Sports scoreboard today. Times are Central.",
-  "updated_as_of": "Friday, December 18, 2026, 8:34 PM CT"
+  "updated_as_of": "Friday, December 18, 2026, 8:49 PM CT"
 }
