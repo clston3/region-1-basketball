@@ -1223,25 +1223,25 @@
     "boys": [
       {
         "away": "Union County",
-        "connector": "at",
+        "connector": "vs",
         "home": "Hickman County",
-        "note": "Falcons at home in Clinton vs Union County",
+        "note": "St. Mary Christmas Classic in Paducah",
         "status": "scheduled",
         "time": "12:00 PM"
       },
       {
-        "away": "St. Mary",
+        "away": "Christian Fellowship",
         "connector": "at",
-        "home": "Livingston Central",
-        "note": "Vikings on the road at Livingston Central",
+        "home": "Dresden (TN)",
+        "note": "Eagles on the road at Dresden (TN)",
         "status": "scheduled",
-        "time": "12:00 PM"
+        "time": "12:30 PM"
       },
       {
         "away": "Calloway County",
-        "connector": "at",
+        "connector": "vs",
         "home": "Obion Co. Central (TN)",
-        "note": "Lakers on the road at Obion Co. Central (TN)",
+        "note": "Lakers vs Obion Co. Central (TN)",
         "status": "scheduled",
         "time": "1:00 PM"
       },
@@ -1249,7 +1249,7 @@
         "away": "Hancock County",
         "connector": "at",
         "home": "St. Mary",
-        "note": "Vikings at home in Paducah vs Hancock County",
+        "note": "St. Mary Christmas Classic in Paducah",
         "status": "scheduled",
         "time": "2:00 PM"
       },
@@ -1262,10 +1262,26 @@
         "time": "3:30 PM"
       },
       {
-        "away": "Trigg County",
+        "away": "Livingston Central",
         "connector": "at",
+        "home": "Community Christian",
+        "note": "Warriors at home in Paducah vs Livingston Central",
+        "status": "scheduled",
+        "time": "5:00 PM"
+      },
+      {
+        "away": "Paducah Tilghman",
+        "connector": "vs",
+        "home": "Daviess County",
+        "note": "Blue Tornado vs Daviess County at the Owensboro Sportscenter",
+        "status": "scheduled",
+        "time": "5:30 PM"
+      },
+      {
+        "away": "Trigg County",
+        "connector": "vs",
         "home": "Carlisle County",
-        "note": "Comets at home in Bardwell vs Trigg County",
+        "note": "St. Mary Christmas Classic in Paducah",
         "status": "scheduled",
         "time": "6:00 PM"
       },
@@ -1322,6 +1338,6 @@
     ]
   },
   "today_label": "Saturday, December 19, 2026",
-  "today_lede": "Saturday, December 19, 2026 \u2014 seven Region 1 boys games and five girls games today. Times are Central.",
-  "updated_as_of": "Saturday, December 19, 2026, 11:24 AM CT"
+  "today_lede": "Saturday, December 19, 2026 \u2014 nine Region 1 boys games and five girls games today. Times are Central.",
+  "updated_as_of": "Saturday, December 19, 2026, 11:35 AM CT"
 }
