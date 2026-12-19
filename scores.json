@@ -1094,23 +1094,23 @@
       },
       {
         "away": "Caldwell County",
-        "away_score": 30,
+        "away_score": 36,
         "connector": "at",
         "home": "Mayfield",
-        "home_score": 19,
-        "note": "Cardinals at home in Mayfield \u00b7 LIVE 2nd 2:51",
+        "home_score": 38,
+        "note": "Cardinals at home in Mayfield \u00b7 LIVE 4th",
         "status": "live",
-        "time": "LIVE 2nd 2:51"
+        "time": "LIVE 4th"
       },
       {
         "away": "Calloway County",
-        "away_score": 24,
+        "away_score": 30,
         "connector": "at",
         "home": "Murray",
-        "home_score": 29,
-        "note": "Region 1 matchup in Murray \u00b7 LIVE 3rd 6:40",
+        "home_score": 42,
+        "note": "Region 1 matchup in Murray \u00b7 LIVE 4th 0:06",
         "status": "live",
-        "time": "LIVE 3rd 6:40"
+        "time": "LIVE 4th 0:06"
       },
       {
         "away": "Graves County",
@@ -1193,5 +1193,5 @@
   },
   "today_label": "Friday, December 18, 2026",
   "today_lede": "Friday, December 18, 2026 \u2014 six Region 1 boys games and seven girls games on the Kentucky High School Sports scoreboard today. Times are Central.",
-  "updated_as_of": "Friday, December 18, 2026, 8:19 PM CT"
+  "updated_as_of": "Friday, December 18, 2026, 8:34 PM CT"
 }
