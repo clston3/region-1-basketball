@@ -1086,31 +1086,36 @@
       },
       {
         "away": "Ballard Memorial",
+        "away_score": 38,
         "connector": "at",
         "home": "Lyon County",
-        "note": "Bombers on the road at Lyon County",
-        "status": "scheduled",
-        "time": "7:30 PM"
+        "home_score": 81,
+        "note": "Bombers fall on the road at Lyon County",
+        "status": "final",
+        "time": "FINAL",
+        "winner": "home"
       },
       {
         "away": "Caldwell County",
-        "away_score": 51,
+        "away_score": 53,
         "connector": "at",
         "home": "Mayfield",
-        "home_score": 52,
-        "note": "Cardinals at home in Mayfield \u00b7 LIVE 4th 0:54",
-        "status": "live",
-        "time": "LIVE 4th 0:54"
+        "home_score": 55,
+        "note": "Cardinals win at home in Mayfield",
+        "status": "final",
+        "time": "FINAL",
+        "winner": "home"
       },
       {
         "away": "Calloway County",
-        "away_score": 40,
+        "away_score": 42,
         "connector": "at",
         "home": "Murray",
-        "home_score": 50,
-        "note": "Region 1 matchup in Murray \u00b7 LIVE 4th 1:13",
-        "status": "live",
-        "time": "LIVE 4th 1:13"
+        "home_score": 55,
+        "note": "Tigers win at home in Murray",
+        "status": "final",
+        "time": "FINAL",
+        "winner": "home"
       },
       {
         "away": "Graves County",
@@ -1193,5 +1198,5 @@
   },
   "today_label": "Friday, December 18, 2026",
   "today_lede": "Friday, December 18, 2026 \u2014 six Region 1 boys games and seven girls games on the Kentucky High School Sports scoreboard today. Times are Central.",
-  "updated_as_of": "Friday, December 18, 2026, 8:50 PM CT"
+  "updated_as_of": "Friday, December 18, 2026, 9:04 PM CT"
 }
