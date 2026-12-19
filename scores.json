@@ -1189,15 +1189,18 @@
       },
       {
         "away": "Hickman County",
+        "away_score": 30,
         "connector": "at",
         "home": "Mayfield",
-        "note": "Region 1 matchup in Mayfield \u00b7 tip time TBA",
-        "status": "scheduled",
-        "time": "TBA"
+        "home_score": 46,
+        "note": "Lady Cardinals win at home in Mayfield",
+        "status": "final",
+        "time": "FINAL",
+        "winner": "home"
       }
     ]
   },
   "today_label": "Friday, December 18, 2026",
   "today_lede": "Friday, December 18, 2026 \u2014 six Region 1 boys games and six girls games on the Kentucky High School Sports scoreboard today. Times are Central.",
-  "updated_as_of": "Friday, December 18, 2026, 9:35 PM CT"
+  "updated_as_of": "Friday, December 18, 2026, 10:04 PM CT"
 }
