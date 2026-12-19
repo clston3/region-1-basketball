@@ -1332,17 +1332,17 @@
       },
       {
         "away": "McCracken County",
-        "away_score": 7,
+        "away_score": 16,
         "connector": "at",
         "home": "Paul Laurence Dunbar",
-        "home_score": 11,
-        "note": "Lady Mustangs on the road at Paul Laurence Dunbar · LIVE · 1st quarter",
+        "home_score": 31,
+        "note": "Lady Mustangs on the road at Paul Laurence Dunbar · LIVE · 2nd quarter",
         "status": "live",
-        "time": "LIVE · 1st"
+        "time": "LIVE · 2nd"
       }
     ]
   },
   "today_label": "Saturday, December 19, 2026",
   "today_lede": "Saturday, December 19, 2026 — nine Region 1 boys games and five girls games today. Times are Central.",
-  "updated_as_of": "Saturday, December 19, 2026, 4:18 PM CT"
+  "updated_as_of": "Saturday, December 19, 2026, 4:34 PM CT"
 }
