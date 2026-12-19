@@ -3,6 +3,132 @@
     {
       "games": [
         {
+          "away": "Ballard Memorial",
+          "away_score": 38,
+          "connector": "at",
+          "home": "Lyon County",
+          "home_score": 81,
+          "note": "Bombers fall on the road at Lyon County",
+          "winner": "home"
+        },
+        {
+          "away": "Caldwell County",
+          "away_score": 53,
+          "connector": "at",
+          "home": "Mayfield",
+          "home_score": 55,
+          "note": "Cardinals win at home in Mayfield",
+          "winner": "home"
+        },
+        {
+          "away": "Calloway County",
+          "away_score": 42,
+          "connector": "at",
+          "home": "Murray",
+          "home_score": 55,
+          "note": "Tigers win at home in Murray",
+          "winner": "home"
+        }
+      ],
+      "label": "Boys \u2014 Final \u00b7 Friday, Dec. 18",
+      "type": "group"
+    },
+    {
+      "games": [
+        {
+          "away": "Calloway County",
+          "away_score": 69,
+          "connector": "at",
+          "home": "Murray",
+          "home_score": 37,
+          "note": "Lady Lakers win big on the road in Murray",
+          "winner": "away"
+        },
+        {
+          "away": "Christian Fellowship",
+          "away_score": 37,
+          "connector": "at",
+          "home": "Lake County (TN)",
+          "home_score": 57,
+          "note": "Lady Eagles fall on the road at Lake County (TN)",
+          "winner": "home"
+        },
+        {
+          "away": "Hickman County",
+          "away_score": 30,
+          "connector": "at",
+          "home": "Mayfield",
+          "home_score": 46,
+          "note": "Lady Cardinals win at home in Mayfield",
+          "winner": "home"
+        }
+      ],
+      "label": "Girls \u2014 Final \u00b7 Friday, Dec. 18",
+      "type": "group"
+    },
+    {
+      "games": [
+        {
+          "away": "Cairo (IL)",
+          "connector": "at",
+          "home": "Fulton County",
+          "note": "Pilots at home in Hickman vs Cairo (IL) \u00b7 score not reported yet",
+          "status": "scheduled",
+          "time": "7:30 PM"
+        },
+        {
+          "away": "Graves County",
+          "connector": "at",
+          "home": "Dyer County (TN)",
+          "note": "Eagles on the road at Dyer County (TN) \u00b7 tip time TBA \u00b7 score not reported yet",
+          "status": "scheduled",
+          "time": "TBA"
+        },
+        {
+          "away": "McCracken County",
+          "connector": "at",
+          "home": "Obion Co. Central (TN)",
+          "note": "Mustangs on the road at Obion Co. Central (TN) \u00b7 tip time TBA \u00b7 score not reported yet",
+          "status": "scheduled",
+          "time": "TBA"
+        }
+      ],
+      "label": "Boys \u2014 Friday, Dec. 18 \u00b7 No score reported yet",
+      "type": "group"
+    },
+    {
+      "games": [
+        {
+          "away": "Carlisle County",
+          "connector": "at",
+          "home": "Crittenden County",
+          "note": "Lady Comets on the road at Crittenden County \u00b7 score not reported yet",
+          "status": "scheduled",
+          "time": "3:30 PM"
+        },
+        {
+          "away": "Cairo (IL)",
+          "connector": "at",
+          "home": "Fulton County",
+          "note": "Lady Pilots at home in Hickman vs Cairo (IL) \u00b7 score not reported yet",
+          "status": "scheduled",
+          "time": "6:00 PM"
+        },
+        {
+          "away": "Gleason (TN)",
+          "connector": "at",
+          "home": "St. Mary",
+          "note": "Lady Vikings at home in Paducah vs Gleason (TN) \u00b7 score not reported yet",
+          "status": "scheduled",
+          "time": "TBA"
+        }
+      ],
+      "label": "Girls \u2014 Friday, Dec. 18 \u00b7 No score reported yet",
+      "type": "group"
+    },
+    {
+      "games": [
+        {
           "away": "Graves County",
           "away_score": 52,
           "connector": "at",
@@ -1082,68 +1208,83 @@
       "type": "note"
     }
   ],
-  "finals_lede": "Thursday, December 17, Tuesday, December 15, Monday, December 14, Saturday, December 12, Friday, December 11, Thursday, December 10, Tuesday, December 8, Monday, December 7, Saturday, December 5 and Friday, December 4, 2026 \u2014 Region 1 results via the Kentucky High School Sports scoreboard. A few games from those dates still have no score reported \u2014 they\u2019re listed below the finals.",
+  "finals_lede": "Friday, December 18, Thursday, December 17, Tuesday, December 15, Monday, December 14, Saturday, December 12, Friday, December 11, Thursday, December 10, Tuesday, December 8, Monday, December 7, Saturday, December 5 and Friday, December 4, 2026 \u2014 Region 1 results via the Kentucky High School Sports scoreboard. A few games from those dates still have no score reported \u2014 they\u2019re listed below the finals.",
   "today": {
     "boys": [
       {
-        "away": "Cairo (IL)",
+        "away": "Union County",
         "connector": "at",
-        "home": "Fulton County",
-        "note": "Pilots at home in Hickman vs Cairo (IL)",
+        "home": "Hickman County",
+        "note": "Falcons at home in Clinton vs Union County",
         "status": "scheduled",
-        "time": "7:30 PM"
+        "time": "12:00 PM"
       },
       {
-        "away": "Ballard Memorial",
-        "away_score": 38,
+        "away": "St. Mary",
         "connector": "at",
-        "home": "Lyon County",
-        "home_score": 81,
-        "note": "Bombers fall on the road at Lyon County",
-        "status": "final",
-        "time": "FINAL",
-        "winner": "home"
-      },
-      {
-        "away": "Caldwell County",
-        "away_score": 53,
-        "connector": "at",
-        "home": "Mayfield",
-        "home_score": 55,
-        "note": "Cardinals win at home in Mayfield",
-        "status": "final",
-        "time": "FINAL",
-        "winner": "home"
+        "home": "Livingston Central",
+        "note": "Vikings on the road at Livingston Central",
+        "status": "scheduled",
+        "time": "12:00 PM"
       },
       {
         "away": "Calloway County",
-        "away_score": 42,
-        "connector": "at",
-        "home": "Murray",
-        "home_score": 55,
-        "note": "Tigers win at home in Murray",
-        "status": "final",
-        "time": "FINAL",
-        "winner": "home"
-      },
-      {
-        "away": "Graves County",
-        "connector": "at",
-        "home": "Dyer County (TN)",
-        "note": "Eagles on the road at Dyer County (TN) \u00b7 tip time TBA",
-        "status": "scheduled",
-        "time": "TBA"
-      },
-      {
-        "away": "McCracken County",
         "connector": "at",
         "home": "Obion Co. Central (TN)",
-        "note": "Mustangs on the road at Obion Co. Central (TN) \u00b7 tip time TBA",
+        "note": "Lakers on the road at Obion Co. Central (TN)",
         "status": "scheduled",
-        "time": "TBA"
+        "time": "1:00 PM"
+      },
+      {
+        "away": "Hancock County",
+        "connector": "at",
+        "home": "St. Mary",
+        "note": "Vikings at home in Paducah vs Hancock County",
+        "status": "scheduled",
+        "time": "2:00 PM"
+      },
+      {
+        "away": "Fulton City",
+        "connector": "at",
+        "home": "Heritage Christian Academy (Hopkinsville)",
+        "note": "Bulldogs on the road at Heritage Christian Academy (Hopkinsville)",
+        "status": "scheduled",
+        "time": "3:30 PM"
+      },
+      {
+        "away": "Trigg County",
+        "connector": "at",
+        "home": "Carlisle County",
+        "note": "Comets at home in Bardwell vs Trigg County",
+        "status": "scheduled",
+        "time": "6:00 PM"
       }
     ],
     "girls": [
+      {
+        "away": "Muhlenberg County",
+        "connector": "at",
+        "home": "Marshall County",
+        "note": "Lady Marshals at home in Benton vs Muhlenberg County",
+        "status": "scheduled",
+        "time": "1:30 PM"
+      },
+      {
+        "away": "Fulton City",
+        "connector": "at",
+        "home": "Heritage Christian Academy (Hopkinsville)",
+        "note": "Lady Bulldogs on the road at Heritage Christian Academy (Hopkinsville)",
+        "status": "scheduled",
+        "time": "2:00 PM"
+      },
+      {
+        "away": "Calloway County",
+        "connector": "at",
+        "home": "Trinity Christian Acad. (TN)",
+        "note": "Lady Lakers on the road at Trinity Christian Acad. (TN)",
+        "status": "scheduled",
+        "time": "2:30 PM"
+      },
       {
         "away": "Carlisle County",
         "connector": "at",
@@ -1153,57 +1294,16 @@
         "time": "3:30 PM"
       },
       {
-        "away": "Cairo (IL)",
+        "away": "McCracken County",
         "connector": "at",
-        "home": "Fulton County",
-        "note": "Lady Pilots at home in Hickman vs Cairo (IL)",
+        "home": "Paul Laurence Dunbar",
+        "note": "Lady Mustangs on the road at Paul Laurence Dunbar",
         "status": "scheduled",
-        "time": "6:00 PM"
-      },
-      {
-        "away": "Calloway County",
-        "away_score": 69,
-        "connector": "at",
-        "home": "Murray",
-        "home_score": 37,
-        "note": "Lady Lakers win big on the road in Murray",
-        "status": "final",
-        "time": "FINAL",
-        "winner": "away"
-      },
-      {
-        "away": "Christian Fellowship",
-        "away_score": 37,
-        "connector": "at",
-        "home": "Lake County (TN)",
-        "home_score": 57,
-        "note": "Lady Eagles fall on the road at Lake County (TN)",
-        "status": "final",
-        "time": "FINAL",
-        "winner": "home"
-      },
-      {
-        "away": "Gleason (TN)",
-        "connector": "at",
-        "home": "St. Mary",
-        "note": "Lady Vikings at home in Paducah vs Gleason (TN)",
-        "status": "scheduled",
-        "time": "TBA"
-      },
-      {
-        "away": "Hickman County",
-        "away_score": 30,
-        "connector": "at",
-        "home": "Mayfield",
-        "home_score": 46,
-        "note": "Lady Cardinals win at home in Mayfield",
-        "status": "final",
-        "time": "FINAL",
-        "winner": "home"
+        "time": "5:00 PM"
       }
     ]
   },
-  "today_label": "Friday, December 18, 2026",
-  "today_lede": "Friday, December 18, 2026 \u2014 six Region 1 boys games and six girls games on the Kentucky High School Sports scoreboard today. Times are Central.",
-  "updated_as_of": "Friday, December 18, 2026, 11:04 PM CT"
+  "today_label": "Saturday, December 19, 2026",
+  "today_lede": "Saturday, December 19, 2026 \u2014 six Region 1 boys games and five girls games on the Kentucky High School Sports scoreboard today. Times are Central.",
+  "updated_as_of": "Saturday, December 19, 2026, 12:48 AM CT"
 }
