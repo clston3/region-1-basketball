@@ -1268,6 +1268,14 @@
         "note": "Comets at home in Bardwell vs Trigg County",
         "status": "scheduled",
         "time": "6:00 PM"
+      },
+      {
+        "away": "Marshall County",
+        "connector": "vs",
+        "home": "Ballard",
+        "note": "Marshals vs Louisville Ballard in the King of the Bluegrass nightcap at Fairdale",
+        "status": "scheduled",
+        "time": "8:00 PM"
       }
     ],
     "girls": [
@@ -1314,6 +1322,6 @@
     ]
   },
   "today_label": "Saturday, December 19, 2026",
-  "today_lede": "Saturday, December 19, 2026 \u2014 six Region 1 boys games and five girls games on the Kentucky High School Sports scoreboard today. Times are Central.",
-  "updated_as_of": "Saturday, December 19, 2026, 8:48 AM CT"
+  "today_lede": "Saturday, December 19, 2026 \u2014 seven Region 1 boys games and five girls games today. Times are Central.",
+  "updated_as_of": "Saturday, December 19, 2026, 11:24 AM CT"
 }
