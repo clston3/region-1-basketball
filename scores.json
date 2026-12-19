@@ -34,6 +34,15 @@
           "home_score": 31,
           "note": "Lady Bombers win on the road at Dawson Springs",
           "winner": "away"
+        },
+        {
+          "away": "Paducah Tilghman",
+          "away_score": 27,
+          "connector": "at",
+          "home": "Crittenden County",
+          "home_score": 65,
+          "note": "Lady Tornado fall on the road at Crittenden County \u00b7 played Thursday, Dec. 17 (ArbiterLive); the Friday, Dec. 18 listing was canceled",
+          "winner": "home"
         }
       ],
       "label": "Girls \u2014 Final \u00b7 Thursday, Dec. 17",
@@ -1163,17 +1172,6 @@
         "winner": "away"
       },
       {
-        "away": "Paducah Tilghman",
-        "away_score": 27,
-        "connector": "at",
-        "home": "Crittenden County",
-        "home_score": 65,
-        "note": "Lady Tornado fall on the road at Crittenden County",
-        "status": "final",
-        "time": "FINAL",
-        "winner": "home"
-      },
-      {
         "away": "Christian Fellowship",
         "connector": "at",
         "home": "Lake County (TN)",
@@ -1200,6 +1198,6 @@
     ]
   },
   "today_label": "Friday, December 18, 2026",
-  "today_lede": "Friday, December 18, 2026 \u2014 six Region 1 boys games and seven girls games on the Kentucky High School Sports scoreboard today. Times are Central.",
-  "updated_as_of": "Friday, December 18, 2026, 9:34 PM CT"
+  "today_lede": "Friday, December 18, 2026 \u2014 six Region 1 boys games and six girls games on the Kentucky High School Sports scoreboard today. Times are Central.",
+  "updated_as_of": "Friday, December 18, 2026, 9:35 PM CT"
 }
