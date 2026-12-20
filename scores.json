@@ -1223,11 +1223,14 @@
     "boys": [
       {
         "away": "Union County",
+        "away_score": 62,
         "connector": "vs",
         "home": "Hickman County",
-        "note": "St. Mary Christmas Classic in Paducah",
-        "status": "scheduled",
-        "time": "12:00 PM"
+        "home_score": 50,
+        "note": "Falcons fall vs Union County at the St. Mary Christmas Classic in Paducah",
+        "status": "final",
+        "time": "FINAL",
+        "winner": "away"
       },
       {
         "away": "Christian Fellowship",
@@ -1357,5 +1360,5 @@
   },
   "today_label": "Saturday, December 19, 2026",
   "today_lede": "Saturday, December 19, 2026 \u2014 nine Region 1 boys games and five girls games today. Times are Central.",
-  "updated_as_of": "Saturday, December 19, 2026, 8:19 PM CT"
+  "updated_as_of": "Saturday, December 19, 2026, 8:34 PM CT"
 }
