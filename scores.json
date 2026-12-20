@@ -1261,11 +1261,14 @@
       },
       {
         "away": "Fulton City",
+        "away_score": 40,
         "connector": "at",
         "home": "Heritage Christian Academy (Hopkinsville)",
-        "note": "Bulldogs on the road at Heritage Christian Academy (Hopkinsville)",
-        "status": "scheduled",
-        "time": "3:30 PM"
+        "home_score": 73,
+        "note": "Bulldogs fall on the road at Heritage Christian Academy (Hopkinsville)",
+        "status": "final",
+        "time": "FINAL",
+        "winner": "home"
       },
       {
         "away": "Livingston Central",
@@ -1360,5 +1363,5 @@
   },
   "today_label": "Saturday, December 19, 2026",
   "today_lede": "Saturday, December 19, 2026 \u2014 nine Region 1 boys games and five girls games today. Times are Central.",
-  "updated_as_of": "Saturday, December 19, 2026, 8:34 PM CT"
+  "updated_as_of": "Saturday, December 19, 2026, 10:04 PM CT"
 }
