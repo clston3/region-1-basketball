@@ -1247,11 +1247,14 @@
       },
       {
         "away": "Hancock County",
+        "away_score": 41,
         "connector": "at",
         "home": "St. Mary",
-        "note": "St. Mary Christmas Classic in Paducah",
-        "status": "scheduled",
-        "time": "2:00 PM"
+        "home_score": 94,
+        "note": "Vikings roll big at home in Paducah vs Hancock County at the St. Mary Christmas Classic",
+        "status": "final",
+        "time": "FINAL",
+        "winner": "home"
       },
       {
         "away": "Fulton City",
@@ -1354,5 +1357,5 @@
   },
   "today_label": "Saturday, December 19, 2026",
   "today_lede": "Saturday, December 19, 2026 \u2014 nine Region 1 boys games and five girls games today. Times are Central.",
-  "updated_as_of": "Saturday, December 19, 2026, 8:04 PM CT"
+  "updated_as_of": "Saturday, December 19, 2026, 8:19 PM CT"
 }
