@@ -1324,11 +1324,14 @@
       },
       {
         "away": "Carlisle County",
+        "away_score": 45,
         "connector": "at",
         "home": "Crittenden County",
-        "note": "Lady Comets on the road at Crittenden County",
-        "status": "scheduled",
-        "time": "3:30 PM"
+        "home_score": 46,
+        "note": "Lady Comets fall by one on the road at Crittenden County",
+        "status": "final",
+        "time": "FINAL",
+        "winner": "home"
       },
       {
         "away": "McCracken County",
@@ -1345,5 +1348,5 @@
   },
   "today_label": "Saturday, December 19, 2026",
   "today_lede": "Saturday, December 19, 2026 — nine Region 1 boys games and five girls games today. Times are Central.",
-  "updated_as_of": "Saturday, December 19, 2026, 5:19 PM CT"
+  "updated_as_of": "Saturday, December 19, 2026, 6:19 PM CT"
 }
