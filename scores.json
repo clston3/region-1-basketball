@@ -1320,11 +1320,14 @@
       },
       {
         "away": "Fulton City",
+        "away_score": 43,
         "connector": "at",
         "home": "Heritage Christian Academy (Hopkinsville)",
-        "note": "Lady Bulldogs on the road at Heritage Christian Academy (Hopkinsville)",
-        "status": "scheduled",
-        "time": "2:00 PM"
+        "home_score": 8,
+        "note": "Lady Bulldogs roll big on the road at Heritage Christian Academy (Hopkinsville)",
+        "status": "final",
+        "time": "FINAL",
+        "winner": "away"
       },
       {
         "away": "Calloway County",
@@ -1363,5 +1366,5 @@
   },
   "today_label": "Saturday, December 19, 2026",
   "today_lede": "Saturday, December 19, 2026 \u2014 nine Region 1 boys games and five girls games today. Times are Central.",
-  "updated_as_of": "Saturday, December 19, 2026, 10:04 PM CT"
+  "updated_as_of": "Saturday, December 19, 2026, 10:19 PM CT"
 }
