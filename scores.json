@@ -1,9 +1,18 @@
 {
   "finals": [
     {
-      "games": [],
-      "label": "Sunday, Dec. 20",
-      "note": "No Region 1 games were played on Sunday, Dec. 20 \u2014 no finals and no scheduled games on the scoreboard.",
+      "games": [
+        {
+          "away": "McCracken County",
+          "away_score": 52,
+          "connector": "vs",
+          "home": "Boyle County",
+          "home_score": 41,
+          "note": "Lady Mustangs win at the Queen of the Commonwealth at Bullitt East",
+          "winner": "away"
+        }
+      ],
+      "label": "Girls \u2014 Final \u00b7 Sunday, Dec. 20",
       "type": "group"
     },
     {
@@ -1370,6 +1379,14 @@
   "today": {
     "boys": [
       {
+        "away": "Hancock County",
+        "connector": "vs",
+        "home": "Hickman County",
+        "note": "St. Mary Christmas Classic consolation in Paducah",
+        "status": "scheduled",
+        "time": "12:00 PM"
+      },
+      {
         "away": "Beech",
         "connector": "at",
         "home": "Graves County",
@@ -1378,12 +1395,44 @@
         "time": "12:30 PM"
       },
       {
+        "away": "Mayfield",
+        "connector": "at",
+        "home": "Stewart County (TN)",
+        "note": "Cardinals on the road at Stewart County (TN)",
+        "status": "scheduled",
+        "time": "3:00 PM"
+      },
+      {
+        "away": "Union County",
+        "connector": "vs",
+        "home": "St. Mary",
+        "note": "St. Mary Christmas Classic semifinal in Paducah",
+        "status": "scheduled",
+        "time": "4:00 PM"
+      },
+      {
+        "away": "Bowling Green",
+        "connector": "vs",
+        "home": "McCracken County",
+        "note": "Kate Faupel Colonel Classic at Henderson County",
+        "status": "scheduled",
+        "time": "4:30 PM"
+      },
+      {
         "away": "Ballard Memorial",
         "connector": "at",
         "home": "Daviess County",
         "note": "Bombers on the road at Daviess County",
         "status": "scheduled",
         "time": "5:30 PM"
+      },
+      {
+        "away": "Russellville",
+        "connector": "vs",
+        "home": "Carlisle County",
+        "note": "St. Mary Christmas Classic semifinal in Paducah",
+        "status": "scheduled",
+        "time": "6:00 PM"
       },
       {
         "away": "Murray",
@@ -1404,16 +1453,32 @@
     ],
     "girls": [
       {
+        "away": "McCracken County",
+        "connector": "vs",
+        "home": "Taylor County",
+        "note": "Queen of the Commonwealth at Bullitt East",
+        "status": "scheduled",
+        "time": "2:30 PM"
+      },
+      {
         "away": "Christian Fellowship",
         "connector": "at",
         "home": "Heritage Christian Academy (Hopkinsville)",
         "note": "Lady Eagles on the road at Heritage Christian Academy (Hopkinsville)",
         "status": "scheduled",
         "time": "6:00 PM"
+      },
+      {
+        "away": "Marshall County",
+        "connector": "at",
+        "home": "Notre Dame",
+        "note": "Lady Marshals on the road at Notre Dame",
+        "status": "scheduled",
+        "time": "6:00 PM"
       }
     ]
   },
   "today_label": "Monday, December 21, 2026",
-  "today_lede": "Monday, December 21, 2026 \u2014 slate via the Kentucky High School Sports scoreboard. Times are Central.",
-  "updated_as_of": "Monday, December 21, 2026, 12:51 AM CT"
+  "today_lede": "Monday, December 21, 2026 \u2014 nine boys games and three girls games. Times are Central.",
+  "updated_as_of": "Monday, December 21, 2026, 8:04 AM CT"
 }
