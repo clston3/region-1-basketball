@@ -122,3 +122,5 @@ Finals blocks, in display order:
   before publishing.
 - The footer still says "This page doesn't update itself." Remove or
   reword that sentence once the hourly `scores.json` update is live.
+
+Standing correction (Dec 21, 2026, audited against KyTicker, YourSportsEdge, ArbiterLive — feed misses games): Mon Dec 21 true slate is 9 boys / 3 girls. Feed misses boys Hancock vs Hickman noon, Mayfield at Stewart County (TN) 3:00, Union vs St. Mary 4:00, Bowling Green vs McCracken 4:30 at Henderson, Russellville vs Carlisle 6:00 (St. Mary Classic games in Paducah); girls McCracken vs Taylor County 2:30 at Bullitt East, Marshall at Notre Dame 6:00. Never drop those because feed omits them. Sun Dec 20 girls final McCracken 52, Boyle County 41 at Bullitt East — never revert to "no games Sunday."
