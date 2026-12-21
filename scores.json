@@ -1,6 +1,12 @@
 {
   "finals": [
     {
+      "games": [],
+      "label": "Sunday, Dec. 20",
+      "note": "No Region 1 games were played on Sunday, Dec. 20 \u2014 no finals and no scheduled games on the scoreboard.",
+      "type": "group"
+    },
+    {
       "games": [
         {
           "away": "Union County",
@@ -1362,10 +1368,52 @@
   ],
   "finals_lede": "Saturday, December 19, Friday, December 18, Thursday, December 17, Tuesday, December 15, Monday, December 14, Saturday, December 12, Friday, December 11, Thursday, December 10, Tuesday, December 8, Monday, December 7, Saturday, December 5 and Friday, December 4, 2026 \u2014 Region 1 results via the Kentucky High School Sports scoreboard. A few games from those dates still have no score reported \u2014 they\u2019re listed below the finals.",
   "today": {
-    "boys": [],
-    "girls": []
+    "boys": [
+      {
+        "away": "Beech",
+        "connector": "at",
+        "home": "Graves County",
+        "note": "Eagles at home in Mayfield vs Beech",
+        "status": "scheduled",
+        "time": "12:30 PM"
+      },
+      {
+        "away": "Ballard Memorial",
+        "connector": "at",
+        "home": "Daviess County",
+        "note": "Bombers on the road at Daviess County",
+        "status": "scheduled",
+        "time": "5:30 PM"
+      },
+      {
+        "away": "Murray",
+        "connector": "at",
+        "home": "Ohio County",
+        "note": "Tigers on the road at Ohio County \u00b7 WXMZ Classic",
+        "status": "scheduled",
+        "time": "7:00 PM"
+      },
+      {
+        "away": "Christian Fellowship",
+        "connector": "at",
+        "home": "Heritage Christian Academy (Hopkinsville)",
+        "note": "Eagles on the road at Heritage Christian Academy (Hopkinsville)",
+        "status": "scheduled",
+        "time": "7:30 PM"
+      }
+    ],
+    "girls": [
+      {
+        "away": "Christian Fellowship",
+        "connector": "at",
+        "home": "Heritage Christian Academy (Hopkinsville)",
+        "note": "Lady Eagles on the road at Heritage Christian Academy (Hopkinsville)",
+        "status": "scheduled",
+        "time": "6:00 PM"
+      }
+    ]
   },
-  "today_label": "Sunday, December 20, 2026",
-  "today_lede": "Sunday, December 20, 2026 \u2014 no Region 1 games on the scoreboard today. Times are Central.",
-  "updated_as_of": "Sunday, December 20, 2026, 8:48 PM CT"
+  "today_label": "Monday, December 21, 2026",
+  "today_lede": "Monday, December 21, 2026 \u2014 slate via the Kentucky High School Sports scoreboard. Times are Central.",
+  "updated_as_of": "Monday, December 21, 2026, 12:51 AM CT"
 }
