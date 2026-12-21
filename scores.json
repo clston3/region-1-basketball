@@ -3,6 +3,21 @@
     {
       "games": [
         {
+          "away": "Marshall County",
+          "away_score": 55,
+          "connector": "vs",
+          "home": "Saint Mary's Hall (TX)",
+          "home_score": 83,
+          "note": "Marshals fall to Saint Mary's Hall (TX) in the King of the Bluegrass consolation bracket at Fairdale",
+          "winner": "home"
+        }
+      ],
+      "label": "Boys \u2014 Final \u00b7 Sunday, Dec. 20",
+      "type": "group"
+    },
+    {
+      "games": [
+        {
           "away": "McCracken County",
           "away_score": 52,
           "connector": "vs",
@@ -1375,7 +1390,7 @@
       "type": "note"
     }
   ],
-  "finals_lede": "Saturday, December 19, Friday, December 18, Thursday, December 17, Tuesday, December 15, Monday, December 14, Saturday, December 12, Friday, December 11, Thursday, December 10, Tuesday, December 8, Monday, December 7, Saturday, December 5 and Friday, December 4, 2026 \u2014 Region 1 results via the Kentucky High School Sports scoreboard. A few games from those dates still have no score reported \u2014 they\u2019re listed below the finals.",
+  "finals_lede": "Sunday, December 20, Saturday, December 19, Friday, December 18, Thursday, December 17, Tuesday, December 15, Monday, December 14, Saturday, December 12, Friday, December 11, Thursday, December 10, Tuesday, December 8, Monday, December 7, Saturday, December 5 and Friday, December 4, 2026 \u2014 Region 1 results via the Kentucky High School Sports scoreboard. A few games from those dates still have no score reported \u2014 they\u2019re listed below the finals.",
   "today": {
     "boys": [
       {
@@ -1401,6 +1416,14 @@
         "note": "Cardinals on the road at Stewart County (TN)",
         "status": "scheduled",
         "time": "3:00 PM"
+      },
+      {
+        "away": "Marshall County",
+        "connector": "vs",
+        "home": "Male",
+        "note": "King of the Bluegrass consolation at Fairdale",
+        "status": "scheduled",
+        "time": "3:30 PM"
       },
       {
         "away": "Union County",
@@ -1479,6 +1502,6 @@
     ]
   },
   "today_label": "Monday, December 21, 2026",
-  "today_lede": "Monday, December 21, 2026 \u2014 nine boys games and three girls games. Times are Central.",
-  "updated_as_of": "Monday, December 21, 2026, 8:04 AM CT"
+  "today_lede": "Monday, December 21, 2026 \u2014 ten boys games and three girls games. Times are Central.",
+  "updated_as_of": "Monday, December 21, 2026, 12:35 PM CT"
 }
