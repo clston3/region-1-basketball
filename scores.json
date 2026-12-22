@@ -132,10 +132,10 @@
     {
       "games": [
         {
-          "away": "Beech",
-          "connector": "at",
-          "home": "Graves County",
-          "note": "Eagles at home in Mayfield vs Beech \u00b7 score not reported yet",
+          "away": "Graves County",
+          "connector": "vs",
+          "home": "Beech",
+          "note": "Eagles vs Beech at South Warren \u00b7 score not reported yet",
           "status": "scheduled",
           "time": "12:30 PM"
         }
@@ -1547,18 +1547,26 @@
   "today": {
     "boys": [
       {
-        "away": "Calloway County",
+        "away": "Hickman County",
         "connector": "vs",
+        "home": "University Heights",
+        "note": "Falcons vs University Heights in the St. Mary Christmas Classic fifth-place game in Paducah",
+        "status": "scheduled",
+        "time": "2:00 PM"
+      },
+      {
+        "away": "Calloway County",
+        "connector": "at",
         "home": "Marion (IL)",
-        "note": "Lakers vs Marion (IL) at a neutral site",
+        "note": "Lakers at Marion (IL) in the Southern Illinois Shootout",
         "status": "scheduled",
         "time": "3:00 PM"
       },
       {
         "away": "Ballard Memorial",
-        "connector": "at",
+        "connector": "vs",
         "home": "Whitesville Trinity",
-        "note": "Bombers on the road at Whitesville Trinity",
+        "note": "Bombers vs Whitesville Trinity at the WXMZ Classic at Ohio County",
         "status": "scheduled",
         "time": "4:00 PM"
       },
@@ -1575,6 +1583,14 @@
         "connector": "at",
         "home": "Clarksville Academy (TN)",
         "note": "Cardinals on the road at Clarksville Academy (TN)",
+        "status": "scheduled",
+        "time": "6:00 PM"
+      },
+      {
+        "away": "Carlisle County",
+        "connector": "at",
+        "home": "St. Mary",
+        "note": "Comets at St. Mary for the St. Mary Christmas Classic championship in Paducah",
         "status": "scheduled",
         "time": "6:00 PM"
       },
@@ -1615,6 +1631,6 @@
     ]
   },
   "today_label": "Tuesday, December 22, 2026",
-  "today_lede": "Tuesday, December 22, 2026 \u2014 five boys games and three girls games confirmed so far, plus St. Mary Christmas Classic placement games in Paducah and Marshall County\u2019s King of the Bluegrass finale at Fairdale still to be confirmed. Times are Central.",
-  "updated_as_of": "Tuesday, December 22, 2026, 9:50 AM CT"
+  "today_lede": "Tuesday, December 22, 2026 \u2014 seven boys games and three girls games confirmed so far. Times are Central.",
+  "updated_as_of": "Tuesday, December 22, 2026, 10:51 AM CT"
 }
