@@ -1580,9 +1580,9 @@
         "away": "Daviess County",
         "connector": "at",
         "home": "Murray",
-        "note": "Tigers at home in Murray vs Daviess County",
-        "status": "scheduled",
-        "time": "5:30 PM"
+        "note": "LIVE \u2014 Murray 19, Daviess County 16, 2nd quarter (7:35 left) \u00b7 Tigers at home in Murray vs Daviess County",
+        "status": "live",
+        "time": "2nd 7:35"
       },
       {
         "away": "Mayfield",
@@ -1640,5 +1640,5 @@
   },
   "today_label": "Tuesday, December 22, 2026",
   "today_lede": "Tuesday, December 22, 2026 \u2014 seven boys games and three girls games confirmed so far. Times are Central.",
-  "updated_as_of": "Tuesday, December 22, 2026, 5:34 PM CT"
+  "updated_as_of": "Tuesday, December 22, 2026, 5:49 PM CT"
 }
