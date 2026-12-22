@@ -1552,11 +1552,13 @@
     "boys": [
       {
         "away": "Hickman County",
+        "away_score": 50,
         "connector": "vs",
         "home": "University Heights",
-        "note": "Falcons vs University Heights in the St. Mary Christmas Classic fifth-place game in Paducah",
-        "status": "scheduled",
-        "time": "2:00 PM"
+        "home_score": 53,
+        "note": "Falcons fall to University Heights in the St. Mary Christmas Classic fifth-place game in Paducah",
+        "status": "final",
+        "winner": "home"
       },
       {
         "away": "Calloway County",
@@ -1638,5 +1640,5 @@
   },
   "today_label": "Tuesday, December 22, 2026",
   "today_lede": "Tuesday, December 22, 2026 \u2014 seven boys games and three girls games confirmed so far. Times are Central.",
-  "updated_as_of": "Tuesday, December 22, 2026, 5:19 PM CT"
+  "updated_as_of": "Tuesday, December 22, 2026, 5:34 PM CT"
 }
