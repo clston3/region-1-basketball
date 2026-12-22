@@ -91,6 +91,15 @@
           "home_score": 91,
           "note": "Eagles fall to Oldham County",
           "winner": "home"
+        },
+        {
+          "away": "Graves County",
+          "away_score": 60,
+          "connector": "vs",
+          "home": "Beech",
+          "home_score": 36,
+          "note": "Eagles beat Beech (TN) at South Warren",
+          "winner": "away"
         }
       ],
       "label": "Boys \u2014 Final \u00b7 Monday, Dec. 21",
@@ -127,20 +136,6 @@
         }
       ],
       "label": "Girls \u2014 Final \u00b7 Monday, Dec. 21",
-      "type": "group"
-    },
-    {
-      "games": [
-        {
-          "away": "Graves County",
-          "connector": "vs",
-          "home": "Beech",
-          "note": "Eagles vs Beech at South Warren \u00b7 score not reported yet",
-          "status": "scheduled",
-          "time": "12:30 PM"
-        }
-      ],
-      "label": "Boys \u2014 Monday, Dec. 21 \u00b7 No score reported yet",
       "type": "group"
     },
     {
@@ -1632,5 +1627,5 @@
   },
   "today_label": "Tuesday, December 22, 2026",
   "today_lede": "Tuesday, December 22, 2026 \u2014 seven boys games and three girls games confirmed so far. Times are Central.",
-  "updated_as_of": "Tuesday, December 22, 2026, 10:51 AM CT"
+  "updated_as_of": "Tuesday, December 22, 2026, 1:35 PM CT"
 }
