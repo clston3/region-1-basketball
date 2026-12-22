@@ -1467,9 +1467,9 @@
         "away": "Murray",
         "connector": "at",
         "home": "Ohio County",
-        "note": "Tigers on the road at Ohio County \u00b7 WXMZ Classic \u00b7 LIVE 3rd quarter: Ohio County 52, Murray 33",
+        "note": "Tigers on the road at Ohio County \u00b7 WXMZ Classic \u00b7 LIVE 4th quarter, 3:40 left: Ohio County 66, Murray 47",
         "status": "scheduled",
-        "time": "LIVE 3rd"
+        "time": "LIVE 4th"
       },
       {
         "away": "Christian Fellowship",
@@ -1512,5 +1512,5 @@
   },
   "today_label": "Monday, December 21, 2026",
   "today_lede": "Monday, December 21, 2026 \u2014 ten boys games and three girls games. Times are Central.",
-  "updated_as_of": "Monday, December 21, 2026, 7:48 PM CT"
+  "updated_as_of": "Monday, December 21, 2026, 8:04 PM CT"
 }
