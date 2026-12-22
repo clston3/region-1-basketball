@@ -1618,11 +1618,13 @@
       },
       {
         "away": "Muhlenberg County",
+        "away_score": 45,
         "connector": "at",
         "home": "Calloway County",
-        "note": "Lady Lakers at home in Murray vs Muhlenberg County",
-        "status": "scheduled",
-        "time": "2:30 PM"
+        "home_score": 75,
+        "note": "Lady Lakers roll big at home in Murray vs Muhlenberg County",
+        "status": "final",
+        "winner": "home"
       },
       {
         "away": "Trigg County",
@@ -1636,5 +1638,5 @@
   },
   "today_label": "Tuesday, December 22, 2026",
   "today_lede": "Tuesday, December 22, 2026 \u2014 seven boys games and three girls games confirmed so far. Times are Central.",
-  "updated_as_of": "Tuesday, December 22, 2026, 2:04 PM CT"
+  "updated_as_of": "Tuesday, December 22, 2026, 5:19 PM CT"
 }
