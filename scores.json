@@ -1446,11 +1446,14 @@
       },
       {
         "away": "Ballard Memorial",
+        "away_score": 35,
         "connector": "at",
         "home": "Daviess County",
-        "note": "Bombers on the road at Daviess County",
-        "status": "scheduled",
-        "time": "5:30 PM"
+        "home_score": 67,
+        "note": "Bombers fall on the road at Daviess County",
+        "status": "final",
+        "time": "5:30 PM",
+        "winner": "home"
       },
       {
         "away": "Russellville",
@@ -1464,9 +1467,9 @@
         "away": "Murray",
         "connector": "at",
         "home": "Ohio County",
-        "note": "Tigers on the road at Ohio County \u00b7 WXMZ Classic",
+        "note": "Tigers on the road at Ohio County \u00b7 WXMZ Classic \u00b7 LIVE 2nd quarter: Ohio County 19, Murray 11",
         "status": "scheduled",
-        "time": "7:00 PM"
+        "time": "LIVE 2nd"
       },
       {
         "away": "Christian Fellowship",
@@ -1509,5 +1512,5 @@
   },
   "today_label": "Monday, December 21, 2026",
   "today_lede": "Monday, December 21, 2026 \u2014 ten boys games and three girls games. Times are Central.",
-  "updated_as_of": "Monday, December 21, 2026, 6:05 PM CT"
+  "updated_as_of": "Monday, December 21, 2026, 7:19 PM CT"
 }
