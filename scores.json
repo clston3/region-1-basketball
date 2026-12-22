@@ -133,6 +133,15 @@
           "home_score": 70,
           "note": "Lady Vikings win at home in Paducah vs Lake County (TN)",
           "winner": "home"
+        },
+        {
+          "away": "Dresden (TN)",
+          "away_score": 23,
+          "connector": "at",
+          "home": "St. Mary",
+          "home_score": 57,
+          "note": "Lady Vikings beat Dresden (TN) in the CCA Christmas Tournament in Paducah",
+          "winner": "home"
         }
       ],
       "label": "Girls \u2014 Final \u00b7 Monday, Dec. 21",
@@ -1627,5 +1636,5 @@
   },
   "today_label": "Tuesday, December 22, 2026",
   "today_lede": "Tuesday, December 22, 2026 \u2014 seven boys games and three girls games confirmed so far. Times are Central.",
-  "updated_as_of": "Tuesday, December 22, 2026, 1:35 PM CT"
+  "updated_as_of": "Tuesday, December 22, 2026, 2:04 PM CT"
 }
