@@ -153,12 +153,12 @@
           "away": "Christian Fellowship",
           "connector": "at",
           "home": "Heritage Christian Academy (Hopkinsville)",
-          "note": "Lady Eagles on the road at Heritage Christian Academy (Hopkinsville) \u00b7 score not reported yet",
+          "note": "Lady Eagles at Heritage Christian Academy (Hopkinsville) \u00b7 postponed (scoreboard lists PPD)",
           "status": "scheduled",
-          "time": "6:00 PM"
+          "time": "PPD"
         }
       ],
-      "label": "Girls \u2014 Monday, Dec. 21 \u00b7 No score reported yet",
+      "label": "Girls \u2014 Monday, Dec. 21 \u00b7 Postponed",
       "type": "group"
     },
     {
@@ -1658,5 +1658,5 @@
   },
   "today_label": "Tuesday, December 22, 2026",
   "today_lede": "Tuesday, December 22, 2026 \u2014 eight boys games and three girls games confirmed so far. Times are Central.",
-  "updated_as_of": "Tuesday, December 22, 2026, 9:34 PM CT"
+  "updated_as_of": "Tuesday, December 22, 2026, 10:19 PM CT"
 }
