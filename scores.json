@@ -46,6 +46,15 @@
           "home_score": 77,
           "note": "Vikings beat Carlisle County for the St. Mary Christmas Classic championship in Paducah",
           "winner": "home"
+        },
+        {
+          "away": "McCracken County",
+          "away_score": 55,
+          "connector": "at",
+          "home": "Henderson County",
+          "home_score": 45,
+          "note": "Mustangs win on the road at Henderson County \u00b7 Kate Faupel Colonel Classic",
+          "winner": "away"
         }
       ],
       "label": "Boys \u2014 Final \u00b7 Tuesday, Dec. 22",
@@ -101,14 +110,6 @@
           "note": "Cardinals on the road at Clarksville Academy (TN) \u00b7 score not reported yet",
           "status": "scheduled",
           "time": "6:00 PM"
-        },
-        {
-          "away": "McCracken County",
-          "connector": "at",
-          "home": "Henderson County",
-          "note": "Mustangs at Henderson County \u00b7 Kate Faupel Colonel Classic \u00b7 score not reported yet",
-          "status": "scheduled",
-          "time": "7:30 PM"
         }
       ],
       "label": "Boys \u2014 Tuesday, Dec. 22 \u00b7 No score reported yet",
@@ -1668,5 +1669,5 @@
   },
   "today_label": "Wednesday, December 23, 2026",
   "today_lede": "Wednesday, December 23, 2026 \u2014 no Region 1 games on the scoreboard today. Times are Central.",
-  "updated_as_of": "Wednesday, December 23, 2026, 8:48 AM CT"
+  "updated_as_of": "Wednesday, December 23, 2026, 12:49 PM CT"
 }
