@@ -16,7 +16,7 @@
           "away_score": 35,
           "connector": "at",
           "home": "Marion (IL)",
-          "home_score": 62,
+          "home_score": 63,
           "note": "Lakers fall at Marion (IL) in the Southern Illinois Shootout",
           "winner": "home"
         },
@@ -46,6 +46,15 @@
           "home_score": 77,
           "note": "Vikings beat Carlisle County for the St. Mary Christmas Classic championship in Paducah",
           "winner": "home"
+        },
+        {
+          "away": "Mayfield",
+          "away_score": 74,
+          "connector": "at",
+          "home": "Clarksville Academy (TN)",
+          "home_score": 33,
+          "note": "Cardinals roll big on the road at Clarksville Academy (TN)",
+          "winner": "away"
         },
         {
           "away": "McCracken County",
@@ -88,6 +97,15 @@
           "home_score": 54,
           "note": "Lady Tornado edge Trigg County at home in Paducah",
           "winner": "home"
+        },
+        {
+          "away": "Marshall County",
+          "away_score": 36,
+          "connector": "at",
+          "home": "David Lipscomb (TN)",
+          "home_score": 64,
+          "note": "Lady Marshals fall on the road at David Lipscomb (TN)",
+          "winner": "home"
         }
       ],
       "label": "Girls \u2014 Final \u00b7 Tuesday, Dec. 22",
@@ -102,14 +120,6 @@
           "note": "Bombers vs Whitesville Trinity at the WXMZ Classic at Ohio County \u00b7 score not reported yet",
           "status": "scheduled",
           "time": "4:00 PM"
-        },
-        {
-          "away": "Mayfield",
-          "connector": "at",
-          "home": "Clarksville Academy (TN)",
-          "note": "Cardinals on the road at Clarksville Academy (TN) \u00b7 score not reported yet",
-          "status": "scheduled",
-          "time": "6:00 PM"
         }
       ],
       "label": "Boys \u2014 Tuesday, Dec. 22 \u00b7 No score reported yet",
@@ -1669,5 +1679,5 @@
   },
   "today_label": "Wednesday, December 23, 2026",
   "today_lede": "Wednesday, December 23, 2026 \u2014 no Region 1 games on the scoreboard today. Times are Central.",
-  "updated_as_of": "Wednesday, December 23, 2026, 12:49 PM CT"
+  "updated_as_of": "Wednesday, December 23, 2026, 1:04 PM CT"
 }
