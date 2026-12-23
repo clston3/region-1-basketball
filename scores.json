@@ -91,11 +91,11 @@
         },
         {
           "away": "Trigg County",
-          "away_score": 50,
+          "away_score": 54,
           "connector": "at",
           "home": "Paducah Tilghman",
-          "home_score": 54,
-          "note": "Lady Tornado edge Trigg County at home in Paducah",
+          "home_score": 62,
+          "note": "Lady Tornado rally past Trigg County at home in Paducah",
           "winner": "home"
         },
         {
@@ -1679,5 +1679,5 @@
   },
   "today_label": "Wednesday, December 23, 2026",
   "today_lede": "Wednesday, December 23, 2026 \u2014 no Region 1 games on the scoreboard today. Times are Central.",
-  "updated_as_of": "Wednesday, December 23, 2026, 1:04 PM CT"
+  "updated_as_of": "Wednesday, December 23, 2026, 1:19 PM CT"
 }
