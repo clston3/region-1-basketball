@@ -3,6 +3,119 @@
     {
       "games": [
         {
+          "away": "Hickman County",
+          "away_score": 50,
+          "connector": "vs",
+          "home": "University Heights",
+          "home_score": 53,
+          "note": "Falcons fall to University Heights in the St. Mary Christmas Classic fifth-place game in Paducah",
+          "winner": "home"
+        },
+        {
+          "away": "Calloway County",
+          "away_score": 35,
+          "connector": "at",
+          "home": "Marion (IL)",
+          "home_score": 62,
+          "note": "Lakers fall at Marion (IL) in the Southern Illinois Shootout",
+          "winner": "home"
+        },
+        {
+          "away": "Daviess County",
+          "away_score": 63,
+          "connector": "at",
+          "home": "Murray",
+          "home_score": 65,
+          "note": "Tigers edge Daviess County at home in Murray",
+          "winner": "home"
+        },
+        {
+          "away": "Graves County",
+          "away_score": 52,
+          "connector": "at",
+          "home": "Owensboro",
+          "home_score": 46,
+          "note": "Eagles win on the road at Owensboro",
+          "winner": "away"
+        }
+      ],
+      "label": "Boys \u2014 Final \u00b7 Tuesday, Dec. 22",
+      "type": "group"
+    },
+    {
+      "games": [
+        {
+          "away": "McCracken County",
+          "away_score": 50,
+          "connector": "vs",
+          "home": "Nicholas County",
+          "home_score": 45,
+          "note": "Lady Mustangs beat Nicholas County at the Queen of the Commonwealth at Bullitt East",
+          "winner": "away"
+        },
+        {
+          "away": "Muhlenberg County",
+          "away_score": 45,
+          "connector": "at",
+          "home": "Calloway County",
+          "home_score": 75,
+          "note": "Lady Lakers roll big at home in Murray vs Muhlenberg County",
+          "winner": "home"
+        },
+        {
+          "away": "Trigg County",
+          "away_score": 50,
+          "connector": "at",
+          "home": "Paducah Tilghman",
+          "home_score": 54,
+          "note": "Lady Tornado edge Trigg County at home in Paducah",
+          "winner": "home"
+        }
+      ],
+      "label": "Girls \u2014 Final \u00b7 Tuesday, Dec. 22",
+      "type": "group"
+    },
+    {
+      "games": [
+        {
+          "away": "Ballard Memorial",
+          "connector": "vs",
+          "home": "Whitesville Trinity",
+          "note": "Bombers vs Whitesville Trinity at the WXMZ Classic at Ohio County \u00b7 score not reported yet",
+          "status": "scheduled",
+          "time": "4:00 PM"
+        },
+        {
+          "away": "Mayfield",
+          "connector": "at",
+          "home": "Clarksville Academy (TN)",
+          "note": "Cardinals on the road at Clarksville Academy (TN) \u00b7 score not reported yet",
+          "status": "scheduled",
+          "time": "6:00 PM"
+        },
+        {
+          "away": "Carlisle County",
+          "connector": "at",
+          "home": "St. Mary",
+          "note": "Comets at St. Mary for the St. Mary Christmas Classic championship in Paducah \u00b7 score not reported yet",
+          "status": "scheduled",
+          "time": "6:00 PM"
+        },
+        {
+          "away": "McCracken County",
+          "connector": "at",
+          "home": "Henderson County",
+          "note": "Mustangs at Henderson County \u00b7 Kate Faupel Colonel Classic \u00b7 score not reported yet",
+          "status": "scheduled",
+          "time": "7:30 PM"
+        }
+      ],
+      "label": "Boys \u2014 Tuesday, Dec. 22 \u00b7 No score reported yet",
+      "type": "group"
+    },
+    {
+      "games": [
+        {
           "away": "Hancock County",
           "away_score": 61,
           "connector": "vs",
@@ -1547,116 +1660,12 @@
       "type": "note"
     }
   ],
-  "finals_lede": "Monday, December 21, Sunday, December 20, Saturday, December 19, Friday, December 18, Thursday, December 17, Tuesday, December 15, Monday, December 14, Saturday, December 12, Friday, December 11, Thursday, December 10, Tuesday, December 8, Monday, December 7, Saturday, December 5 and Friday, December 4, 2026 \u2014 Region 1 results via the Kentucky High School Sports scoreboard. A few games from those dates still have no score reported \u2014 they\u2019re listed below the finals.",
+  "finals_lede": "Tuesday, December 22, Monday, December 21, Sunday, December 20, Saturday, December 19, Friday, December 18, Thursday, December 17, Tuesday, December 15, Monday, December 14, Saturday, December 12, Friday, December 11, Thursday, December 10, Tuesday, December 8, Monday, December 7, Saturday, December 5 and Friday, December 4, 2026 \u2014 Region 1 results via the Kentucky High School Sports scoreboard. A few games from those dates still have no score reported \u2014 they\u2019re listed below the finals.",
   "today": {
-    "boys": [
-      {
-        "away": "Hickman County",
-        "away_score": 50,
-        "connector": "vs",
-        "home": "University Heights",
-        "home_score": 53,
-        "note": "Falcons fall to University Heights in the St. Mary Christmas Classic fifth-place game in Paducah",
-        "status": "final",
-        "winner": "home"
-      },
-      {
-        "away": "Calloway County",
-        "away_score": 35,
-        "connector": "at",
-        "home": "Marion (IL)",
-        "home_score": 62,
-        "note": "Lakers fall at Marion (IL) in the Southern Illinois Shootout",
-        "status": "final",
-        "winner": "home"
-      },
-      {
-        "away": "Ballard Memorial",
-        "connector": "vs",
-        "home": "Whitesville Trinity",
-        "note": "Bombers vs Whitesville Trinity at the WXMZ Classic at Ohio County",
-        "status": "scheduled",
-        "time": "4:00 PM"
-      },
-      {
-        "away": "Daviess County",
-        "away_score": 63,
-        "connector": "at",
-        "home": "Murray",
-        "home_score": 65,
-        "note": "Tigers edge Daviess County at home in Murray",
-        "status": "final",
-        "winner": "home"
-      },
-      {
-        "away": "Graves County",
-        "away_score": 52,
-        "connector": "at",
-        "home": "Owensboro",
-        "home_score": 46,
-        "note": "Eagles win on the road at Owensboro",
-        "status": "final",
-        "winner": "away"
-      },
-      {
-        "away": "Mayfield",
-        "connector": "at",
-        "home": "Clarksville Academy (TN)",
-        "note": "Cardinals on the road at Clarksville Academy (TN)",
-        "status": "scheduled",
-        "time": "6:00 PM"
-      },
-      {
-        "away": "Carlisle County",
-        "connector": "at",
-        "home": "St. Mary",
-        "note": "Comets at St. Mary for the St. Mary Christmas Classic championship in Paducah",
-        "status": "scheduled",
-        "time": "6:00 PM"
-      },
-      {
-        "away": "McCracken County",
-        "connector": "at",
-        "home": "Henderson County",
-        "note": "Mustangs at Henderson County \u00b7 Kate Faupel Colonel Classic",
-        "status": "scheduled",
-        "time": "7:30 PM"
-      }
-    ],
-    "girls": [
-      {
-        "away": "McCracken County",
-        "away_score": 50,
-        "connector": "vs",
-        "home": "Nicholas County",
-        "home_score": 45,
-        "note": "Lady Mustangs beat Nicholas County at the Queen of the Commonwealth at Bullitt East",
-        "status": "final",
-        "winner": "away"
-      },
-      {
-        "away": "Muhlenberg County",
-        "away_score": 45,
-        "connector": "at",
-        "home": "Calloway County",
-        "home_score": 75,
-        "note": "Lady Lakers roll big at home in Murray vs Muhlenberg County",
-        "status": "final",
-        "winner": "home"
-      },
-      {
-        "away": "Trigg County",
-        "away_score": 50,
-        "connector": "at",
-        "home": "Paducah Tilghman",
-        "home_score": 54,
-        "note": "Lady Tornado edge Trigg County at home in Paducah",
-        "status": "final",
-        "winner": "home"
-      }
-    ]
+    "boys": [],
+    "girls": []
   },
-  "today_label": "Tuesday, December 22, 2026",
-  "today_lede": "Tuesday, December 22, 2026 \u2014 eight boys games and three girls games confirmed so far. Times are Central.",
-  "updated_as_of": "Tuesday, December 22, 2026, 10:19 PM CT"
+  "today_label": "Wednesday, December 23, 2026",
+  "today_lede": "Wednesday, December 23, 2026 \u2014 no Region 1 games on the scoreboard today. Times are Central.",
+  "updated_as_of": "Wednesday, December 23, 2026, 12:49 AM CT"
 }
