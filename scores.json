@@ -1580,9 +1580,9 @@
         "away": "Daviess County",
         "connector": "at",
         "home": "Murray",
-        "note": "LIVE — Murray 36, Daviess County 31, 3rd quarter (5:32 left) · Tigers at home in Murray vs Daviess County",
+        "note": "LIVE — Murray 52, Daviess County 44, 4th quarter · Tigers at home in Murray vs Daviess County",
         "status": "live",
-        "time": "3rd"
+        "time": "4th"
       },
       {
         "away": "Graves County",
@@ -1652,5 +1652,5 @@
   },
   "today_label": "Tuesday, December 22, 2026",
   "today_lede": "Tuesday, December 22, 2026 — eight boys games and three girls games confirmed so far. Times are Central.",
-  "updated_as_of": "Tuesday, December 22, 2026, 6:19 PM CT"
+  "updated_as_of": "Tuesday, December 22, 2026, 6:34 PM CT"
 }
