@@ -1580,9 +1580,19 @@
         "away": "Daviess County",
         "connector": "at",
         "home": "Murray",
-        "note": "LIVE — Murray 29, Daviess County 29, 2nd quarter · Tigers at home in Murray vs Daviess County",
+        "note": "LIVE — Murray 36, Daviess County 31, 3rd quarter (5:32 left) · Tigers at home in Murray vs Daviess County",
         "status": "live",
-        "time": "2nd"
+        "time": "3rd"
+      },
+      {
+        "away": "Graves County",
+        "away_score": 52,
+        "connector": "at",
+        "home": "Owensboro",
+        "home_score": 46,
+        "note": "Eagles win on the road at Owensboro",
+        "status": "final",
+        "winner": "away"
       },
       {
         "away": "Mayfield",
@@ -1612,11 +1622,13 @@
     "girls": [
       {
         "away": "McCracken County",
+        "away_score": 50,
         "connector": "vs",
         "home": "Nicholas County",
-        "note": "Lady Mustangs vs Nicholas County at the Queen of the Commonwealth at Bullitt East",
-        "status": "scheduled",
-        "time": "1:00 PM"
+        "home_score": 45,
+        "note": "Lady Mustangs beat Nicholas County at the Queen of the Commonwealth at Bullitt East",
+        "status": "final",
+        "winner": "away"
       },
       {
         "away": "Muhlenberg County",
@@ -1639,6 +1651,6 @@
     ]
   },
   "today_label": "Tuesday, December 22, 2026",
-  "today_lede": "Tuesday, December 22, 2026 — seven boys games and three girls games confirmed so far. Times are Central.",
-  "updated_as_of": "Tuesday, December 22, 2026, 6:04 PM CT"
+  "today_lede": "Tuesday, December 22, 2026 — eight boys games and three girls games confirmed so far. Times are Central.",
+  "updated_as_of": "Tuesday, December 22, 2026, 6:19 PM CT"
 }
