@@ -1562,11 +1562,13 @@
       },
       {
         "away": "Calloway County",
+        "away_score": 35,
         "connector": "at",
         "home": "Marion (IL)",
-        "note": "Lakers at Marion (IL) in the Southern Illinois Shootout",
-        "status": "scheduled",
-        "time": "3:00 PM"
+        "home_score": 62,
+        "note": "Lakers fall at Marion (IL) in the Southern Illinois Shootout",
+        "status": "final",
+        "winner": "home"
       },
       {
         "away": "Ballard Memorial",
@@ -1656,5 +1658,5 @@
   },
   "today_label": "Tuesday, December 22, 2026",
   "today_lede": "Tuesday, December 22, 2026 \u2014 eight boys games and three girls games confirmed so far. Times are Central.",
-  "updated_as_of": "Tuesday, December 22, 2026, 9:04 PM CT"
+  "updated_as_of": "Tuesday, December 22, 2026, 9:34 PM CT"
 }
