@@ -37,6 +37,15 @@
           "home_score": 46,
           "note": "Eagles win on the road at Owensboro",
           "winner": "away"
+        },
+        {
+          "away": "Carlisle County",
+          "away_score": 58,
+          "connector": "at",
+          "home": "St. Mary",
+          "home_score": 77,
+          "note": "Vikings beat Carlisle County for the St. Mary Christmas Classic championship in Paducah",
+          "winner": "home"
         }
       ],
       "label": "Boys \u2014 Final \u00b7 Tuesday, Dec. 22",
@@ -90,14 +99,6 @@
           "connector": "at",
           "home": "Clarksville Academy (TN)",
           "note": "Cardinals on the road at Clarksville Academy (TN) \u00b7 score not reported yet",
-          "status": "scheduled",
-          "time": "6:00 PM"
-        },
-        {
-          "away": "Carlisle County",
-          "connector": "at",
-          "home": "St. Mary",
-          "note": "Comets at St. Mary for the St. Mary Christmas Classic championship in Paducah \u00b7 score not reported yet",
           "status": "scheduled",
           "time": "6:00 PM"
         },
@@ -1667,5 +1668,5 @@
   },
   "today_label": "Wednesday, December 23, 2026",
   "today_lede": "Wednesday, December 23, 2026 \u2014 no Region 1 games on the scoreboard today. Times are Central.",
-  "updated_as_of": "Wednesday, December 23, 2026, 12:49 AM CT"
+  "updated_as_of": "Wednesday, December 23, 2026, 8:48 AM CT"
 }
