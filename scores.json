@@ -1,9 +1,18 @@
 {
   "finals": [
     {
-      "games": [],
-      "label": "Wednesday, Dec. 23",
-      "note": "No Region 1 games were played on Wednesday, Dec. 23.",
+      "games": [
+        {
+          "away": "Marshall County",
+          "away_score": 77,
+          "connector": "vs",
+          "home": "Wenonah (AL)",
+          "home_score": 61,
+          "note": "Lady Marshals beat Wenonah (AL) on their Gatlinburg trip",
+          "winner": "away"
+        }
+      ],
+      "label": "Girls \u2014 Final \u00b7 Wednesday, Dec. 23",
       "type": "group"
     },
     {
@@ -1678,12 +1687,12 @@
       "type": "note"
     }
   ],
-  "finals_lede": "Tuesday, December 22, Monday, December 21, Sunday, December 20, Saturday, December 19, Friday, December 18, Thursday, December 17, Tuesday, December 15, Monday, December 14, Saturday, December 12, Friday, December 11, Thursday, December 10, Tuesday, December 8, Monday, December 7, Saturday, December 5 and Friday, December 4, 2026 \u2014 Region 1 results via the Kentucky High School Sports scoreboard. A few games from those dates still have no score reported \u2014 they\u2019re listed below the finals.",
+  "finals_lede": "Wednesday, December 23, Tuesday, December 22, Monday, December 21, Sunday, December 20, Saturday, December 19, Friday, December 18, Thursday, December 17, Tuesday, December 15, Monday, December 14, Saturday, December 12, Friday, December 11, Thursday, December 10, Tuesday, December 8, Monday, December 7, Saturday, December 5 and Friday, December 4, 2026 \u2014 Region 1 results via the Kentucky High School Sports scoreboard. A few games from those dates still have no score reported \u2014 they\u2019re listed below the finals.",
   "today": {
     "boys": [],
     "girls": []
   },
   "today_label": "Thursday, December 24, 2026",
   "today_lede": "Thursday, December 24, 2026 \u2014 no Region 1 games on the scoreboard today. Times are Central.",
-  "updated_as_of": "Thursday, December 24, 2026, 12:50 AM CT"
+  "updated_as_of": "Thursday, December 24, 2026, 1:49 AM CT"
 }
