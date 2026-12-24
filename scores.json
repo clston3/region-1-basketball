@@ -1,6 +1,12 @@
 {
   "finals": [
     {
+      "games": [],
+      "label": "Wednesday, Dec. 23",
+      "note": "No Region 1 games were played on Wednesday, Dec. 23.",
+      "type": "group"
+    },
+    {
       "games": [
         {
           "away": "Hickman County",
@@ -1677,7 +1683,7 @@
     "boys": [],
     "girls": []
   },
-  "today_label": "Wednesday, December 23, 2026",
-  "today_lede": "Wednesday, December 23, 2026 \u2014 no Region 1 games on the scoreboard today. Times are Central.",
-  "updated_as_of": "Wednesday, December 23, 2026, 1:19 PM CT"
+  "today_label": "Thursday, December 24, 2026",
+  "today_lede": "Thursday, December 24, 2026 \u2014 no Region 1 games on the scoreboard today. Times are Central.",
+  "updated_as_of": "Thursday, December 24, 2026, 12:50 AM CT"
 }
