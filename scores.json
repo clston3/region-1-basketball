@@ -1,6 +1,12 @@
 {
   "finals": [
     {
+      "games": [],
+      "label": "Thursday, Dec. 24",
+      "note": "No Region 1 games were played on Thursday, Dec. 24.",
+      "type": "group"
+    },
+    {
       "games": [
         {
           "away": "Marshall County",
@@ -1692,7 +1698,7 @@
     "boys": [],
     "girls": []
   },
-  "today_label": "Thursday, December 24, 2026",
-  "today_lede": "Thursday, December 24, 2026 \u2014 no Region 1 games on the scoreboard today. Times are Central.",
-  "updated_as_of": "Thursday, December 24, 2026, 1:49 AM CT"
+  "today_label": "Friday, December 25, 2026",
+  "today_lede": "Friday, December 25, 2026 \u2014 no Region 1 games on the scoreboard today. Times are Central.",
+  "updated_as_of": "Friday, December 25, 2026, 12:48 AM CT"
 }
