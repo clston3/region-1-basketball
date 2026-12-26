@@ -2,6 +2,12 @@
   "finals": [
     {
       "games": [],
+      "label": "Friday, Dec. 25",
+      "note": "No Region 1 games were played on Friday, Dec. 25.",
+      "type": "group"
+    },
+    {
+      "games": [],
       "label": "Thursday, Dec. 24",
       "note": "No Region 1 games were played on Thursday, Dec. 24.",
       "type": "group"
@@ -1695,10 +1701,19 @@
   ],
   "finals_lede": "Wednesday, December 23, Tuesday, December 22, Monday, December 21, Sunday, December 20, Saturday, December 19, Friday, December 18, Thursday, December 17, Tuesday, December 15, Monday, December 14, Saturday, December 12, Friday, December 11, Thursday, December 10, Tuesday, December 8, Monday, December 7, Saturday, December 5 and Friday, December 4, 2026 \u2014 Region 1 results via the Kentucky High School Sports scoreboard. A few games from those dates still have no score reported \u2014 they\u2019re listed below the finals.",
   "today": {
-    "boys": [],
+    "boys": [
+      {
+        "away": "Graves County",
+        "connector": "vs",
+        "home": "Thomas Nelson",
+        "note": "Eagles vs Thomas Nelson at the Taylor County Farm Bureau Holiday Classic in Campbellsville \u00b7 4:30 PM ET / 3:30 PM CT",
+        "status": "scheduled",
+        "time": "3:30 PM"
+      }
+    ],
     "girls": []
   },
-  "today_label": "Friday, December 25, 2026",
-  "today_lede": "Friday, December 25, 2026 \u2014 no Region 1 games on the scoreboard today. Times are Central.",
-  "updated_as_of": "Friday, December 25, 2026, 12:48 AM CT"
+  "today_label": "Saturday, December 26, 2026",
+  "today_lede": "Saturday, December 26, 2026 \u2014 one Region 1 boys game on the scoreboard today; no girls games. Times are Central.",
+  "updated_as_of": "Saturday, December 26, 2026, 12:54 AM CT"
 }
