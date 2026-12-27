@@ -1,6 +1,21 @@
 {
   "finals": [
     {
+      "games": [
+        {
+          "away": "Graves County",
+          "away_score": 69,
+          "connector": "vs",
+          "home": "Thomas Nelson",
+          "home_score": 61,
+          "note": "Eagles beat Thomas Nelson at the Taylor County Farm Bureau Holiday Classic in Campbellsville",
+          "winner": "away"
+        }
+      ],
+      "label": "Boys \u2014 Final \u00b7 Saturday, Dec. 26",
+      "type": "group"
+    },
+    {
       "games": [],
       "label": "Friday, Dec. 25",
       "note": "No Region 1 games were played on Friday, Dec. 25.",
@@ -1699,21 +1714,54 @@
       "type": "note"
     }
   ],
-  "finals_lede": "Wednesday, December 23, Tuesday, December 22, Monday, December 21, Sunday, December 20, Saturday, December 19, Friday, December 18, Thursday, December 17, Tuesday, December 15, Monday, December 14, Saturday, December 12, Friday, December 11, Thursday, December 10, Tuesday, December 8, Monday, December 7, Saturday, December 5 and Friday, December 4, 2026 \u2014 Region 1 results via the Kentucky High School Sports scoreboard. A few games from those dates still have no score reported \u2014 they\u2019re listed below the finals.",
+  "finals_lede": "Saturday, December 26, Wednesday, December 23, Tuesday, December 22, Monday, December 21, Sunday, December 20, Saturday, December 19, Friday, December 18, Thursday, December 17, Tuesday, December 15, Monday, December 14, Saturday, December 12, Friday, December 11, Thursday, December 10, Tuesday, December 8, Monday, December 7, Saturday, December 5 and Friday, December 4, 2026 \u2014 Region 1 results via the Kentucky High School Sports scoreboard. A few games from those dates still have no score reported \u2014 they\u2019re listed below the finals.",
   "today": {
     "boys": [
       {
+        "away": "St. Mary",
+        "connector": "vs",
+        "home": "South Laurel",
+        "note": "Vikings vs South Laurel in the Central Bank Jim Rose Classic at Lexington Christian \u00b7 3:00 PM ET / 2:00 PM CT",
+        "status": "scheduled",
+        "time": "2:00 PM"
+      },
+      {
         "away": "Graves County",
         "connector": "vs",
-        "home": "Thomas Nelson",
-        "note": "Eagles vs Thomas Nelson at the Taylor County Farm Bureau Holiday Classic in Campbellsville \u00b7 4:30 PM ET / 3:30 PM CT",
+        "home": "Glasgow",
+        "note": "Eagles vs Glasgow at the Taylor County Farm Bureau Holiday Classic in Campbellsville \u00b7 6:00 PM ET / 5:00 PM CT",
         "status": "scheduled",
-        "time": "3:30 PM"
+        "time": "5:00 PM"
+      },
+      {
+        "away": "Marshall County",
+        "connector": "vs",
+        "home": "Simon Kenton",
+        "note": "Marshals vs Simon Kenton in the White, Greer & Maggard Holiday Classic at Lexington Catholic \u00b7 9:00 PM ET / 8:00 PM CT",
+        "status": "scheduled",
+        "time": "8:00 PM"
       }
     ],
-    "girls": []
+    "girls": [
+      {
+        "away": "Ballard Memorial",
+        "connector": "vs",
+        "home": "Thomas Nelson",
+        "note": "Lady Bombers vs Thomas Nelson in the Kelly Holiday Classic at Bourbon County \u00b7 6:15 PM ET / 5:15 PM CT",
+        "status": "scheduled",
+        "time": "5:15 PM"
+      },
+      {
+        "away": "St. Mary",
+        "connector": "at",
+        "home": "Allen County-Scottsville",
+        "note": "Lady Vikings at Allen County-Scottsville in the Lady Invitational of the South",
+        "status": "scheduled",
+        "time": "5:45 PM"
+      }
+    ]
   },
-  "today_label": "Saturday, December 26, 2026",
-  "today_lede": "Saturday, December 26, 2026 \u2014 one Region 1 boys game on the scoreboard today; no girls games. Times are Central.",
-  "updated_as_of": "Saturday, December 26, 2026, 12:54 AM CT"
+  "today_label": "Sunday, December 27, 2026",
+  "today_lede": "Sunday, December 27, 2026 \u2014 three Region 1 boys games and two girls games found so far. Times are Central.",
+  "updated_as_of": "Sunday, December 27, 2026, 12:56 AM CT"
 }
