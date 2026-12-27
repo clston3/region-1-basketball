@@ -1719,11 +1719,14 @@
     "boys": [
       {
         "away": "St. Mary",
+        "away_score": 58,
         "connector": "vs",
         "home": "South Laurel",
-        "note": "Vikings vs South Laurel in the Central Bank Jim Rose Classic at Lexington Christian \u00b7 3:00 PM ET / 2:00 PM CT",
-        "status": "scheduled",
-        "time": "2:00 PM"
+        "home_score": 49,
+        "note": "Vikings rally past South Laurel in the Central Bank Jim Rose Classic at Lexington Christian \u00b7 Griffin Mayes 22 points",
+        "status": "final",
+        "time": "2:00 PM",
+        "winner": "away"
       },
       {
         "away": "Graves County",
@@ -1763,5 +1766,5 @@
   },
   "today_label": "Sunday, December 27, 2026",
   "today_lede": "Sunday, December 27, 2026 \u2014 three Region 1 boys games and two girls games found so far. Times are Central.",
-  "updated_as_of": "Sunday, December 27, 2026, 12:56 AM CT"
+  "updated_as_of": "Sunday, December 27, 2026, 4:19 PM CT"
 }
