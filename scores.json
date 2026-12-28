@@ -3,6 +3,63 @@
     {
       "games": [
         {
+          "away": "St. Mary",
+          "away_score": 58,
+          "connector": "vs",
+          "home": "South Laurel",
+          "home_score": 49,
+          "note": "Vikings rally past South Laurel in the Central Bank Jim Rose Classic at Lexington Christian \u00b7 Griffin Mayes 22 points",
+          "winner": "away"
+        },
+        {
+          "away": "Graves County",
+          "away_score": 52,
+          "connector": "vs",
+          "home": "Glasgow",
+          "home_score": 68,
+          "note": "Eagles fall to Glasgow at the Taylor County Farm Bureau Holiday Classic in Campbellsville",
+          "winner": "home"
+        },
+        {
+          "away": "Marshall County",
+          "away_score": 65,
+          "connector": "vs",
+          "home": "Simon Kenton",
+          "home_score": 45,
+          "note": "Marshals rally past Simon Kenton in the White, Greer & Maggard Holiday Classic at Lexington Catholic \u00b7 Matthew Langhi 34 points",
+          "winner": "away"
+        }
+      ],
+      "label": "Boys \u2014 Final \u00b7 Sunday, Dec. 27",
+      "type": "group"
+    },
+    {
+      "games": [
+        {
+          "away": "Ballard Memorial",
+          "away_score": 56,
+          "connector": "vs",
+          "home": "Thomas Nelson",
+          "home_score": 38,
+          "note": "Lady Bombers beat Thomas Nelson in the Kelly Holiday Classic at Bourbon County",
+          "winner": "away"
+        },
+        {
+          "away": "St. Mary",
+          "away_score": 65,
+          "connector": "at",
+          "home": "Allen County-Scottsville",
+          "home_score": 44,
+          "note": "Lady Vikings win at Allen County-Scottsville in the Lady Invitational of the South",
+          "winner": "away"
+        }
+      ],
+      "label": "Girls \u2014 Final \u00b7 Sunday, Dec. 27",
+      "type": "group"
+    },
+    {
+      "games": [
+        {
           "away": "Graves County",
           "away_score": 69,
           "connector": "vs",
@@ -1714,69 +1771,182 @@
       "type": "note"
     }
   ],
-  "finals_lede": "Saturday, December 26, Wednesday, December 23, Tuesday, December 22, Monday, December 21, Sunday, December 20, Saturday, December 19, Friday, December 18, Thursday, December 17, Tuesday, December 15, Monday, December 14, Saturday, December 12, Friday, December 11, Thursday, December 10, Tuesday, December 8, Monday, December 7, Saturday, December 5 and Friday, December 4, 2026 \u2014 Region 1 results via the Kentucky High School Sports scoreboard. A few games from those dates still have no score reported \u2014 they\u2019re listed below the finals.",
+  "finals_lede": "Sunday, December 27, Saturday, December 26, Wednesday, December 23, Tuesday, December 22, Monday, December 21, Sunday, December 20, Saturday, December 19, Friday, December 18, Thursday, December 17, Tuesday, December 15, Monday, December 14, Saturday, December 12, Friday, December 11, Thursday, December 10, Tuesday, December 8, Monday, December 7, Saturday, December 5 and Friday, December 4, 2026 \u2014 Region 1 results via the Kentucky High School Sports scoreboard. A few games from those dates still have no score reported \u2014 they\u2019re listed below the finals.",
   "today": {
     "boys": [
       {
-        "away": "St. Mary",
-        "away_score": 58,
+        "away": "Mayfield",
         "connector": "vs",
-        "home": "South Laurel",
-        "home_score": 49,
-        "note": "Vikings rally past South Laurel in the Central Bank Jim Rose Classic at Lexington Christian \u00b7 Griffin Mayes 22 points",
-        "status": "final",
-        "time": "2:00 PM",
-        "winner": "away"
+        "home": "RePublic (TN)",
+        "note": "Cardinals vs RePublic (TN) in tournament play",
+        "status": "scheduled",
+        "time": "1:00 PM"
       },
       {
-        "away": "Graves County",
-        "away_score": 52,
+        "away": "Murray",
         "connector": "vs",
-        "home": "Glasgow",
-        "home_score": 68,
-        "note": "Eagles fall to Glasgow at the Taylor County Farm Bureau Holiday Classic in Campbellsville",
-        "status": "final",
-        "time": "5:00 PM",
-        "winner": "home"
+        "home": "Muhlenberg County",
+        "note": "Tigers vs Muhlenberg County in the Planet Fitness Christmas Tournament at Central Hardin \u00b7 3:45 PM ET",
+        "status": "scheduled",
+        "time": "2:45 PM"
+      },
+      {
+        "away": "St. Mary",
+        "connector": "vs",
+        "home": "Montgomery County",
+        "note": "Vikings vs Montgomery County in the Central Bank Jim Rose Classic semifinal at Lexington Christian \u00b7 4:30 PM ET",
+        "status": "scheduled",
+        "time": "3:30 PM"
+      },
+      {
+        "away": "Calloway County",
+        "connector": "at",
+        "home": "East Robertson (TN)",
+        "note": "Lakers on the road at East Robertson (TN) in the Big M Christmas Classic",
+        "status": "scheduled",
+        "time": "5:30 PM"
+      },
+      {
+        "away": "Carlisle County",
+        "connector": "vs",
+        "home": "South Warren",
+        "note": "Comets vs South Warren in the H&H Holiday Hoopfest at Logan County",
+        "status": "scheduled",
+        "time": "7:15 PM"
+      },
+      {
+        "away": "Trimble County",
+        "connector": "at",
+        "home": "Ballard Memorial",
+        "note": "Bombers at home in Barlow vs Trimble County in the Newton's Bomber Christmas Classic",
+        "status": "scheduled",
+        "time": "7:15 PM"
       },
       {
         "away": "Marshall County",
-        "away_score": 65,
         "connector": "vs",
-        "home": "Simon Kenton",
-        "home_score": 45,
-        "note": "Marshals rally past Simon Kenton in the White, Greer & Maggard Holiday Classic at Lexington Catholic \u00b7 Matthew Langhi 34 points",
-        "status": "final",
-        "time": "8:00 PM",
-        "winner": "away"
+        "home": "Taylor County",
+        "note": "Marshals vs Taylor County in the White, Greer & Maggard Holiday Classic quarterfinal at Lexington Catholic \u00b7 8:30 PM ET",
+        "status": "scheduled",
+        "time": "7:30 PM"
+      },
+      {
+        "away": "Graves County",
+        "connector": "vs",
+        "home": "Opponent TBA",
+        "note": "Eagles in the Taylor County Farm Bureau Holiday Classic at Campbellsville \u00b7 opponent and tip time to be announced",
+        "status": "scheduled",
+        "time": "TBA"
       }
     ],
     "girls": [
       {
-        "away": "Ballard Memorial",
-        "away_score": 56,
+        "away": "McKenzie (TN)",
         "connector": "vs",
-        "home": "Thomas Nelson",
-        "home_score": 38,
-        "note": "Lady Bombers beat Thomas Nelson in the Kelly Holiday Classic at Bourbon County",
-        "status": "final",
-        "time": "5:15 PM",
-        "winner": "away"
+        "home": "Murray",
+        "note": "Lady Tigers vs McKenzie (TN) in the Murray Bank Lady Tiger Classic in Murray",
+        "status": "scheduled",
+        "time": "9:30 AM"
+      },
+      {
+        "away": "Webster County",
+        "connector": "vs",
+        "home": "Mayfield",
+        "note": "Lady Cardinals vs Webster County in the Murray Bank Lady Tiger Classic in Murray",
+        "status": "scheduled",
+        "time": "11:00 AM"
+      },
+      {
+        "away": "Calloway County",
+        "connector": "vs",
+        "home": "Pisgah (NC)",
+        "note": "Lady Lakers vs Pisgah (NC) at the KSA Holiday Tournament in Orlando \u00b7 1:30 PM ET",
+        "status": "scheduled",
+        "time": "12:30 PM"
+      },
+      {
+        "away": "Hancock County",
+        "connector": "at",
+        "home": "Graves County",
+        "note": "Lady Eagles at home in Mayfield vs Hancock County",
+        "status": "scheduled",
+        "time": "12:30 PM"
+      },
+      {
+        "away": "Paducah Tilghman",
+        "connector": "at",
+        "home": "Clarksville (TN)",
+        "note": "Lady Tornado on the road at Clarksville (TN)",
+        "status": "scheduled",
+        "time": "1:30 PM"
+      },
+      {
+        "away": "Fulton County",
+        "connector": "vs",
+        "home": "White Station (TN)",
+        "note": "Lady Pilots vs White Station (TN) in tournament play",
+        "status": "scheduled",
+        "time": "3:00 PM"
+      },
+      {
+        "away": "McKenzie (TN)",
+        "connector": "vs",
+        "home": "Mayfield",
+        "note": "Lady Cardinals vs McKenzie (TN) in the Murray Bank Lady Tiger Classic in Murray",
+        "status": "scheduled",
+        "time": "3:30 PM"
+      },
+      {
+        "away": "Webster County",
+        "connector": "vs",
+        "home": "Murray",
+        "note": "Lady Tigers vs Webster County in the Murray Bank Lady Tiger Classic in Murray",
+        "status": "scheduled",
+        "time": "3:30 PM"
+      },
+      {
+        "away": "Marshall County",
+        "connector": "at",
+        "home": "Edmonson County",
+        "note": "Lady Marshals on the road at Edmonson County",
+        "status": "scheduled",
+        "time": "4:00 PM"
+      },
+      {
+        "away": "Ballard Memorial",
+        "connector": "vs",
+        "home": "Male",
+        "note": "Lady Bombers vs Male in the Kelly Holiday Classic at Bourbon County \u00b7 6:15 PM ET",
+        "status": "scheduled",
+        "time": "5:15 PM"
+      },
+      {
+        "away": "Whitesville Trinity",
+        "connector": "vs",
+        "home": "Carlisle County",
+        "note": "Lady Comets vs Whitesville Trinity in the H&H Holiday Hoopfest at Logan County",
+        "status": "scheduled",
+        "time": "5:30 PM"
+      },
+      {
+        "away": "Butler County",
+        "connector": "at",
+        "home": "Graves County",
+        "note": "Lady Eagles at home in Mayfield vs Butler County",
+        "status": "scheduled",
+        "time": "5:30 PM"
       },
       {
         "away": "St. Mary",
-        "away_score": 65,
-        "connector": "at",
-        "home": "Allen County-Scottsville",
-        "home_score": 44,
-        "note": "Lady Vikings win at Allen County-Scottsville in the Lady Invitational of the South",
-        "status": "final",
-        "time": "5:45 PM",
-        "winner": "away"
+        "connector": "vs",
+        "home": "Opponent TBA",
+        "note": "Lady Vikings in the Lady Invitational of the South quarterfinal at Allen County-Scottsville \u00b7 opponent (Russell County/Davidson Academy winner) and tip time to be announced",
+        "status": "scheduled",
+        "time": "TBA"
       }
     ]
   },
-  "today_label": "Sunday, December 27, 2026",
-  "today_lede": "Sunday, December 27, 2026 \u2014 three Region 1 boys games and two girls games found so far. Times are Central.",
-  "updated_as_of": "Sunday, December 27, 2026, 11:49 PM CT"
+  "today_label": "Monday, December 28, 2026",
+  "today_lede": "Monday, December 28, 2026 \u2014 eight Region 1 boys games and thirteen girls games found so far. Times are Central.",
+  "updated_as_of": "Monday, December 28, 2026, 12:55 AM CT"
 }
