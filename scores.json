@@ -1730,11 +1730,14 @@
       },
       {
         "away": "Graves County",
+        "away_score": 52,
         "connector": "vs",
         "home": "Glasgow",
-        "note": "Eagles vs Glasgow at the Taylor County Farm Bureau Holiday Classic in Campbellsville \u00b7 6:00 PM ET / 5:00 PM CT",
-        "status": "scheduled",
-        "time": "5:00 PM"
+        "home_score": 68,
+        "note": "Eagles fall to Glasgow at the Taylor County Farm Bureau Holiday Classic in Campbellsville",
+        "status": "final",
+        "time": "5:00 PM",
+        "winner": "home"
       },
       {
         "away": "Marshall County",
@@ -1756,15 +1759,18 @@
       },
       {
         "away": "St. Mary",
+        "away_score": 65,
         "connector": "at",
         "home": "Allen County-Scottsville",
-        "note": "Lady Vikings at Allen County-Scottsville in the Lady Invitational of the South",
-        "status": "scheduled",
-        "time": "5:45 PM"
+        "home_score": 44,
+        "note": "Lady Vikings win at Allen County-Scottsville in the Lady Invitational of the South",
+        "status": "final",
+        "time": "5:45 PM",
+        "winner": "away"
       }
     ]
   },
   "today_label": "Sunday, December 27, 2026",
   "today_lede": "Sunday, December 27, 2026 \u2014 three Region 1 boys games and two girls games found so far. Times are Central.",
-  "updated_as_of": "Sunday, December 27, 2026, 4:19 PM CT"
+  "updated_as_of": "Sunday, December 27, 2026, 8:20 PM CT"
 }
