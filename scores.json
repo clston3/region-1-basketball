@@ -1754,11 +1754,14 @@
     "girls": [
       {
         "away": "Ballard Memorial",
+        "away_score": 56,
         "connector": "vs",
         "home": "Thomas Nelson",
-        "note": "Lady Bombers vs Thomas Nelson in the Kelly Holiday Classic at Bourbon County \u00b7 6:15 PM ET / 5:15 PM CT",
-        "status": "scheduled",
-        "time": "5:15 PM"
+        "home_score": 38,
+        "note": "Lady Bombers beat Thomas Nelson in the Kelly Holiday Classic at Bourbon County",
+        "status": "final",
+        "time": "5:15 PM",
+        "winner": "away"
       },
       {
         "away": "St. Mary",
@@ -1775,5 +1778,5 @@
   },
   "today_label": "Sunday, December 27, 2026",
   "today_lede": "Sunday, December 27, 2026 \u2014 three Region 1 boys games and two girls games found so far. Times are Central.",
-  "updated_as_of": "Sunday, December 27, 2026, 10:04 PM CT"
+  "updated_as_of": "Sunday, December 27, 2026, 11:49 PM CT"
 }
