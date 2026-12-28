@@ -1784,19 +1784,33 @@
       },
       {
         "away": "Murray",
+        "away_score": 74,
         "connector": "vs",
         "home": "Muhlenberg County",
-        "note": "Tigers vs Muhlenberg County in the Planet Fitness Christmas Tournament at Central Hardin \u00b7 3:45 PM ET",
-        "status": "scheduled",
-        "time": "2:45 PM"
+        "home_score": 68,
+        "note": "Tigers beat Muhlenberg County in the Planet Fitness Christmas Tournament at Central Hardin",
+        "status": "final",
+        "time": "2:45 PM",
+        "winner": "away"
       },
       {
         "away": "St. Mary",
+        "away_score": 63,
         "connector": "vs",
         "home": "Montgomery County",
-        "note": "Vikings vs Montgomery County in the Central Bank Jim Rose Classic semifinal at Lexington Christian \u00b7 4:30 PM ET",
+        "home_score": 78,
+        "note": "Vikings fall to Montgomery County in the Central Bank Jim Rose Classic semifinal at Lexington Christian \u00b7 Jude Harmon 22 points",
+        "status": "final",
+        "time": "3:30 PM",
+        "winner": "home"
+      },
+      {
+        "away": "Graves County",
+        "connector": "vs",
+        "home": "Wayne County",
+        "note": "Eagles vs Wayne County in the Taylor County Farm Bureau Holiday Classic at Campbellsville \u00b7 6:00 PM ET",
         "status": "scheduled",
-        "time": "3:30 PM"
+        "time": "5:00 PM"
       },
       {
         "away": "Calloway County",
@@ -1829,14 +1843,6 @@
         "note": "Marshals vs Taylor County in the White, Greer & Maggard Holiday Classic quarterfinal at Lexington Catholic \u00b7 8:30 PM ET",
         "status": "scheduled",
         "time": "7:30 PM"
-      },
-      {
-        "away": "Graves County",
-        "connector": "vs",
-        "home": "Opponent TBA",
-        "note": "Eagles in the Taylor County Farm Bureau Holiday Classic at Campbellsville \u00b7 opponent and tip time to be announced",
-        "status": "scheduled",
-        "time": "TBA"
       }
     ],
     "girls": [
@@ -1872,19 +1878,25 @@
       },
       {
         "away": "Hancock County",
+        "away_score": 36,
         "connector": "at",
         "home": "Graves County",
-        "note": "Lady Eagles at home in Mayfield vs Hancock County",
-        "status": "scheduled",
-        "time": "12:30 PM"
+        "home_score": 57,
+        "note": "Lady Eagles beat Hancock County at home in Mayfield",
+        "status": "final",
+        "time": "12:30 PM",
+        "winner": "home"
       },
       {
         "away": "Paducah Tilghman",
+        "away_score": 44,
         "connector": "at",
         "home": "Clarksville (TN)",
-        "note": "Lady Tornado on the road at Clarksville (TN)",
-        "status": "scheduled",
-        "time": "1:30 PM"
+        "home_score": 32,
+        "note": "Lady Tornado win on the road at Clarksville (TN)",
+        "status": "final",
+        "time": "12:30 PM",
+        "winner": "away"
       },
       {
         "away": "Fulton County",
@@ -1912,11 +1924,14 @@
       },
       {
         "away": "Marshall County",
+        "away_score": 71,
         "connector": "at",
         "home": "Edmonson County",
-        "note": "Lady Marshals on the road at Edmonson County",
-        "status": "scheduled",
-        "time": "4:00 PM"
+        "home_score": 47,
+        "note": "Lady Marshals win on the road at Edmonson County",
+        "status": "final",
+        "time": "4:00 PM",
+        "winner": "away"
       },
       {
         "away": "Ballard Memorial",
@@ -1954,5 +1969,5 @@
   },
   "today_label": "Monday, December 28, 2026",
   "today_lede": "Monday, December 28, 2026 \u2014 eight Region 1 boys games and thirteen girls games found so far. Times are Central.",
-  "updated_as_of": "Monday, December 28, 2026, 3:50 PM CT"
+  "updated_as_of": "Monday, December 28, 2026, 5:37 PM CT"
 }
