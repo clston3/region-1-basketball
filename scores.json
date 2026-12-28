@@ -1741,11 +1741,14 @@
       },
       {
         "away": "Marshall County",
+        "away_score": 65,
         "connector": "vs",
         "home": "Simon Kenton",
-        "note": "Marshals vs Simon Kenton in the White, Greer & Maggard Holiday Classic at Lexington Catholic \u00b7 9:00 PM ET / 8:00 PM CT",
-        "status": "scheduled",
-        "time": "8:00 PM"
+        "home_score": 45,
+        "note": "Marshals rally past Simon Kenton in the White, Greer & Maggard Holiday Classic at Lexington Catholic \u00b7 Matthew Langhi 34 points",
+        "status": "final",
+        "time": "8:00 PM",
+        "winner": "away"
       }
     ],
     "girls": [
@@ -1772,5 +1775,5 @@
   },
   "today_label": "Sunday, December 27, 2026",
   "today_lede": "Sunday, December 27, 2026 \u2014 three Region 1 boys games and two girls games found so far. Times are Central.",
-  "updated_as_of": "Sunday, December 27, 2026, 8:20 PM CT"
+  "updated_as_of": "Sunday, December 27, 2026, 10:04 PM CT"
 }
