@@ -2039,9 +2039,9 @@
         "away": "Fulton City",
         "connector": "at",
         "home": "Christian Fellowship",
-        "note": "Bulldogs on the road at Christian Fellowship",
-        "status": "scheduled",
-        "time": "4:30 PM"
+        "note": "LIVE \u00b7 2nd quarter \u00b7 Christian Fellowship 25, Fulton City 18 \u00b7 Bulldogs on the road at Christian Fellowship",
+        "status": "live",
+        "time": "LIVE 2nd"
       },
       {
         "away": "Paducah Tilghman",
@@ -2172,5 +2172,5 @@
   },
   "today_label": "Tuesday, December 29, 2026",
   "today_lede": "Tuesday, December 29, 2026 \u2014 ten Region 1 boys games and ten girls games found so far. Times are Central.",
-  "updated_as_of": "Tuesday, December 29, 2026, 5:20 PM CT"
+  "updated_as_of": "Tuesday, December 29, 2026, 5:35 PM CT"
 }
