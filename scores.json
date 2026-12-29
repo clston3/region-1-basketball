@@ -1830,14 +1830,11 @@
       },
       {
         "away": "Trimble County",
-        "away_score": 18,
         "connector": "at",
         "home": "Ballard Memorial",
-        "home_score": 47,
         "note": "Bombers lead Trimble County 47–18 in the 4th at home in Barlow in the Newton's Bomber Christmas Classic",
         "status": "live",
-        "time": "LIVE 4th",
-        "winner": "home"
+        "time": "LIVE 4th"
       },
       {
         "away": "Marshall County",
