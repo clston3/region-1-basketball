@@ -1830,11 +1830,14 @@
       },
       {
         "away": "Trimble County",
+        "away_score": 18,
         "connector": "at",
         "home": "Ballard Memorial",
-        "note": "Bombers lead Trimble County 30–15 in the 3rd at home in Barlow in the Newton's Bomber Christmas Classic",
+        "home_score": 47,
+        "note": "Bombers lead Trimble County 47–18 in the 4th at home in Barlow in the Newton's Bomber Christmas Classic",
         "status": "live",
-        "time": "LIVE 3rd"
+        "time": "LIVE 4th",
+        "winner": "home"
       },
       {
         "away": "Marshall County",
@@ -1972,5 +1975,5 @@
   },
   "today_label": "Monday, December 28, 2026",
   "today_lede": "Monday, December 28, 2026 — eight Region 1 boys games and thirteen girls games found so far. Times are Central.",
-  "updated_as_of": "Monday, December 28, 2026, 8:04 PM CT"
+  "updated_as_of": "Monday, December 28, 2026, 8:19 PM CT"
 }
