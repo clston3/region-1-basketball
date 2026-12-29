@@ -2063,11 +2063,13 @@
       },
       {
         "away": "St. Mary",
+        "away_score": 66,
         "connector": "vs",
         "home": "Lexington Christian",
-        "note": "Vikings vs Lexington Christian in the Central Bank Jim Rose Classic at Lexington Christian \u00b7 time TBA",
-        "status": "scheduled",
-        "time": "TBA"
+        "home_score": 101,
+        "note": "Vikings fall to Lexington Christian in the Central Bank Jim Rose Classic at Lexington Christian \u00b7 Jude Harmon 25 points",
+        "status": "final",
+        "winner": "home"
       }
     ],
     "girls": [
@@ -2158,5 +2160,5 @@
   },
   "today_label": "Tuesday, December 29, 2026",
   "today_lede": "Tuesday, December 29, 2026 \u2014 ten Region 1 boys games and ten girls games found so far. Times are Central.",
-  "updated_as_of": "Tuesday, December 29, 2026, 11:35 AM CT"
+  "updated_as_of": "Tuesday, December 29, 2026, 4:05 PM CT"
 }
