@@ -2073,11 +2073,14 @@
     "girls": [
       {
         "away": "Calloway County",
+        "away_score": 41,
         "connector": "vs",
         "home": "Martins Mill",
-        "note": "Lady Lakers vs Martins Mill in the KSA Holiday Tournament in Orlando (9:00 AM ET)",
-        "status": "scheduled",
-        "time": "8:00 AM"
+        "home_score": 52,
+        "note": "Lady Lakers fall to Martins Mill in the KSA Holiday Tournament in Orlando",
+        "status": "final",
+        "time": "8:00 AM",
+        "winner": "home"
       },
       {
         "away": "Mayfield",
@@ -2155,5 +2158,5 @@
   },
   "today_label": "Tuesday, December 29, 2026",
   "today_lede": "Tuesday, December 29, 2026 \u2014 ten Region 1 boys games and ten girls games found so far. Times are Central.",
-  "updated_as_of": "Tuesday, December 29, 2026, 8:49 AM CT"
+  "updated_as_of": "Tuesday, December 29, 2026, 11:35 AM CT"
 }
