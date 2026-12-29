@@ -1991,11 +1991,14 @@
     "boys": [
       {
         "away": "Calloway County",
+        "away_score": 51,
         "connector": "vs",
         "home": "White House Heritage (TN)",
-        "note": "Lakers vs White House Heritage (TN) in the Big M Christmas Classic at East Robertson",
-        "status": "scheduled",
-        "time": "11:30 AM"
+        "home_score": 64,
+        "note": "Lakers fall to White House Heritage (TN) in the Big M Christmas Classic at East Robertson",
+        "status": "final",
+        "time": "11:30 AM",
+        "winner": "home"
       },
       {
         "away": "Murray",
@@ -2118,11 +2121,14 @@
       },
       {
         "away": "Fulton City",
+        "away_score": 21,
         "connector": "at",
         "home": "Christian Fellowship",
-        "note": "Lady Bulldogs on the road at Christian Fellowship",
-        "status": "scheduled",
-        "time": "3:00 PM"
+        "home_score": 55,
+        "note": "Lady Eagles roll at home vs Fulton City",
+        "status": "final",
+        "time": "3:00 PM",
+        "winner": "home"
       },
       {
         "away": "Paducah Tilghman",
@@ -2160,5 +2166,5 @@
   },
   "today_label": "Tuesday, December 29, 2026",
   "today_lede": "Tuesday, December 29, 2026 \u2014 ten Region 1 boys games and ten girls games found so far. Times are Central.",
-  "updated_as_of": "Tuesday, December 29, 2026, 4:05 PM CT"
+  "updated_as_of": "Tuesday, December 29, 2026, 4:51 PM CT"
 }
