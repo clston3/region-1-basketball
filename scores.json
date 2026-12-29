@@ -2010,11 +2010,14 @@
       },
       {
         "away": "Marshall County",
+        "away_score": 49,
         "connector": "vs",
         "home": "Henderson County",
-        "note": "Marshals vs Henderson County in the White, Greer & Maggard Holiday Classic at Lexington Catholic (4:30 PM ET)",
-        "status": "scheduled",
-        "time": "3:30 PM"
+        "home_score": 61,
+        "note": "Marshals fall to Henderson County in the White, Greer & Maggard Holiday Classic at Lexington Catholic \u00b7 Matthew Langhi 26 points",
+        "status": "final",
+        "time": "3:30 PM",
+        "winner": "home"
       },
       {
         "away": "Carlisle County",
@@ -2132,11 +2135,14 @@
       },
       {
         "away": "Paducah Tilghman",
+        "away_score": 28,
         "connector": "vs",
         "home": "Sycamore (TN)",
-        "note": "Lady Tornado vs Sycamore (TN) at Stewart County",
-        "status": "scheduled",
-        "time": "3:30 PM"
+        "home_score": 49,
+        "note": "Lady Tornado fall to Sycamore (TN) at Stewart County",
+        "status": "final",
+        "time": "3:30 PM",
+        "winner": "home"
       },
       {
         "away": "Ballard Memorial",
@@ -2166,5 +2172,5 @@
   },
   "today_label": "Tuesday, December 29, 2026",
   "today_lede": "Tuesday, December 29, 2026 \u2014 ten Region 1 boys games and ten girls games found so far. Times are Central.",
-  "updated_as_of": "Tuesday, December 29, 2026, 4:51 PM CT"
+  "updated_as_of": "Tuesday, December 29, 2026, 5:20 PM CT"
 }
