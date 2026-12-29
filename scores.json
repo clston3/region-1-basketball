@@ -201,23 +201,18 @@
           "home_score": 54,
           "note": "Lady Vikings fall to Russell County in the Lady Invitational of the South quarterfinal at Allen County-Scottsville",
           "winner": "home"
+        },
+        {
+          "away": "White Station (TN)",
+          "away_score": 78,
+          "connector": "vs",
+          "home": "Fulton County",
+          "home_score": 26,
+          "note": "Lady Pilots fall to White Station (TN) in tournament play",
+          "winner": "away"
         }
       ],
       "label": "Girls \u2014 Final \u00b7 Monday, Dec. 28",
-      "type": "group"
-    },
-    {
-      "games": [
-        {
-          "away": "Fulton County",
-          "connector": "vs",
-          "home": "White Station (TN)",
-          "note": "Lady Pilots vs White Station (TN) in tournament play \u00b7 score not reported yet",
-          "status": "scheduled",
-          "time": "3:00 PM"
-        }
-      ],
-      "label": "Girls \u2014 Monday, Dec. 28 \u00b7 No score reported yet",
       "type": "group"
     },
     {
@@ -2013,8 +2008,8 @@
       {
         "away": "Marshall County",
         "connector": "vs",
-        "home": "TBA",
-        "note": "Marshals in the White, Greer & Maggard Holiday Classic at Lexington Catholic \u00b7 opponent TBA (4:30 PM ET)",
+        "home": "Henderson County",
+        "note": "Marshals vs Henderson County in the White, Greer & Maggard Holiday Classic at Lexington Catholic (4:30 PM ET)",
         "status": "scheduled",
         "time": "3:30 PM"
       },
@@ -2141,6 +2136,14 @@
         "time": "5:15 PM"
       },
       {
+        "away": "St. Mary",
+        "connector": "vs",
+        "home": "Christian County",
+        "note": "Lady Vikings vs Christian County in the Lady Invitational of the South at Allen County-Scottsville",
+        "status": "scheduled",
+        "time": "5:30 PM"
+      },
+      {
         "away": "Marshall County",
         "connector": "at",
         "home": "Ohio County",
@@ -2151,6 +2154,6 @@
     ]
   },
   "today_label": "Tuesday, December 29, 2026",
-  "today_lede": "Tuesday, December 29, 2026 \u2014 ten Region 1 boys games and nine girls games found so far. Times are Central.",
-  "updated_as_of": "Tuesday, December 29, 2026, 7:51 AM CT"
+  "today_lede": "Tuesday, December 29, 2026 \u2014 ten Region 1 boys games and ten girls games found so far. Times are Central.",
+  "updated_as_of": "Tuesday, December 29, 2026, 8:49 AM CT"
 }
