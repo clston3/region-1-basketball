@@ -3,6 +3,203 @@
     {
       "games": [
         {
+          "away": "Calloway County",
+          "away_score": 51,
+          "connector": "vs",
+          "home": "White House Heritage (TN)",
+          "home_score": 64,
+          "note": "Lakers fall to White House Heritage (TN) in the Big M Christmas Classic at East Robertson",
+          "winner": "home"
+        },
+        {
+          "away": "Murray",
+          "away_score": 71,
+          "connector": "vs",
+          "home": "Southern",
+          "home_score": 47,
+          "note": "Tigers beat Southern in the Planet Fitness Christmas Tournament at Central Hardin",
+          "winner": "away"
+        },
+        {
+          "away": "Marshall County",
+          "away_score": 49,
+          "connector": "vs",
+          "home": "Henderson County",
+          "home_score": 61,
+          "note": "Marshals fall to Henderson County in the White, Greer & Maggard Holiday Classic at Lexington Catholic \u00b7 Matthew Langhi 26 points",
+          "winner": "home"
+        },
+        {
+          "away": "Carlisle County",
+          "away_score": 50,
+          "connector": "vs",
+          "home": "Daviess County",
+          "home_score": 60,
+          "note": "Comets fall to Daviess County in the H&H Holiday Hoopfest at Logan County",
+          "winner": "home"
+        },
+        {
+          "away": "McCracken County",
+          "away_score": 57,
+          "connector": "vs",
+          "home": "Owensboro Catholic",
+          "home_score": 59,
+          "note": "Mustangs fall to Owensboro Catholic at Franklin-Simpson",
+          "winner": "home"
+        },
+        {
+          "away": "Paducah Tilghman",
+          "away_score": 52,
+          "connector": "vs",
+          "home": "Humboldt (TN)",
+          "home_score": 64,
+          "note": "Blue Tornado fall to Humboldt (TN) at Westview in Martin",
+          "winner": "home"
+        },
+        {
+          "away": "Mayfield",
+          "away_score": 40,
+          "connector": "vs",
+          "home": "Lovett (GA)",
+          "home_score": 65,
+          "note": "Cardinals fall to Lovett (GA) in the Smoky Mountain Winter Classic in Gatlinburg",
+          "winner": "home"
+        },
+        {
+          "away": "Union County",
+          "away_score": 45,
+          "connector": "vs",
+          "home": "Ballard Memorial",
+          "home_score": 46,
+          "note": "Bombers outlast Union County in the Newton's Bomber Christmas Classic semifinal in Barlow \u00b7 championship vs Caldwell County Wednesday",
+          "winner": "home"
+        },
+        {
+          "away": "St. Mary",
+          "away_score": 66,
+          "connector": "vs",
+          "home": "Lexington Christian",
+          "home_score": 101,
+          "note": "Vikings fall to Lexington Christian in the Central Bank Jim Rose Classic at Lexington Christian \u00b7 Jude Harmon 25 points",
+          "winner": "home"
+        }
+      ],
+      "label": "Boys \u2014 Final \u00b7 Tuesday, Dec. 29",
+      "type": "group"
+    },
+    {
+      "games": [
+        {
+          "away": "Fulton City",
+          "connector": "at",
+          "home": "Christian Fellowship",
+          "note": "Bulldogs on the road at Christian Fellowship \u00b7 final score not reported yet (last reported Christian Fellowship 25, Fulton City 18 in the 2nd quarter)",
+          "status": "scheduled",
+          "time": "4:30 PM"
+        }
+      ],
+      "label": "Boys \u2014 Tuesday, Dec. 29 \u00b7 No score reported yet",
+      "type": "group"
+    },
+    {
+      "games": [
+        {
+          "away": "Calloway County",
+          "away_score": 41,
+          "connector": "vs",
+          "home": "Martins Mill",
+          "home_score": 52,
+          "note": "Lady Lakers fall to Martins Mill in the KSA Holiday Tournament in Orlando",
+          "winner": "home"
+        },
+        {
+          "away": "Mayfield",
+          "away_score": 36,
+          "connector": "vs",
+          "home": "Hancock County",
+          "home_score": 39,
+          "note": "Lady Cardinals fall to Hancock County in the Murray Bank Lady Tiger Classic in Murray",
+          "winner": "home"
+        },
+        {
+          "away": "Murray",
+          "away_score": 44,
+          "connector": "vs",
+          "home": "Union County",
+          "home_score": 61,
+          "note": "Lady Tigers fall to Union County in the Murray Bank Lady Tiger Classic in Murray",
+          "winner": "home"
+        },
+        {
+          "away": "Graves County",
+          "away_score": 32,
+          "connector": "vs",
+          "home": "McKenzie (TN)",
+          "home_score": 33,
+          "note": "Lady Eagles fall to McKenzie (TN) on a buzzer-beater in the Murray Bank Lady Tiger Classic championship in Murray",
+          "winner": "home"
+        },
+        {
+          "away": "Carlisle County",
+          "away_score": 65,
+          "connector": "vs",
+          "home": "Greenwood",
+          "home_score": 62,
+          "note": "Lady Comets edge Greenwood in the H&H Holiday Hoopfest at Logan County",
+          "winner": "away"
+        },
+        {
+          "away": "Fulton City",
+          "away_score": 21,
+          "connector": "at",
+          "home": "Christian Fellowship",
+          "home_score": 55,
+          "note": "Lady Eagles roll at home vs Fulton City",
+          "winner": "home"
+        },
+        {
+          "away": "Paducah Tilghman",
+          "away_score": 28,
+          "connector": "vs",
+          "home": "Sycamore (TN)",
+          "home_score": 49,
+          "note": "Lady Tornado fall to Sycamore (TN) at Stewart County",
+          "winner": "home"
+        },
+        {
+          "away": "Ballard Memorial",
+          "away_score": 44,
+          "connector": "vs",
+          "home": "St. Henry",
+          "home_score": 58,
+          "note": "Lady Bombers fall to St. Henry in the Kelly Holiday Classic at Bourbon County",
+          "winner": "home"
+        },
+        {
+          "away": "St. Mary",
+          "away_score": 50,
+          "connector": "vs",
+          "home": "Christian County",
+          "home_score": 39,
+          "note": "Lady Vikings beat Christian County in the Lady Invitational of the South at Allen County-Scottsville",
+          "winner": "away"
+        },
+        {
+          "away": "Marshall County",
+          "away_score": 67,
+          "connector": "at",
+          "home": "Ohio County",
+          "home_score": 29,
+          "note": "Lady Marshals roll at Ohio County in the Dairy Queen Classic",
+          "winner": "away"
+        }
+      ],
+      "label": "Girls \u2014 Final \u00b7 Tuesday, Dec. 29",
+      "type": "group"
+    },
+    {
+      "games": [
+        {
           "away": "Murray",
           "away_score": 74,
           "connector": "vs",
@@ -1986,230 +2183,94 @@
       "type": "note"
     }
   ],
-  "finals_lede": "Monday, December 28, Sunday, December 27, Saturday, December 26, Wednesday, December 23, Tuesday, December 22, Monday, December 21, Sunday, December 20, Saturday, December 19, Friday, December 18, Thursday, December 17, Tuesday, December 15, Monday, December 14, Saturday, December 12, Friday, December 11, Thursday, December 10, Tuesday, December 8, Monday, December 7, Saturday, December 5 and Friday, December 4, 2026 \u2014 Region 1 results via the Kentucky High School Sports scoreboard. A few games from those dates still have no score reported \u2014 they\u2019re listed below the finals.",
+  "finals_lede": "Tuesday, December 29, Monday, December 28, Sunday, December 27, Saturday, December 26, Wednesday, December 23, Tuesday, December 22, Monday, December 21, Sunday, December 20, Saturday, December 19, Friday, December 18, Thursday, December 17, Tuesday, December 15, Monday, December 14, Saturday, December 12, Friday, December 11, Thursday, December 10, Tuesday, December 8, Monday, December 7, Saturday, December 5 and Friday, December 4, 2026 \u2014 Region 1 results via the Kentucky High School Sports scoreboard. A few games from those dates still have no score reported \u2014 they\u2019re listed below the finals.",
   "today": {
     "boys": [
       {
-        "away": "Calloway County",
-        "away_score": 51,
-        "connector": "vs",
-        "home": "White House Heritage (TN)",
-        "home_score": 64,
-        "note": "Lakers fall to White House Heritage (TN) in the Big M Christmas Classic at East Robertson",
-        "status": "final",
-        "time": "11:30 AM",
-        "winner": "home"
-      },
-      {
         "away": "Murray",
-        "away_score": 71,
         "connector": "vs",
-        "home": "Southern",
-        "home_score": 47,
-        "note": "Tigers beat Southern in the Planet Fitness Christmas Tournament at Central Hardin",
-        "status": "final",
-        "time": "1:00 PM",
-        "winner": "away"
+        "home": "Webster County",
+        "note": "Tigers face Webster County in the Planet Fitness Christmas Tournament at Central Hardin \u00b7 12:00 PM ET",
+        "status": "scheduled",
+        "time": "11:00 AM"
       },
       {
-        "away": "Marshall County",
-        "away_score": 49,
+        "away": "Calloway County",
         "connector": "vs",
-        "home": "Henderson County",
-        "home_score": 61,
-        "note": "Marshals fall to Henderson County in the White, Greer & Maggard Holiday Classic at Lexington Catholic \u00b7 Matthew Langhi 26 points",
-        "status": "final",
-        "time": "3:30 PM",
-        "winner": "home"
+        "home": "Greenbrier (TN)",
+        "note": "Lakers face Greenbrier (TN) in the Big M Christmas Classic at East Robertson",
+        "status": "scheduled",
+        "time": "11:30 AM"
       },
       {
         "away": "Carlisle County",
-        "away_score": 50,
-        "connector": "vs",
-        "home": "Daviess County",
-        "home_score": 60,
-        "note": "Comets fall to Daviess County in the H&H Holiday Hoopfest at Logan County",
-        "status": "final",
-        "time": "3:45 PM",
-        "winner": "home"
-      },
-      {
-        "away": "McCracken County",
-        "away_score": 57,
-        "connector": "vs",
-        "home": "Owensboro Catholic",
-        "home_score": 59,
-        "note": "Mustangs fall to Owensboro Catholic at Franklin-Simpson",
-        "status": "final",
-        "time": "4:00 PM",
-        "winner": "home"
-      },
-      {
-        "away": "Fulton City",
         "connector": "at",
-        "home": "Christian Fellowship",
-        "note": "Bulldogs on the road at Christian Fellowship \u00b7 final score not reported yet (last reported Christian Fellowship 25, Fulton City 18 in the 2nd quarter)",
+        "home": "Logan County",
+        "note": "Comets at Logan County in the H&H Holiday Hoopfest third-place game",
         "status": "scheduled",
-        "time": "4:30 PM"
+        "time": "3:45 PM"
+      },
+      {
+        "away": "Caldwell County",
+        "connector": "at",
+        "home": "Ballard Memorial",
+        "note": "Bombers host Caldwell County for the Newton's Bomber Christmas Classic championship in Barlow",
+        "status": "scheduled",
+        "time": "5:15 PM"
       },
       {
         "away": "Paducah Tilghman",
-        "away_score": 52,
-        "connector": "vs",
-        "home": "Humboldt (TN)",
-        "home_score": 64,
-        "note": "Blue Tornado fall to Humboldt (TN) at Westview in Martin",
-        "status": "final",
-        "time": "5:30 PM",
-        "winner": "home"
-      },
-      {
-        "away": "Mayfield",
-        "away_score": 40,
-        "connector": "vs",
-        "home": "Lovett (GA)",
-        "home_score": 65,
-        "note": "Cardinals fall to Lovett (GA) in the Smoky Mountain Winter Classic in Gatlinburg",
-        "status": "final",
-        "time": "6:00 PM",
-        "winner": "home"
-      },
-      {
-        "away": "Union County",
-        "away_score": 45,
-        "connector": "vs",
-        "home": "Ballard Memorial",
-        "home_score": 46,
-        "note": "Bombers outlast Union County in the Newton's Bomber Christmas Classic semifinal in Barlow \u00b7 championship vs Caldwell County Wednesday",
-        "status": "final",
-        "time": "7:15 PM",
-        "winner": "home"
-      },
-      {
-        "away": "St. Mary",
-        "away_score": 66,
-        "connector": "vs",
-        "home": "Lexington Christian",
-        "home_score": 101,
-        "note": "Vikings fall to Lexington Christian in the Central Bank Jim Rose Classic at Lexington Christian \u00b7 Jude Harmon 25 points",
-        "status": "final",
-        "winner": "home"
+        "connector": "at",
+        "home": "Westview (TN)",
+        "note": "Blue Tornado on the road at Westview (TN) in Martin in the Dynamix Christmas HoopFest",
+        "status": "scheduled",
+        "time": "7:00 PM"
       }
     ],
     "girls": [
       {
-        "away": "Calloway County",
-        "away_score": 41,
+        "away": "Marshall County",
         "connector": "vs",
-        "home": "Martins Mill",
-        "home_score": 52,
-        "note": "Lady Lakers fall to Martins Mill in the KSA Holiday Tournament in Orlando",
-        "status": "final",
-        "time": "8:00 AM",
-        "winner": "home"
-      },
-      {
-        "away": "Mayfield",
-        "away_score": 36,
-        "connector": "vs",
-        "home": "Hancock County",
-        "home_score": 39,
-        "note": "Lady Cardinals fall to Hancock County in the Murray Bank Lady Tiger Classic in Murray",
-        "status": "final",
-        "time": "10:00 AM",
-        "winner": "home"
-      },
-      {
-        "away": "Murray",
-        "away_score": 44,
-        "connector": "vs",
-        "home": "Union County",
-        "home_score": 61,
-        "note": "Lady Tigers fall to Union County in the Murray Bank Lady Tiger Classic in Murray",
-        "status": "final",
-        "time": "10:00 AM",
-        "winner": "home"
-      },
-      {
-        "away": "Graves County",
-        "away_score": 32,
-        "connector": "vs",
-        "home": "McKenzie (TN)",
-        "home_score": 33,
-        "note": "Lady Eagles fall to McKenzie (TN) on a buzzer-beater in the Murray Bank Lady Tiger Classic championship in Murray",
-        "status": "final",
-        "time": "11:30 AM",
-        "winner": "home"
-      },
-      {
-        "away": "Carlisle County",
-        "away_score": 65,
-        "connector": "vs",
-        "home": "Greenwood",
-        "home_score": 62,
-        "note": "Lady Comets edge Greenwood in the H&H Holiday Hoopfest at Logan County",
-        "status": "final",
-        "time": "2:00 PM",
-        "winner": "away"
-      },
-      {
-        "away": "Fulton City",
-        "away_score": 21,
-        "connector": "at",
-        "home": "Christian Fellowship",
-        "home_score": 55,
-        "note": "Lady Eagles roll at home vs Fulton City",
-        "status": "final",
-        "time": "3:00 PM",
-        "winner": "home"
-      },
-      {
-        "away": "Paducah Tilghman",
-        "away_score": 28,
-        "connector": "vs",
-        "home": "Sycamore (TN)",
-        "home_score": 49,
-        "note": "Lady Tornado fall to Sycamore (TN) at Stewart County",
-        "status": "final",
-        "time": "3:30 PM",
-        "winner": "home"
-      },
-      {
-        "away": "Ballard Memorial",
-        "away_score": 44,
-        "connector": "vs",
-        "home": "St. Henry",
-        "home_score": 58,
-        "note": "Lady Bombers fall to St. Henry in the Kelly Holiday Classic at Bourbon County",
-        "status": "final",
-        "time": "5:15 PM",
-        "winner": "home"
+        "home": "Owensboro",
+        "note": "Lady Marshals face Owensboro in the Dairy Queen Classic at Ohio County",
+        "status": "scheduled",
+        "time": "2:00 PM"
       },
       {
         "away": "St. Mary",
-        "away_score": 50,
         "connector": "vs",
-        "home": "Christian County",
-        "home_score": 39,
-        "note": "Lady Vikings beat Christian County in the Lady Invitational of the South at Allen County-Scottsville",
-        "status": "final",
-        "time": "5:30 PM",
-        "winner": "away"
+        "home": "Taylor County",
+        "note": "Lady Vikings face Taylor County in the Lady Invitational of the South fifth-place game at Allen County-Scottsville",
+        "status": "scheduled",
+        "time": "2:30 PM"
       },
       {
-        "away": "Marshall County",
-        "away_score": 67,
+        "away": "Calloway County",
+        "connector": "vs",
+        "home": "Opponent TBA",
+        "note": "Lady Lakers in the KSA Holiday Tournament in Orlando \u00b7 opponent to be announced \u00b7 3:30 PM ET",
+        "status": "scheduled",
+        "time": "2:30 PM"
+      },
+      {
+        "away": "Paducah Tilghman",
         "connector": "at",
-        "home": "Ohio County",
-        "home_score": 29,
-        "note": "Lady Marshals roll at Ohio County in the Dairy Queen Classic",
-        "status": "final",
-        "time": "6:00 PM",
-        "winner": "away"
+        "home": "Stewart County (TN)",
+        "note": "Lady Tornado on the road at Stewart County (TN)",
+        "status": "scheduled",
+        "time": "3:30 PM"
+      },
+      {
+        "away": "Carlisle County",
+        "connector": "at",
+        "home": "Logan County",
+        "note": "Lady Comets at Logan County for the H&H Holiday Hoopfest championship",
+        "status": "scheduled",
+        "time": "5:30 PM"
       }
     ]
   },
-  "today_label": "Tuesday, December 29, 2026",
-  "today_lede": "Tuesday, December 29, 2026 \u2014 ten Region 1 boys games and ten girls games found so far. Times are Central.",
-  "updated_as_of": "Tuesday, December 29, 2026, 10:36 PM CT"
+  "today_label": "Wednesday, December 30, 2026",
+  "today_lede": "Wednesday, December 30, 2026 \u2014 five Region 1 boys games and five girls games found so far. Times are Central.",
+  "updated_as_of": "Wednesday, December 30, 2026, 12:53 AM CT"
 }
