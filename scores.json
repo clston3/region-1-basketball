@@ -2002,11 +2002,14 @@
       },
       {
         "away": "Murray",
+        "away_score": 71,
         "connector": "vs",
         "home": "Southern",
-        "note": "Tigers vs Southern in the Planet Fitness Christmas Tournament at Central Hardin (2:00 PM ET)",
-        "status": "scheduled",
-        "time": "1:00 PM"
+        "home_score": 47,
+        "note": "Tigers beat Southern in the Planet Fitness Christmas Tournament at Central Hardin",
+        "status": "final",
+        "time": "1:00 PM",
+        "winner": "away"
       },
       {
         "away": "Marshall County",
@@ -2021,11 +2024,14 @@
       },
       {
         "away": "Carlisle County",
+        "away_score": 50,
         "connector": "vs",
         "home": "Daviess County",
-        "note": "Comets vs Daviess County in the H&H Holiday Hoopfest at Logan County",
-        "status": "scheduled",
-        "time": "3:45 PM"
+        "home_score": 60,
+        "note": "Comets fall to Daviess County in the H&H Holiday Hoopfest at Logan County",
+        "status": "final",
+        "time": "3:45 PM",
+        "winner": "home"
       },
       {
         "away": "McCracken County",
@@ -2042,25 +2048,31 @@
         "away": "Fulton City",
         "connector": "at",
         "home": "Christian Fellowship",
-        "note": "LIVE \u00b7 2nd quarter \u00b7 Christian Fellowship 25, Fulton City 18 \u00b7 Bulldogs on the road at Christian Fellowship",
-        "status": "live",
-        "time": "LIVE 2nd"
+        "note": "Bulldogs on the road at Christian Fellowship \u00b7 final score not reported yet (last reported Christian Fellowship 25, Fulton City 18 in the 2nd quarter)",
+        "status": "scheduled",
+        "time": "4:30 PM"
       },
       {
         "away": "Paducah Tilghman",
+        "away_score": 52,
         "connector": "vs",
         "home": "Humboldt (TN)",
-        "note": "Blue Tornado vs Humboldt (TN) at Westview in Martin",
-        "status": "scheduled",
-        "time": "5:30 PM"
+        "home_score": 64,
+        "note": "Blue Tornado fall to Humboldt (TN) at Westview in Martin",
+        "status": "final",
+        "time": "5:30 PM",
+        "winner": "home"
       },
       {
         "away": "Mayfield",
+        "away_score": 40,
         "connector": "vs",
         "home": "Lovett (GA)",
-        "note": "Cardinals vs Lovett (GA) in the Smoky Mountain Winter Classic in Gatlinburg (7:00 PM ET)",
-        "status": "scheduled",
-        "time": "6:00 PM"
+        "home_score": 65,
+        "note": "Cardinals fall to Lovett (GA) in the Smoky Mountain Winter Classic in Gatlinburg",
+        "status": "final",
+        "time": "6:00 PM",
+        "winner": "home"
       },
       {
         "away": "Union County",
@@ -2098,19 +2110,25 @@
       },
       {
         "away": "Mayfield",
+        "away_score": 36,
         "connector": "vs",
         "home": "Hancock County",
-        "note": "Lady Cardinals vs Hancock County in the Murray Bank Lady Tiger Classic in Murray",
-        "status": "scheduled",
-        "time": "10:00 AM"
+        "home_score": 39,
+        "note": "Lady Cardinals fall to Hancock County in the Murray Bank Lady Tiger Classic in Murray",
+        "status": "final",
+        "time": "10:00 AM",
+        "winner": "home"
       },
       {
         "away": "Murray",
+        "away_score": 44,
         "connector": "vs",
         "home": "Union County",
-        "note": "Lady Tigers vs Union County in the Murray Bank Lady Tiger Classic in Murray",
-        "status": "scheduled",
-        "time": "10:00 AM"
+        "home_score": 61,
+        "note": "Lady Tigers fall to Union County in the Murray Bank Lady Tiger Classic in Murray",
+        "status": "final",
+        "time": "10:00 AM",
+        "winner": "home"
       },
       {
         "away": "Graves County",
@@ -2125,11 +2143,14 @@
       },
       {
         "away": "Carlisle County",
+        "away_score": 65,
         "connector": "vs",
         "home": "Greenwood",
-        "note": "Lady Comets vs Greenwood in the H&H Holiday Hoopfest at Logan County",
-        "status": "scheduled",
-        "time": "2:00 PM"
+        "home_score": 62,
+        "note": "Lady Comets edge Greenwood in the H&H Holiday Hoopfest at Logan County",
+        "status": "final",
+        "time": "2:00 PM",
+        "winner": "away"
       },
       {
         "away": "Fulton City",
@@ -2177,15 +2198,18 @@
       },
       {
         "away": "Marshall County",
+        "away_score": 67,
         "connector": "at",
         "home": "Ohio County",
-        "note": "LIVE \u00b7 Marshall County 67, Ohio County 29 \u00b7 Lady Marshals on the road at Ohio County in the Dairy Queen Classic",
-        "status": "live",
-        "time": "LIVE"
+        "home_score": 29,
+        "note": "Lady Marshals roll at Ohio County in the Dairy Queen Classic",
+        "status": "final",
+        "time": "6:00 PM",
+        "winner": "away"
       }
     ]
   },
   "today_label": "Tuesday, December 29, 2026",
   "today_lede": "Tuesday, December 29, 2026 \u2014 ten Region 1 boys games and ten girls games found so far. Times are Central.",
-  "updated_as_of": "Tuesday, December 29, 2026, 9:05 PM CT"
+  "updated_as_of": "Tuesday, December 29, 2026, 10:36 PM CT"
 }
