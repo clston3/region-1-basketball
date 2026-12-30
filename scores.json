@@ -2268,11 +2268,13 @@
       },
       {
         "away": "Calloway County",
+        "away_score": 43,
         "connector": "vs",
         "home": "Stephenville (TX)",
-        "note": "Lady Lakers face Stephenville (TX) in the KSA Holiday Tournament third-place game in Orlando \u00b7 3:30 PM ET",
-        "status": "scheduled",
-        "time": "2:30 PM"
+        "home_score": 25,
+        "note": "Lady Lakers beat Stephenville (TX) in the KSA Holiday Tournament third-place game in Orlando",
+        "status": "final",
+        "winner": "away"
       },
       {
         "away": "Paducah Tilghman",
@@ -2294,5 +2296,5 @@
   },
   "today_label": "Wednesday, December 30, 2026",
   "today_lede": "Wednesday, December 30, 2026 \u2014 seven Region 1 boys games and five girls games found so far. Times are Central.",
-  "updated_as_of": "Wednesday, December 30, 2026, 4:34 PM CT"
+  "updated_as_of": "Wednesday, December 30, 2026, 4:48 PM CT"
 }
