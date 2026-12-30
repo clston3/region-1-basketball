@@ -2148,9 +2148,9 @@
         "away": "Ballard Memorial",
         "connector": "vs",
         "home": "St. Henry",
-        "note": "Lady Bombers vs St. Henry in the Kelly Holiday Classic at Bourbon County (6:15 PM ET)",
-        "status": "scheduled",
-        "time": "5:15 PM"
+        "note": "LIVE \u00b7 4th quarter \u00b7 St. Henry 58, Ballard Memorial 37 \u00b7 Lady Bombers vs St. Henry in the Kelly Holiday Classic at Bourbon County",
+        "status": "live",
+        "time": "LIVE 4th"
       },
       {
         "away": "St. Mary",
@@ -2172,5 +2172,5 @@
   },
   "today_label": "Tuesday, December 29, 2026",
   "today_lede": "Tuesday, December 29, 2026 \u2014 ten Region 1 boys games and ten girls games found so far. Times are Central.",
-  "updated_as_of": "Tuesday, December 29, 2026, 5:35 PM CT"
+  "updated_as_of": "Tuesday, December 29, 2026, 6:26 PM CT"
 }
