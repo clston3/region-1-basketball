@@ -2063,12 +2063,15 @@
         "time": "6:00 PM"
       },
       {
-        "away": "Ballard Memorial",
+        "away": "Union County",
+        "away_score": 45,
         "connector": "vs",
-        "home": "TBA",
-        "note": "Bombers host a Newton's Bomber Christmas Classic semifinal in Barlow \u00b7 opponent TBA (Union County/Edmonson County winner)",
-        "status": "scheduled",
-        "time": "7:15 PM"
+        "home": "Ballard Memorial",
+        "home_score": 46,
+        "note": "Bombers outlast Union County in the Newton's Bomber Christmas Classic semifinal in Barlow \u00b7 championship vs Caldwell County Wednesday",
+        "status": "final",
+        "time": "7:15 PM",
+        "winner": "home"
       },
       {
         "away": "St. Mary",
@@ -2163,11 +2166,14 @@
       },
       {
         "away": "St. Mary",
+        "away_score": 50,
         "connector": "vs",
         "home": "Christian County",
-        "note": "Lady Vikings vs Christian County in the Lady Invitational of the South at Allen County-Scottsville",
-        "status": "scheduled",
-        "time": "5:30 PM"
+        "home_score": 39,
+        "note": "Lady Vikings beat Christian County in the Lady Invitational of the South at Allen County-Scottsville",
+        "status": "final",
+        "time": "5:30 PM",
+        "winner": "away"
       },
       {
         "away": "Marshall County",
@@ -2181,5 +2187,5 @@
   },
   "today_label": "Tuesday, December 29, 2026",
   "today_lede": "Tuesday, December 29, 2026 \u2014 ten Region 1 boys games and ten girls games found so far. Times are Central.",
-  "updated_as_of": "Tuesday, December 29, 2026, 8:35 PM CT"
+  "updated_as_of": "Tuesday, December 29, 2026, 9:05 PM CT"
 }
