@@ -2240,9 +2240,9 @@
         "away": "McCracken County",
         "connector": "vs",
         "home": "Louisville Central",
-        "note": "Mustangs face Louisville Central at Franklin-Simpson \u00b7 tip time to be announced",
+        "note": "Mustangs face Louisville Central at Franklin-Simpson",
         "status": "scheduled",
-        "time": "TBA"
+        "time": "4:00 PM"
       }
     ],
     "girls": [
@@ -2290,5 +2290,5 @@
   },
   "today_label": "Wednesday, December 30, 2026",
   "today_lede": "Wednesday, December 30, 2026 \u2014 seven Region 1 boys games and five girls games found so far. Times are Central.",
-  "updated_as_of": "Wednesday, December 30, 2026, 2:05 PM CT"
+  "updated_as_of": "Wednesday, December 30, 2026, 2:06 PM CT"
 }
