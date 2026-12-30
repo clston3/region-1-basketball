@@ -2278,11 +2278,13 @@
       },
       {
         "away": "Paducah Tilghman",
+        "away_score": 38,
         "connector": "at",
         "home": "Stewart County (TN)",
-        "note": "Lady Tornado on the road at Stewart County (TN)",
-        "status": "scheduled",
-        "time": "3:30 PM"
+        "home_score": 60,
+        "note": "Lady Tornado fall on the road at Stewart County (TN)",
+        "status": "final",
+        "winner": "home"
       },
       {
         "away": "Carlisle County",
@@ -2296,5 +2298,5 @@
   },
   "today_label": "Wednesday, December 30, 2026",
   "today_lede": "Wednesday, December 30, 2026 \u2014 seven Region 1 boys games and five girls games found so far. Times are Central.",
-  "updated_as_of": "Wednesday, December 30, 2026, 4:48 PM CT"
+  "updated_as_of": "Wednesday, December 30, 2026, 5:48 PM CT"
 }
