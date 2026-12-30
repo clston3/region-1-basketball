@@ -1,2276 +1,2284 @@
 {
-  "finals": [
+ "finals": [
+  {
+   "games": [
     {
-      "games": [
-        {
-          "away": "Calloway County",
-          "away_score": 51,
-          "connector": "vs",
-          "home": "White House Heritage (TN)",
-          "home_score": 64,
-          "note": "Lakers fall to White House Heritage (TN) in the Big M Christmas Classic at East Robertson",
-          "winner": "home"
-        },
-        {
-          "away": "Murray",
-          "away_score": 71,
-          "connector": "vs",
-          "home": "Southern",
-          "home_score": 47,
-          "note": "Tigers beat Southern in the Planet Fitness Christmas Tournament at Central Hardin",
-          "winner": "away"
-        },
-        {
-          "away": "Marshall County",
-          "away_score": 49,
-          "connector": "vs",
-          "home": "Henderson County",
-          "home_score": 61,
-          "note": "Marshals fall to Henderson County in the White, Greer & Maggard Holiday Classic at Lexington Catholic \u00b7 Matthew Langhi 26 points",
-          "winner": "home"
-        },
-        {
-          "away": "Carlisle County",
-          "away_score": 50,
-          "connector": "vs",
-          "home": "Daviess County",
-          "home_score": 60,
-          "note": "Comets fall to Daviess County in the H&H Holiday Hoopfest at Logan County",
-          "winner": "home"
-        },
-        {
-          "away": "McCracken County",
-          "away_score": 57,
-          "connector": "vs",
-          "home": "Owensboro Catholic",
-          "home_score": 59,
-          "note": "Mustangs fall to Owensboro Catholic at Franklin-Simpson",
-          "winner": "home"
-        },
-        {
-          "away": "Paducah Tilghman",
-          "away_score": 52,
-          "connector": "vs",
-          "home": "Humboldt (TN)",
-          "home_score": 64,
-          "note": "Blue Tornado fall to Humboldt (TN) at Westview in Martin",
-          "winner": "home"
-        },
-        {
-          "away": "Mayfield",
-          "away_score": 40,
-          "connector": "vs",
-          "home": "Lovett (GA)",
-          "home_score": 65,
-          "note": "Cardinals fall to Lovett (GA) in the Smoky Mountain Winter Classic in Gatlinburg",
-          "winner": "home"
-        },
-        {
-          "away": "Union County",
-          "away_score": 45,
-          "connector": "vs",
-          "home": "Ballard Memorial",
-          "home_score": 46,
-          "note": "Bombers outlast Union County in the Newton's Bomber Christmas Classic semifinal in Barlow \u00b7 championship vs Caldwell County Wednesday",
-          "winner": "home"
-        },
-        {
-          "away": "St. Mary",
-          "away_score": 66,
-          "connector": "vs",
-          "home": "Lexington Christian",
-          "home_score": 101,
-          "note": "Vikings fall to Lexington Christian in the Central Bank Jim Rose Classic at Lexington Christian \u00b7 Jude Harmon 25 points",
-          "winner": "home"
-        }
-      ],
-      "label": "Boys \u2014 Final \u00b7 Tuesday, Dec. 29",
-      "type": "group"
+     "away": "Calloway County",
+     "away_score": 51,
+     "connector": "vs",
+     "home": "White House Heritage (TN)",
+     "home_score": 64,
+     "note": "Lakers fall to White House Heritage (TN) in the Big M Christmas Classic at East Robertson",
+     "winner": "home"
     },
     {
-      "games": [
-        {
-          "away": "Fulton City",
-          "connector": "at",
-          "home": "Christian Fellowship",
-          "note": "Bulldogs on the road at Christian Fellowship \u00b7 final score not reported yet (last reported Christian Fellowship 25, Fulton City 18 in the 2nd quarter)",
-          "status": "scheduled",
-          "time": "4:30 PM"
-        }
-      ],
-      "label": "Boys \u2014 Tuesday, Dec. 29 \u00b7 No score reported yet",
-      "type": "group"
+     "away": "Murray",
+     "away_score": 71,
+     "connector": "vs",
+     "home": "Southern",
+     "home_score": 47,
+     "note": "Tigers beat Southern in the Planet Fitness Christmas Tournament at Central Hardin",
+     "winner": "away"
     },
     {
-      "games": [
-        {
-          "away": "Calloway County",
-          "away_score": 41,
-          "connector": "vs",
-          "home": "Martins Mill",
-          "home_score": 52,
-          "note": "Lady Lakers fall to Martins Mill in the KSA Holiday Tournament in Orlando",
-          "winner": "home"
-        },
-        {
-          "away": "Mayfield",
-          "away_score": 36,
-          "connector": "vs",
-          "home": "Hancock County",
-          "home_score": 39,
-          "note": "Lady Cardinals fall to Hancock County in the Murray Bank Lady Tiger Classic in Murray",
-          "winner": "home"
-        },
-        {
-          "away": "Murray",
-          "away_score": 44,
-          "connector": "vs",
-          "home": "Union County",
-          "home_score": 61,
-          "note": "Lady Tigers fall to Union County in the Murray Bank Lady Tiger Classic in Murray",
-          "winner": "home"
-        },
-        {
-          "away": "Graves County",
-          "away_score": 32,
-          "connector": "vs",
-          "home": "McKenzie (TN)",
-          "home_score": 33,
-          "note": "Lady Eagles fall to McKenzie (TN) on a buzzer-beater in the Murray Bank Lady Tiger Classic championship in Murray",
-          "winner": "home"
-        },
-        {
-          "away": "Carlisle County",
-          "away_score": 65,
-          "connector": "vs",
-          "home": "Greenwood",
-          "home_score": 62,
-          "note": "Lady Comets edge Greenwood in the H&H Holiday Hoopfest at Logan County",
-          "winner": "away"
-        },
-        {
-          "away": "Fulton City",
-          "away_score": 21,
-          "connector": "at",
-          "home": "Christian Fellowship",
-          "home_score": 55,
-          "note": "Lady Eagles roll at home vs Fulton City",
-          "winner": "home"
-        },
-        {
-          "away": "Paducah Tilghman",
-          "away_score": 28,
-          "connector": "vs",
-          "home": "Sycamore (TN)",
-          "home_score": 49,
-          "note": "Lady Tornado fall to Sycamore (TN) at Stewart County",
-          "winner": "home"
-        },
-        {
-          "away": "Ballard Memorial",
-          "away_score": 44,
-          "connector": "vs",
-          "home": "St. Henry",
-          "home_score": 58,
-          "note": "Lady Bombers fall to St. Henry in the Kelly Holiday Classic at Bourbon County",
-          "winner": "home"
-        },
-        {
-          "away": "St. Mary",
-          "away_score": 50,
-          "connector": "vs",
-          "home": "Christian County",
-          "home_score": 39,
-          "note": "Lady Vikings beat Christian County in the Lady Invitational of the South at Allen County-Scottsville",
-          "winner": "away"
-        },
-        {
-          "away": "Marshall County",
-          "away_score": 67,
-          "connector": "at",
-          "home": "Ohio County",
-          "home_score": 29,
-          "note": "Lady Marshals roll at Ohio County in the Dairy Queen Classic",
-          "winner": "away"
-        }
-      ],
-      "label": "Girls \u2014 Final \u00b7 Tuesday, Dec. 29",
-      "type": "group"
+     "away": "Marshall County",
+     "away_score": 49,
+     "connector": "vs",
+     "home": "Henderson County",
+     "home_score": 61,
+     "note": "Marshals fall to Henderson County in the White, Greer & Maggard Holiday Classic at Lexington Catholic \u00b7 Matthew Langhi 26 points",
+     "winner": "home"
     },
     {
-      "games": [
-        {
-          "away": "Murray",
-          "away_score": 74,
-          "connector": "vs",
-          "home": "Muhlenberg County",
-          "home_score": 68,
-          "note": "Tigers beat Muhlenberg County in the Planet Fitness Christmas Tournament at Central Hardin",
-          "winner": "away"
-        },
-        {
-          "away": "St. Mary",
-          "away_score": 63,
-          "connector": "vs",
-          "home": "Montgomery County",
-          "home_score": 78,
-          "note": "Vikings fall to Montgomery County in the Central Bank Jim Rose Classic semifinal at Lexington Christian \u00b7 Jude Harmon 22 points",
-          "winner": "home"
-        },
-        {
-          "away": "Graves County",
-          "away_score": 78,
-          "connector": "vs",
-          "home": "Wayne County",
-          "home_score": 67,
-          "note": "Eagles beat Wayne County in the Taylor County Farm Bureau Holiday Classic at Campbellsville",
-          "winner": "away"
-        },
-        {
-          "away": "Carlisle County",
-          "away_score": 63,
-          "connector": "vs",
-          "home": "South Warren",
-          "home_score": 58,
-          "note": "Comets beat South Warren in the H&H Holiday Hoopfest at Logan County",
-          "winner": "away"
-        },
-        {
-          "away": "Trimble County",
-          "away_score": 40,
-          "connector": "at",
-          "home": "Ballard Memorial",
-          "home_score": 56,
-          "note": "Bombers beat Trimble County at home in Barlow in the Newton's Bomber Christmas Classic",
-          "winner": "home"
-        },
-        {
-          "away": "Marshall County",
-          "away_score": 30,
-          "connector": "vs",
-          "home": "Taylor County",
-          "home_score": 67,
-          "note": "Marshals fall to Taylor County in the White, Greer & Maggard Holiday Classic quarterfinal at Lexington Catholic",
-          "winner": "home"
-        },
-        {
-          "away": "Mayfield",
-          "away_score": 55,
-          "connector": "vs",
-          "home": "RePublic (TN)",
-          "home_score": 27,
-          "note": "Cardinals beat RePublic (TN) in the Smoky Mountain Winter Classic in Gatlinburg",
-          "winner": "away"
-        },
-        {
-          "away": "Paducah Tilghman",
-          "away_score": 58,
-          "connector": "at",
-          "home": "Westview (TN)",
-          "home_score": 69,
-          "note": "Blue Tornado fall on the road at Westview (TN) in Martin",
-          "winner": "home"
-        }
-      ],
-      "label": "Boys \u2014 Final \u00b7 Monday, Dec. 28",
-      "type": "group"
+     "away": "Carlisle County",
+     "away_score": 50,
+     "connector": "vs",
+     "home": "Daviess County",
+     "home_score": 60,
+     "note": "Comets fall to Daviess County in the H&H Holiday Hoopfest at Logan County",
+     "winner": "home"
     },
     {
-      "games": [
-        {
-          "away": "Calloway County",
-          "connector": "at",
-          "home": "East Robertson (TN)",
-          "note": "Lakers on the road at East Robertson (TN) in the Big M Christmas Classic \u00b7 score not reported yet",
-          "status": "scheduled",
-          "time": "5:30 PM"
-        }
-      ],
-      "label": "Boys \u2014 Monday, Dec. 28 \u00b7 No score reported yet",
-      "type": "group"
+     "away": "McCracken County",
+     "away_score": 57,
+     "connector": "vs",
+     "home": "Owensboro Catholic",
+     "home_score": 59,
+     "note": "Mustangs fall to Owensboro Catholic at Franklin-Simpson",
+     "winner": "home"
     },
     {
-      "games": [
-        {
-          "away": "McKenzie (TN)",
-          "away_score": 55,
-          "connector": "vs",
-          "home": "Murray",
-          "home_score": 43,
-          "note": "Lady Tigers fall to McKenzie (TN) in the Murray Bank Lady Tiger Classic in Murray",
-          "winner": "away"
-        },
-        {
-          "away": "Webster County",
-          "away_score": 44,
-          "connector": "vs",
-          "home": "Mayfield",
-          "home_score": 40,
-          "note": "Lady Cardinals fall to Webster County in the Murray Bank Lady Tiger Classic in Murray",
-          "winner": "away"
-        },
-        {
-          "away": "Calloway County",
-          "away_score": 55,
-          "connector": "vs",
-          "home": "Pisgah (NC)",
-          "home_score": 41,
-          "note": "Lady Lakers beat Pisgah (NC) at the KSA Holiday Tournament in Orlando",
-          "winner": "away"
-        },
-        {
-          "away": "Hancock County",
-          "away_score": 36,
-          "connector": "vs",
-          "home": "Graves County",
-          "home_score": 57,
-          "note": "Lady Eagles beat Hancock County in the Murray Bank Lady Tiger Classic in Murray",
-          "winner": "home"
-        },
-        {
-          "away": "Paducah Tilghman",
-          "away_score": 44,
-          "connector": "at",
-          "home": "Clarksville (TN)",
-          "home_score": 32,
-          "note": "Lady Tornado win on the road at Clarksville (TN)",
-          "winner": "away"
-        },
-        {
-          "away": "McKenzie (TN)",
-          "away_score": 72,
-          "connector": "vs",
-          "home": "Mayfield",
-          "home_score": 36,
-          "note": "Lady Cardinals fall to McKenzie (TN) in the Murray Bank Lady Tiger Classic in Murray",
-          "winner": "away"
-        },
-        {
-          "away": "Webster County",
-          "away_score": 53,
-          "connector": "vs",
-          "home": "Murray",
-          "home_score": 48,
-          "note": "Lady Tigers fall to Webster County in the Murray Bank Lady Tiger Classic in Murray",
-          "winner": "away"
-        },
-        {
-          "away": "Marshall County",
-          "away_score": 71,
-          "connector": "vs",
-          "home": "Edmonson County",
-          "home_score": 47,
-          "note": "Lady Marshals beat Edmonson County in the Dairy Queen Classic at Ohio County",
-          "winner": "away"
-        },
-        {
-          "away": "Ballard Memorial",
-          "away_score": 62,
-          "connector": "vs",
-          "home": "Male",
-          "home_score": 51,
-          "note": "Lady Bombers beat Male in the Kelly Holiday Classic at Bourbon County",
-          "winner": "away"
-        },
-        {
-          "away": "Whitesville Trinity",
-          "away_score": 49,
-          "connector": "vs",
-          "home": "Carlisle County",
-          "home_score": 70,
-          "note": "Lady Comets beat Whitesville Trinity in the H&H Holiday Hoopfest at Logan County",
-          "winner": "home"
-        },
-        {
-          "away": "Butler County",
-          "away_score": 43,
-          "connector": "vs",
-          "home": "Graves County",
-          "home_score": 62,
-          "note": "Lady Eagles beat Butler County in the Murray Bank Lady Tiger Classic in Murray",
-          "winner": "home"
-        },
-        {
-          "away": "St. Mary",
-          "away_score": 48,
-          "connector": "vs",
-          "home": "Russell County",
-          "home_score": 54,
-          "note": "Lady Vikings fall to Russell County in the Lady Invitational of the South quarterfinal at Allen County-Scottsville",
-          "winner": "home"
-        },
-        {
-          "away": "White Station (TN)",
-          "away_score": 78,
-          "connector": "vs",
-          "home": "Fulton County",
-          "home_score": 26,
-          "note": "Lady Pilots fall to White Station (TN) in tournament play",
-          "winner": "away"
-        }
-      ],
-      "label": "Girls \u2014 Final \u00b7 Monday, Dec. 28",
-      "type": "group"
+     "away": "Paducah Tilghman",
+     "away_score": 52,
+     "connector": "vs",
+     "home": "Humboldt (TN)",
+     "home_score": 64,
+     "note": "Blue Tornado fall to Humboldt (TN) at Westview in Martin",
+     "winner": "home"
     },
     {
-      "games": [
-        {
-          "away": "St. Mary",
-          "away_score": 58,
-          "connector": "vs",
-          "home": "South Laurel",
-          "home_score": 49,
-          "note": "Vikings rally past South Laurel in the Central Bank Jim Rose Classic at Lexington Christian \u00b7 Griffin Mayes 22 points",
-          "winner": "away"
-        },
-        {
-          "away": "Graves County",
-          "away_score": 52,
-          "connector": "vs",
-          "home": "Glasgow",
-          "home_score": 68,
-          "note": "Eagles fall to Glasgow at the Taylor County Farm Bureau Holiday Classic in Campbellsville",
-          "winner": "home"
-        },
-        {
-          "away": "Marshall County",
-          "away_score": 65,
-          "connector": "vs",
-          "home": "Simon Kenton",
-          "home_score": 45,
-          "note": "Marshals rally past Simon Kenton in the White, Greer & Maggard Holiday Classic at Lexington Catholic \u00b7 Matthew Langhi 34 points",
-          "winner": "away"
-        }
-      ],
-      "label": "Boys \u2014 Final \u00b7 Sunday, Dec. 27",
-      "type": "group"
+     "away": "Mayfield",
+     "away_score": 40,
+     "connector": "vs",
+     "home": "Lovett (GA)",
+     "home_score": 65,
+     "note": "Cardinals fall to Lovett (GA) in the Smoky Mountain Winter Classic in Gatlinburg",
+     "winner": "home"
     },
     {
-      "games": [
-        {
-          "away": "Ballard Memorial",
-          "away_score": 56,
-          "connector": "vs",
-          "home": "Thomas Nelson",
-          "home_score": 38,
-          "note": "Lady Bombers beat Thomas Nelson in the Kelly Holiday Classic at Bourbon County",
-          "winner": "away"
-        },
-        {
-          "away": "St. Mary",
-          "away_score": 65,
-          "connector": "at",
-          "home": "Allen County-Scottsville",
-          "home_score": 44,
-          "note": "Lady Vikings win at Allen County-Scottsville in the Lady Invitational of the South",
-          "winner": "away"
-        }
-      ],
-      "label": "Girls \u2014 Final \u00b7 Sunday, Dec. 27",
-      "type": "group"
+     "away": "Union County",
+     "away_score": 45,
+     "connector": "vs",
+     "home": "Ballard Memorial",
+     "home_score": 46,
+     "note": "Bombers outlast Union County in the Newton's Bomber Christmas Classic semifinal in Barlow \u00b7 championship vs Caldwell County Wednesday",
+     "winner": "home"
     },
     {
-      "games": [
-        {
-          "away": "Graves County",
-          "away_score": 69,
-          "connector": "vs",
-          "home": "Thomas Nelson",
-          "home_score": 61,
-          "note": "Eagles beat Thomas Nelson at the Taylor County Farm Bureau Holiday Classic in Campbellsville",
-          "winner": "away"
-        }
-      ],
-      "label": "Boys \u2014 Final \u00b7 Saturday, Dec. 26",
-      "type": "group"
-    },
-    {
-      "games": [],
-      "label": "Friday, Dec. 25",
-      "note": "No Region 1 games were played on Friday, Dec. 25.",
-      "type": "group"
-    },
-    {
-      "games": [],
-      "label": "Thursday, Dec. 24",
-      "note": "No Region 1 games were played on Thursday, Dec. 24.",
-      "type": "group"
-    },
-    {
-      "games": [
-        {
-          "away": "Marshall County",
-          "away_score": 77,
-          "connector": "vs",
-          "home": "Wenonah (AL)",
-          "home_score": 61,
-          "note": "Lady Marshals beat Wenonah (AL) on their Gatlinburg trip",
-          "winner": "away"
-        }
-      ],
-      "label": "Girls \u2014 Final \u00b7 Wednesday, Dec. 23",
-      "type": "group"
-    },
-    {
-      "games": [
-        {
-          "away": "Hickman County",
-          "away_score": 50,
-          "connector": "vs",
-          "home": "University Heights",
-          "home_score": 53,
-          "note": "Falcons fall to University Heights in the St. Mary Christmas Classic fifth-place game in Paducah",
-          "winner": "home"
-        },
-        {
-          "away": "Calloway County",
-          "away_score": 35,
-          "connector": "at",
-          "home": "Marion (IL)",
-          "home_score": 63,
-          "note": "Lakers fall at Marion (IL) in the Southern Illinois Shootout",
-          "winner": "home"
-        },
-        {
-          "away": "Daviess County",
-          "away_score": 63,
-          "connector": "at",
-          "home": "Murray",
-          "home_score": 65,
-          "note": "Tigers edge Daviess County at home in Murray",
-          "winner": "home"
-        },
-        {
-          "away": "Graves County",
-          "away_score": 52,
-          "connector": "at",
-          "home": "Owensboro",
-          "home_score": 46,
-          "note": "Eagles win on the road at Owensboro",
-          "winner": "away"
-        },
-        {
-          "away": "Carlisle County",
-          "away_score": 58,
-          "connector": "at",
-          "home": "St. Mary",
-          "home_score": 77,
-          "note": "Vikings beat Carlisle County for the St. Mary Christmas Classic championship in Paducah",
-          "winner": "home"
-        },
-        {
-          "away": "Mayfield",
-          "away_score": 74,
-          "connector": "at",
-          "home": "Clarksville Academy (TN)",
-          "home_score": 33,
-          "note": "Cardinals roll big on the road at Clarksville Academy (TN)",
-          "winner": "away"
-        },
-        {
-          "away": "McCracken County",
-          "away_score": 55,
-          "connector": "at",
-          "home": "Henderson County",
-          "home_score": 45,
-          "note": "Mustangs win on the road at Henderson County \u00b7 Kate Faupel Colonel Classic",
-          "winner": "away"
-        }
-      ],
-      "label": "Boys \u2014 Final \u00b7 Tuesday, Dec. 22",
-      "type": "group"
-    },
-    {
-      "games": [
-        {
-          "away": "McCracken County",
-          "away_score": 50,
-          "connector": "vs",
-          "home": "Nicholas County",
-          "home_score": 45,
-          "note": "Lady Mustangs beat Nicholas County at the Queen of the Commonwealth at Bullitt East",
-          "winner": "away"
-        },
-        {
-          "away": "Muhlenberg County",
-          "away_score": 45,
-          "connector": "at",
-          "home": "Calloway County",
-          "home_score": 75,
-          "note": "Lady Lakers roll big at home in Murray vs Muhlenberg County",
-          "winner": "home"
-        },
-        {
-          "away": "Trigg County",
-          "away_score": 54,
-          "connector": "at",
-          "home": "Paducah Tilghman",
-          "home_score": 62,
-          "note": "Lady Tornado rally past Trigg County at home in Paducah",
-          "winner": "home"
-        },
-        {
-          "away": "Marshall County",
-          "away_score": 36,
-          "connector": "at",
-          "home": "David Lipscomb (TN)",
-          "home_score": 64,
-          "note": "Lady Marshals fall on the road at David Lipscomb (TN)",
-          "winner": "home"
-        }
-      ],
-      "label": "Girls \u2014 Final \u00b7 Tuesday, Dec. 22",
-      "type": "group"
-    },
-    {
-      "games": [
-        {
-          "away": "Ballard Memorial",
-          "connector": "vs",
-          "home": "Whitesville Trinity",
-          "note": "Bombers vs Whitesville Trinity at the WXMZ Classic at Ohio County \u00b7 score not reported yet",
-          "status": "scheduled",
-          "time": "4:00 PM"
-        }
-      ],
-      "label": "Boys \u2014 Tuesday, Dec. 22 \u00b7 No score reported yet",
-      "type": "group"
-    },
-    {
-      "games": [
-        {
-          "away": "Hancock County",
-          "away_score": 61,
-          "connector": "vs",
-          "home": "Hickman County",
-          "home_score": 76,
-          "note": "Falcons beat Hancock County in the St. Mary Christmas Classic consolation in Paducah",
-          "winner": "home"
-        },
-        {
-          "away": "Mayfield",
-          "away_score": 55,
-          "connector": "at",
-          "home": "Stewart County (TN)",
-          "home_score": 52,
-          "note": "Cardinals edge Stewart County (TN) on the road",
-          "winner": "away"
-        },
-        {
-          "away": "Union County",
-          "away_score": 65,
-          "connector": "vs",
-          "home": "St. Mary",
-          "home_score": 76,
-          "note": "Vikings beat Union County in the St. Mary Christmas Classic semifinal in Paducah",
-          "winner": "home"
-        },
-        {
-          "away": "Bowling Green",
-          "away_score": 69,
-          "connector": "vs",
-          "home": "McCracken County",
-          "home_score": 61,
-          "note": "Mustangs fall to Bowling Green at the Kate Faupel Colonel Classic at Henderson County",
-          "winner": "away"
-        },
-        {
-          "away": "Russellville",
-          "away_score": 44,
-          "connector": "vs",
-          "home": "Carlisle County",
-          "home_score": 54,
-          "note": "Comets beat Russellville in the St. Mary Christmas Classic semifinal in Paducah",
-          "winner": "home"
-        },
-        {
-          "away": "Christian Fellowship",
-          "away_score": 48,
-          "connector": "at",
-          "home": "Heritage Christian Academy (Hopkinsville)",
-          "home_score": 64,
-          "note": "Eagles fall on the road at Heritage Christian Academy (Hopkinsville)",
-          "winner": "home"
-        },
-        {
-          "away": "Marshall County",
-          "away_score": 74,
-          "connector": "vs",
-          "home": "Male",
-          "home_score": 55,
-          "note": "Marshals beat Male in the King of the Bluegrass consolation bracket at Fairdale",
-          "winner": "away"
-        },
-        {
-          "away": "Ballard Memorial",
-          "away_score": 35,
-          "connector": "at",
-          "home": "Daviess County",
-          "home_score": 67,
-          "note": "Bombers fall on the road at Daviess County",
-          "winner": "home"
-        },
-        {
-          "away": "Murray",
-          "away_score": 50,
-          "connector": "at",
-          "home": "Ohio County",
-          "home_score": 71,
-          "note": "Tigers fall on the road at Ohio County \u00b7 WXMZ Classic",
-          "winner": "home"
-        },
-        {
-          "away": "Graves County",
-          "away_score": 74,
-          "connector": "at",
-          "home": "Oldham County",
-          "home_score": 91,
-          "note": "Eagles fall to Oldham County",
-          "winner": "home"
-        },
-        {
-          "away": "Graves County",
-          "away_score": 60,
-          "connector": "vs",
-          "home": "Beech",
-          "home_score": 36,
-          "note": "Eagles beat Beech (TN) at South Warren",
-          "winner": "away"
-        }
-      ],
-      "label": "Boys \u2014 Final \u00b7 Monday, Dec. 21",
-      "type": "group"
-    },
-    {
-      "games": [
-        {
-          "away": "McCracken County",
-          "away_score": 44,
-          "connector": "vs",
-          "home": "Taylor County",
-          "home_score": 54,
-          "note": "Lady Mustangs fall to Taylor County at the Queen of the Commonwealth at Bullitt East",
-          "winner": "home"
-        },
-        {
-          "away": "Marshall County",
-          "away_score": 47,
-          "connector": "at",
-          "home": "Notre Dame",
-          "home_score": 75,
-          "note": "Lady Marshals fall on the road at Notre Dame",
-          "winner": "home"
-        },
-        {
-          "away": "Lake County (TN)",
-          "away_score": 43,
-          "connector": "at",
-          "home": "St. Mary",
-          "home_score": 70,
-          "note": "Lady Vikings win at home in Paducah vs Lake County (TN)",
-          "winner": "home"
-        },
-        {
-          "away": "Dresden (TN)",
-          "away_score": 23,
-          "connector": "at",
-          "home": "St. Mary",
-          "home_score": 57,
-          "note": "Lady Vikings beat Dresden (TN) in the CCA Christmas Tournament in Paducah",
-          "winner": "home"
-        }
-      ],
-      "label": "Girls \u2014 Final \u00b7 Monday, Dec. 21",
-      "type": "group"
-    },
-    {
-      "games": [
-        {
-          "away": "Christian Fellowship",
-          "connector": "at",
-          "home": "Heritage Christian Academy (Hopkinsville)",
-          "note": "Lady Eagles at Heritage Christian Academy (Hopkinsville) \u00b7 postponed (scoreboard lists PPD)",
-          "status": "scheduled",
-          "time": "PPD"
-        }
-      ],
-      "label": "Girls \u2014 Monday, Dec. 21 \u00b7 Postponed",
-      "type": "group"
-    },
-    {
-      "games": [
-        {
-          "away": "Marshall County",
-          "away_score": 55,
-          "connector": "vs",
-          "home": "Saint Mary's Hall (TX)",
-          "home_score": 83,
-          "note": "Marshals fall to Saint Mary's Hall (TX) in the King of the Bluegrass consolation bracket at Fairdale",
-          "winner": "home"
-        }
-      ],
-      "label": "Boys \u2014 Final \u00b7 Sunday, Dec. 20",
-      "type": "group"
-    },
-    {
-      "games": [
-        {
-          "away": "McCracken County",
-          "away_score": 52,
-          "connector": "vs",
-          "home": "Boyle County",
-          "home_score": 41,
-          "note": "Lady Mustangs win at the Queen of the Commonwealth at Bullitt East",
-          "winner": "away"
-        }
-      ],
-      "label": "Girls \u2014 Final \u00b7 Sunday, Dec. 20",
-      "type": "group"
-    },
-    {
-      "games": [
-        {
-          "away": "Union County",
-          "away_score": 62,
-          "connector": "vs",
-          "home": "Hickman County",
-          "home_score": 50,
-          "note": "Falcons fall vs Union County at the St. Mary Christmas Classic in Paducah",
-          "winner": "away"
-        },
-        {
-          "away": "Hancock County",
-          "away_score": 41,
-          "connector": "at",
-          "home": "St. Mary",
-          "home_score": 94,
-          "note": "Vikings roll big at home in Paducah vs Hancock County at the St. Mary Christmas Classic",
-          "winner": "home"
-        },
-        {
-          "away": "Fulton City",
-          "away_score": 40,
-          "connector": "at",
-          "home": "Heritage Christian Academy (Hopkinsville)",
-          "home_score": 73,
-          "note": "Bulldogs fall on the road at Heritage Christian Academy (Hopkinsville)",
-          "winner": "home"
-        },
-        {
-          "away": "Trigg County",
-          "away_score": 38,
-          "connector": "vs",
-          "home": "Carlisle County",
-          "home_score": 81,
-          "note": "Comets roll big vs Trigg County at the St. Mary Christmas Classic in Paducah",
-          "winner": "home"
-        },
-        {
-          "away": "Livingston Central",
-          "away_score": 38,
-          "connector": "at",
-          "home": "Community Christian",
-          "home_score": 58,
-          "note": "Warriors win at home in Paducah vs Livingston Central",
-          "winner": "home"
-        },
-        {
-          "away": "Paducah Tilghman",
-          "away_score": 50,
-          "connector": "vs",
-          "home": "Daviess County",
-          "home_score": 47,
-          "note": "Blue Tornado edge Daviess County at the Owensboro Sportscenter",
-          "winner": "away"
-        },
-        {
-          "away": "Marshall County",
-          "away_score": 55,
-          "connector": "vs",
-          "home": "Ballard",
-          "home_score": 77,
-          "note": "Marshals fall to Louisville Ballard in the King of the Bluegrass nightcap at Fairdale",
-          "winner": "home"
-        },
-        {
-          "away": "Christian Fellowship",
-          "away_score": 20,
-          "connector": "vs",
-          "home": "Dresden (TN)",
-          "home_score": 71,
-          "note": "Eagles fall to Dresden (TN)",
-          "winner": "home"
-        },
-        {
-          "away": "Calloway County",
-          "away_score": 43,
-          "connector": "vs",
-          "home": "Obion Co. Central (TN)",
-          "home_score": 38,
-          "note": "Lakers edge Obion Co. Central (TN)",
-          "winner": "away"
-        }
-      ],
-      "label": "Boys \u2014 Final \u00b7 Saturday, Dec. 19",
-      "type": "group"
-    },
-    {
-      "games": [
-        {
-          "away": "Muhlenberg County",
-          "away_score": 64,
-          "connector": "at",
-          "home": "Marshall County",
-          "home_score": 79,
-          "note": "Lady Marshals win at home in Benton vs Muhlenberg County",
-          "winner": "home"
-        },
-        {
-          "away": "Fulton City",
-          "away_score": 43,
-          "connector": "at",
-          "home": "Heritage Christian Academy (Hopkinsville)",
-          "home_score": 8,
-          "note": "Lady Bulldogs roll big on the road at Heritage Christian Academy (Hopkinsville)",
-          "winner": "away"
-        },
-        {
-          "away": "Calloway County",
-          "away_score": 52,
-          "connector": "at",
-          "home": "Trinity Christian Acad. (TN)",
-          "home_score": 55,
-          "note": "Lady Lakers fall in a close one on the road at Trinity Christian Acad. (TN)",
-          "winner": "home"
-        },
-        {
-          "away": "Carlisle County",
-          "away_score": 45,
-          "connector": "at",
-          "home": "Crittenden County",
-          "home_score": 46,
-          "note": "Lady Comets fall by one on the road at Crittenden County",
-          "winner": "home"
-        },
-        {
-          "away": "McCracken County",
-          "away_score": 28,
-          "connector": "at",
-          "home": "Paul Laurence Dunbar",
-          "home_score": 61,
-          "note": "Lady Mustangs fall on the road at Paul Laurence Dunbar",
-          "winner": "home"
-        }
-      ],
-      "label": "Girls \u2014 Final \u00b7 Saturday, Dec. 19",
-      "type": "group"
-    },
-    {
-      "games": [
-        {
-          "away": "Ballard Memorial",
-          "away_score": 38,
-          "connector": "at",
-          "home": "Lyon County",
-          "home_score": 81,
-          "note": "Bombers fall on the road at Lyon County",
-          "winner": "home"
-        },
-        {
-          "away": "Caldwell County",
-          "away_score": 53,
-          "connector": "at",
-          "home": "Mayfield",
-          "home_score": 55,
-          "note": "Cardinals win at home in Mayfield",
-          "winner": "home"
-        },
-        {
-          "away": "Calloway County",
-          "away_score": 42,
-          "connector": "at",
-          "home": "Murray",
-          "home_score": 55,
-          "note": "Tigers win at home in Murray",
-          "winner": "home"
-        },
-        {
-          "away": "Christian Fellowship",
-          "away_score": 27,
-          "connector": "at",
-          "home": "Community Christian",
-          "home_score": 73,
-          "note": "Community Christian wins big at home in Paducah",
-          "winner": "home"
-        },
-        {
-          "away": "Graves County",
-          "away_score": 51,
-          "connector": "at",
-          "home": "Dyer County (TN)",
-          "home_score": 56,
-          "note": "Eagles fall on the road at Dyer County (TN)",
-          "winner": "home"
-        }
-      ],
-      "label": "Boys \u2014 Final \u00b7 Friday, Dec. 18",
-      "type": "group"
-    },
-    {
-      "games": [
-        {
-          "away": "Calloway County",
-          "away_score": 69,
-          "connector": "at",
-          "home": "Murray",
-          "home_score": 37,
-          "note": "Lady Lakers win big on the road in Murray",
-          "winner": "away"
-        },
-        {
-          "away": "Christian Fellowship",
-          "away_score": 37,
-          "connector": "at",
-          "home": "Lake County (TN)",
-          "home_score": 57,
-          "note": "Lady Eagles fall on the road at Lake County (TN)",
-          "winner": "home"
-        },
-        {
-          "away": "Hickman County",
-          "away_score": 30,
-          "connector": "at",
-          "home": "Mayfield",
-          "home_score": 46,
-          "note": "Lady Cardinals win at home in Mayfield",
-          "winner": "home"
-        }
-      ],
-      "label": "Girls \u2014 Final \u00b7 Friday, Dec. 18",
-      "type": "group"
-    },
-    {
-      "games": [
-        {
-          "away": "Cairo (IL)",
-          "connector": "at",
-          "home": "Fulton County",
-          "note": "Pilots at home in Hickman vs Cairo (IL) \u00b7 score not reported yet",
-          "status": "scheduled",
-          "time": "7:30 PM"
-        },
-        {
-          "away": "McCracken County",
-          "connector": "at",
-          "home": "Obion Co. Central (TN)",
-          "note": "Mustangs on the road at Obion Co. Central (TN) \u00b7 tip time TBA \u00b7 score not reported yet",
-          "status": "scheduled",
-          "time": "TBA"
-        }
-      ],
-      "label": "Boys \u2014 Friday, Dec. 18 \u00b7 No score reported yet",
-      "type": "group"
-    },
-    {
-      "games": [
-        {
-          "away": "Carlisle County",
-          "connector": "at",
-          "home": "Crittenden County",
-          "note": "Lady Comets on the road at Crittenden County \u00b7 score not reported yet",
-          "status": "scheduled",
-          "time": "3:30 PM"
-        },
-        {
-          "away": "Cairo (IL)",
-          "connector": "at",
-          "home": "Fulton County",
-          "note": "Lady Pilots at home in Hickman vs Cairo (IL) \u00b7 score not reported yet",
-          "status": "scheduled",
-          "time": "6:00 PM"
-        },
-        {
-          "away": "Gleason (TN)",
-          "connector": "at",
-          "home": "St. Mary",
-          "note": "Lady Vikings at home in Paducah vs Gleason (TN) \u00b7 score not reported yet",
-          "status": "scheduled",
-          "time": "TBA"
-        }
-      ],
-      "label": "Girls \u2014 Friday, Dec. 18 \u00b7 No score reported yet",
-      "type": "group"
-    },
-    {
-      "games": [
-        {
-          "away": "Graves County",
-          "away_score": 52,
-          "connector": "at",
-          "home": "Paducah Tilghman",
-          "home_score": 63,
-          "note": "Tornado win at home in Paducah",
-          "winner": "home"
-        },
-        {
-          "away": "Fulton City",
-          "away_score": 10,
-          "connector": "at",
-          "home": "Crittenden County",
-          "home_score": 74,
-          "note": "Bulldogs fall on the road at Crittenden County",
-          "winner": "home"
-        }
-      ],
-      "label": "Boys \u2014 Final \u00b7 Thursday, Dec. 17",
-      "type": "group"
-    },
-    {
-      "games": [
-        {
-          "away": "Ballard Memorial",
-          "away_score": 54,
-          "connector": "at",
-          "home": "Dawson Springs",
-          "home_score": 31,
-          "note": "Lady Bombers win on the road at Dawson Springs",
-          "winner": "away"
-        },
-        {
-          "away": "Paducah Tilghman",
-          "away_score": 27,
-          "connector": "at",
-          "home": "Crittenden County",
-          "home_score": 65,
-          "note": "Lady Tornado fall on the road at Crittenden County \u00b7 played Thursday, Dec. 17 (ArbiterLive); the Friday, Dec. 18 listing was canceled",
-          "winner": "home"
-        }
-      ],
-      "label": "Girls \u2014 Final \u00b7 Thursday, Dec. 17",
-      "type": "group"
-    },
-    {
-      "games": [
-        {
-          "away": "Christian Fellowship",
-          "connector": "vs",
-          "home": "Opponent TBA",
-          "note": "Eagles at the CCA Christmas Tournament \u00b7 opponent and tip time to be announced \u00b7 score not reported yet",
-          "status": "scheduled",
-          "time": "TBA"
-        }
-      ],
-      "label": "Boys \u2014 Thursday, Dec. 17 \u00b7 No score reported yet",
-      "type": "group"
-    },
-    {
-      "games": [],
-      "label": "Wednesday, Dec. 16",
-      "note": "No Region 1 games were played on Wednesday, Dec. 16.",
-      "type": "group"
-    },
-    {
-      "games": [
-        {
-          "away": "Carlisle County",
-          "away_score": 84,
-          "connector": "at",
-          "home": "Fulton City",
-          "home_score": 18,
-          "note": "Comets roll big on the road in Fulton",
-          "winner": "away"
-        },
-        {
-          "away": "Henderson County",
-          "away_score": 61,
-          "connector": "at",
-          "home": "Graves County",
-          "home_score": 54,
-          "note": "Eagles fall at home in Mayfield",
-          "winner": "away"
-        },
-        {
-          "away": "Murray",
-          "away_score": 52,
-          "connector": "at",
-          "home": "Marshall County",
-          "home_score": 51,
-          "note": "Tigers edge the Marshals by one on the road in Benton",
-          "winner": "away"
-        },
-        {
-          "away": "McCracken County",
-          "away_score": 57,
-          "connector": "at",
-          "home": "Mayfield",
-          "home_score": 40,
-          "note": "Mustangs win on the road in Mayfield",
-          "winner": "away"
-        },
-        {
-          "away": "Paducah Tilghman",
-          "away_score": 53,
-          "connector": "at",
-          "home": "Webster County",
-          "home_score": 63,
-          "note": "Tornado fall on the road at Webster County",
-          "winner": "home"
-        },
-        {
-          "away": "Hickman County",
-          "away_score": 55,
-          "connector": "at",
-          "home": "Ballard Memorial",
-          "home_score": 38,
-          "note": "Falcons win on the road in Barlow",
-          "winner": "away"
-        },
-        {
-          "away": "Christian Fellowship",
-          "away_score": 31,
-          "connector": "at",
-          "home": "Trigg County",
-          "home_score": 74,
-          "note": "Eagles fall on the road at Trigg County",
-          "winner": "home"
-        }
-      ],
-      "label": "Boys \u2014 Final \u00b7 Tuesday, Dec. 15",
-      "type": "group"
-    },
-    {
-      "games": [
-        {
-          "away": "Hickman County",
-          "away_score": 28,
-          "connector": "at",
-          "home": "Ballard Memorial",
-          "home_score": 57,
-          "note": "Lady Bombers roll at home in Barlow",
-          "winner": "home"
-        },
-        {
-          "away": "Livingston Central",
-          "away_score": 40,
-          "connector": "at",
-          "home": "Calloway County",
-          "home_score": 80,
-          "note": "Lady Lakers roll big at home in Murray",
-          "winner": "home"
-        },
-        {
-          "away": "Carlisle County",
-          "away_score": 78,
-          "connector": "at",
-          "home": "Fulton City",
-          "home_score": 6,
-          "note": "Lady Comets roll big on the road in Fulton",
-          "winner": "away"
-        },
-        {
-          "away": "Murray",
-          "away_score": 33,
-          "connector": "at",
-          "home": "Marshall County",
-          "home_score": 73,
-          "note": "Lady Marshals roll big at home in Benton",
-          "winner": "home"
-        },
-        {
-          "away": "McCracken County",
-          "away_score": 60,
-          "connector": "at",
-          "home": "Mayfield",
-          "home_score": 24,
-          "note": "Lady Mustangs roll big on the road in Mayfield",
-          "winner": "away"
-        },
-        {
-          "away": "St. Mary",
-          "away_score": 46,
-          "connector": "at",
-          "home": "Crittenden County",
-          "home_score": 47,
-          "note": "Lady Vikings fall by one on the road at Crittenden County",
-          "winner": "home"
-        }
-      ],
-      "label": "Girls \u2014 Final \u00b7 Tuesday, Dec. 15",
-      "type": "group"
-    },
-    {
-      "games": [
-        {
-          "away": "Community Christian",
-          "away_score": 42,
-          "connector": "at",
-          "home": "Paducah Tilghman",
-          "home_score": 58,
-          "note": "Tornado win at home in Paducah",
-          "winner": "home"
-        },
-        {
-          "away": "Ballard Memorial",
-          "away_score": 80,
-          "connector": "at",
-          "home": "Livingston Central",
-          "home_score": 29,
-          "note": "Bombers roll big on the road at Livingston Central",
-          "winner": "away"
-        }
-      ],
-      "label": "Boys \u2014 Final \u00b7 Monday, Dec. 14",
-      "type": "group"
-    },
-    {
-      "games": [
-        {
-          "away": "Community Christian",
-          "away_score": 23,
-          "connector": "at",
-          "home": "Paducah Tilghman",
-          "home_score": 62,
-          "note": "Lady Tornado roll at home in Paducah",
-          "winner": "home"
-        },
-        {
-          "away": "Westview (TN)",
-          "away_score": 58,
-          "connector": "at",
-          "home": "Graves County",
-          "home_score": 28,
-          "note": "Lady Eagles fall at home in Mayfield",
-          "winner": "away"
-        },
-        {
-          "away": "Ballard Memorial",
-          "away_score": 65,
-          "connector": "at",
-          "home": "Livingston Central",
-          "home_score": 46,
-          "note": "Lady Bombers win on the road at Livingston Central",
-          "winner": "away"
-        },
-        {
-          "away": "Christian Fellowship",
-          "away_score": 43,
-          "connector": "at",
-          "home": "Mayfield",
-          "home_score": 80,
-          "note": "Lady Cardinals roll big at home in Mayfield",
-          "winner": "home"
-        }
-      ],
-      "label": "Girls \u2014 Final \u00b7 Monday, Dec. 14",
-      "type": "group"
-    },
-    {
-      "games": [
-        {
-          "away": "Opponent TBA",
-          "connector": "at",
-          "home": "Fulton City",
-          "note": "Fulton City at home in Fulton \u00b7 opponent to be announced \u00b7 score not reported yet",
-          "status": "scheduled",
-          "time": "6:00 PM"
-        },
-        {
-          "away": "Opponent TBA",
-          "connector": "at",
-          "home": "Graves County",
-          "note": "Lady Eagles at home in Mayfield \u00b7 opponent to be announced \u00b7 score not reported yet",
-          "status": "scheduled",
-          "time": "6:00 PM"
-        }
-      ],
-      "label": "Girls \u2014 Monday, Dec. 14 \u00b7 No score reported yet",
-      "type": "group"
-    },
-    {
-      "games": [],
-      "label": "Sunday, Dec. 13",
-      "note": "No Region 1 games were played on Sunday, Dec. 13 \u2014 no finals and no scheduled games on the scoreboard.",
-      "type": "group"
-    },
-    {
-      "games": [
-        {
-          "away": "Madisonville-North Hopkins",
-          "away_score": 38,
-          "connector": "at",
-          "home": "Paducah Tilghman",
-          "home_score": 81,
-          "note": "Tornado roll big at home in Paducah",
-          "winner": "home"
-        },
-        {
-          "away": "Obion Co. Central TN",
-          "away_score": 43,
-          "connector": "at",
-          "home": "Calloway County",
-          "home_score": 66,
-          "note": "Lakers win at home in Murray",
-          "winner": "home"
-        },
-        {
-          "away": "Southwind (TN)",
-          "away_score": 46,
-          "connector": "at",
-          "home": "Marshall County",
-          "home_score": 66,
-          "note": "Marshals win at home in Benton",
-          "winner": "home"
-        }
-      ],
-      "label": "Boys \u2014 Final \u00b7 Saturday, Dec. 12",
-      "type": "group"
-    },
-    {
-      "games": [
-        {
-          "away": "Obion County Central TN",
-          "away_score": 35,
-          "connector": "at",
-          "home": "Calloway County",
-          "home_score": 68,
-          "note": "Lady Lakers roll at home in Murray",
-          "winner": "home"
-        },
-        {
-          "away": "Henderson County",
-          "away_score": 35,
-          "connector": "at",
-          "home": "Carlisle County",
-          "home_score": 39,
-          "note": "Lady Comets win at home in Bardwell",
-          "winner": "home"
-        },
-        {
-          "away": "Madisonville-North Hopkins",
-          "away_score": 39,
-          "connector": "at",
-          "home": "Paducah Tilghman",
-          "home_score": 44,
-          "note": "Lady Tornado win at home in Paducah",
-          "winner": "home"
-        },
-        {
-          "away": "Muhlenberg County",
-          "away_score": 33,
-          "connector": "at",
-          "home": "Graves County",
-          "home_score": 37,
-          "note": "Lady Eagles win at home in Mayfield",
-          "winner": "home"
-        }
-      ],
-      "label": "Girls \u2014 Final \u00b7 Saturday, Dec. 12",
-      "type": "group"
-    },
-    {
-      "games": [
-        {
-          "away": "Evansville Reitz",
-          "connector": "at",
-          "home": "McCracken County",
-          "note": "Lady Mustangs at home in Paducah \u00b7 score not reported yet",
-          "status": "scheduled",
-          "time": "5:30 PM"
-        },
-        {
-          "away": "Trigg County",
-          "connector": "at",
-          "home": "Marshall County",
-          "note": "Lady Marshals at home in Benton \u00b7 tip time TBA \u00b7 score not reported yet",
-          "status": "scheduled",
-          "time": "TBA"
-        }
-      ],
-      "label": "Girls \u2014 Saturday, Dec. 12 \u00b7 No score reported yet",
-      "type": "group"
-    },
-    {
-      "games": [
-        {
-          "away": "Hickman County",
-          "away_score": 46,
-          "connector": "at",
-          "home": "Carlisle County",
-          "home_score": 61,
-          "note": "Comets win at home in Bardwell",
-          "winner": "home"
-        },
-        {
-          "away": "Ballard Memorial",
-          "away_score": 59,
-          "connector": "at",
-          "home": "Christian Fellowship",
-          "home_score": 21,
-          "note": "Bombers roll big on the road",
-          "winner": "away"
-        },
-        {
-          "away": "Fulton County",
-          "away_score": 67,
-          "connector": "at",
-          "home": "Community Christian",
-          "home_score": 56,
-          "note": "Pilots win on the road in Paducah",
-          "winner": "away"
-        },
-        {
-          "away": "Marshall County",
-          "away_score": 25,
-          "connector": "at",
-          "home": "McCracken County",
-          "home_score": 36,
-          "note": "Mustangs close it out at home in Paducah",
-          "winner": "home"
-        },
-        {
-          "away": "Graves County",
-          "away_score": 80,
-          "connector": "at",
-          "home": "St. Mary",
-          "home_score": 70,
-          "note": "Eagles win on the road in Paducah",
-          "winner": "away"
-        }
-      ],
-      "label": "Boys \u2014 Final \u00b7 Friday, Dec. 11",
-      "type": "group"
-    },
-    {
-      "games": [
-        {
-          "away": "Hickman County",
-          "away_score": 38,
-          "connector": "at",
-          "home": "Carlisle County",
-          "home_score": 63,
-          "note": "Lady Comets win big at home in Bardwell",
-          "winner": "home"
-        },
-        {
-          "away": "Ballard Memorial",
-          "away_score": 53,
-          "connector": "at",
-          "home": "Christian Fellowship",
-          "home_score": 15,
-          "note": "Lady Bombers roll big on the road",
-          "winner": "away"
-        },
-        {
-          "away": "Fulton County",
-          "away_score": 54,
-          "connector": "at",
-          "home": "Community Christian",
-          "home_score": 27,
-          "note": "Lady Pilots win big on the road in Paducah",
-          "winner": "away"
-        },
-        {
-          "away": "Calloway County",
-          "away_score": 63,
-          "connector": "at",
-          "home": "Henry County TN",
-          "home_score": 33,
-          "note": "Lady Lakers win big on the road",
-          "winner": "away"
-        },
-        {
-          "away": "Marshall County",
-          "away_score": 48,
-          "connector": "at",
-          "home": "McCracken County",
-          "home_score": 47,
-          "note": "Lady Marshals edge the Lady Mustangs by one in Paducah",
-          "winner": "away"
-        },
-        {
-          "away": "Paducah Tilghman",
-          "away_score": 51,
-          "connector": "at",
-          "home": "Muhlenberg County",
-          "home_score": 60,
-          "note": "Lady Tornado fall on the road",
-          "winner": "home"
-        },
-        {
-          "away": "Graves County",
-          "away_score": 52,
-          "connector": "at",
-          "home": "St. Mary",
-          "home_score": 33,
-          "note": "Lady Eagles win on the road in Paducah",
-          "winner": "away"
-        }
-      ],
-      "label": "Girls \u2014 Final \u00b7 Friday, Dec. 11",
-      "type": "group"
-    },
-    {
-      "games": [
-        {
-          "away": "Calloway County",
-          "connector": "at",
-          "home": "Henry County TN",
-          "note": "Lakers on the road in Tennessee \u00b7 score not reported yet",
-          "status": "scheduled",
-          "time": "7:30 PM"
-        }
-      ],
-      "label": "Boys \u2014 Friday, Dec. 11 \u00b7 No score reported yet",
-      "type": "group"
-    },
-    {
-      "games": [
-        {
-          "away": "Carlisle County",
-          "away_score": 52,
-          "connector": "at",
-          "home": "Paducah Tilghman",
-          "home_score": 60,
-          "note": "Tornado win at home in Paducah",
-          "winner": "home"
-        },
-        {
-          "away": "Murray",
-          "away_score": 90,
-          "connector": "at",
-          "home": "Fulton County",
-          "home_score": 64,
-          "note": "Tigers roll big on the road in Hickman",
-          "winner": "away"
-        },
-        {
-          "away": "Mayfield",
-          "away_score": 75,
-          "connector": "at",
-          "home": "Dawson Springs",
-          "home_score": 25,
-          "note": "Cardinals roll on the road in Dawson Springs",
-          "winner": "away"
-        }
-      ],
-      "label": "Boys \u2014 Final \u00b7 Thursday, Dec. 10",
-      "type": "group"
-    },
-    {
-      "games": [
-        {
-          "away": "Mayfield",
-          "away_score": 49,
-          "connector": "at",
-          "home": "Dawson Springs",
-          "home_score": 23,
-          "note": "Lady Cardinals win on the road in Dawson Springs",
-          "winner": "away"
-        },
-        {
-          "away": "Murray",
-          "away_score": 61,
-          "connector": "at",
-          "home": "Fulton County",
-          "home_score": 40,
-          "note": "Lady Tigers win on the road in Hickman",
-          "winner": "away"
-        },
-        {
-          "away": "Paducah Tilghman",
-          "away_score": 50,
-          "connector": "at",
-          "home": "Fort Campbell",
-          "home_score": 30,
-          "note": "Lady Tornado win on the road at Fort Campbell",
-          "winner": "away"
-        },
-        {
-          "away": "Trigg County",
-          "away_score": 32,
-          "connector": "at",
-          "home": "Graves County",
-          "home_score": 71,
-          "note": "Lady Eagles roll at home in Mayfield",
-          "winner": "home"
-        }
-      ],
-      "label": "Girls \u2014 Final \u00b7 Thursday, Dec. 10",
-      "type": "group"
-    },
-    {
-      "games": [
-        {
-          "away": "Opponent TBA",
-          "connector": "at",
-          "home": "Graves County",
-          "note": "Lady Eagles at home in Mayfield \u00b7 opponent to be announced \u00b7 score not reported yet",
-          "status": "scheduled",
-          "time": "6:00 PM"
-        }
-      ],
-      "label": "Girls \u2014 Thursday, Dec. 10 \u00b7 No score reported yet",
-      "type": "group"
-    },
-    {
-      "games": [],
-      "label": "Wednesday, Dec. 9",
-      "note": "No Region 1 games were played on Wednesday, Dec. 9 \u2014 no finals and no scheduled games on the scoreboard.",
-      "type": "group"
-    },
-    {
-      "games": [
-        {
-          "away": "Graves County",
-          "away_score": 74,
-          "connector": "at",
-          "home": "Calloway County",
-          "home_score": 48,
-          "note": "Eagles win big on the road in Murray",
-          "winner": "away"
-        },
-        {
-          "away": "Marshall County",
-          "away_score": 68,
-          "connector": "at",
-          "home": "Carlisle County",
-          "home_score": 63,
-          "note": "Marshals hold on for a close win on the road in Bardwell",
-          "winner": "away"
-        },
-        {
-          "away": "Murray",
-          "away_score": 95,
-          "connector": "at",
-          "home": "Fulton City",
-          "home_score": 32,
-          "note": "Tigers roll big on the road in Fulton",
-          "winner": "away"
-        },
-        {
-          "away": "Christian Fellowship",
-          "away_score": 48,
-          "connector": "at",
-          "home": "Hickman County",
-          "home_score": 100,
-          "note": "Falcons roll big at home in Clinton",
-          "winner": "home"
-        },
-        {
-          "away": "Community Christian",
-          "away_score": 50,
-          "connector": "at",
-          "home": "McCracken County",
-          "home_score": 86,
-          "note": "Mustangs roll at home in Paducah",
-          "winner": "home"
-        }
-      ],
-      "label": "Boys \u2014 Final \u00b7 Tuesday, Dec. 8",
-      "type": "group"
-    },
-    {
-      "games": [
-        {
-          "away": "Graves County",
-          "away_score": 43,
-          "connector": "at",
-          "home": "Calloway County",
-          "home_score": 62,
-          "note": "Lady Lakers win at home in Murray",
-          "winner": "home"
-        },
-        {
-          "away": "Murray",
-          "away_score": 44,
-          "connector": "at",
-          "home": "Fulton City",
-          "home_score": 14,
-          "note": "Lady Tigers win big on the road in Fulton",
-          "winner": "away"
-        },
-        {
-          "away": "Community Christian",
-          "away_score": 10,
-          "connector": "at",
-          "home": "McCracken County",
-          "home_score": 61,
-          "note": "Lady Mustangs roll at home in Paducah",
-          "winner": "home"
-        },
-        {
-          "away": "Marshall County",
-          "away_score": 59,
-          "connector": "at",
-          "home": "Todd County Central",
-          "home_score": 35,
-          "note": "Lady Marshals win on the road in Elkton",
-          "winner": "away"
-        },
-        {
-          "away": "Mayfield",
-          "away_score": 47,
-          "connector": "at",
-          "home": "Trigg County",
-          "home_score": 49,
-          "note": "Lady Cardinals fall in a close one on the road in Cadiz",
-          "winner": "home"
-        },
-        {
-          "away": "Opponent TBA",
-          "away_score": 17,
-          "connector": "at",
-          "home": "Paducah Tilghman",
-          "home_score": 69,
-          "note": "Lady Tornado roll at home in Paducah",
-          "winner": "home"
-        }
-      ],
-      "label": "Girls \u2014 Final \u00b7 Tuesday, Dec. 8",
-      "type": "group"
-    },
-    {
-      "games": [
-        {
-          "away": "Opponent TBA",
-          "connector": "at",
-          "home": "Fulton County",
-          "note": "Pilots at home in Hickman \u00b7 opponent to be announced \u00b7 score not reported yet",
-          "status": "scheduled",
-          "time": "7:30 PM"
-        }
-      ],
-      "label": "Boys \u2014 Tuesday, Dec. 8 \u00b7 No score reported yet",
-      "type": "group"
-    },
-    {
-      "games": [
-        {
-          "away": "Opponent TBA",
-          "connector": "at",
-          "home": "Fulton County",
-          "note": "Lady Pilots at home in Hickman \u00b7 opponent to be announced \u00b7 score not reported yet",
-          "status": "scheduled",
-          "time": "6:00 PM"
-        },
-        {
-          "away": "Christian Fellowship",
-          "connector": "at",
-          "home": "Hickman County",
-          "note": "Lady Eagles on the road in Clinton \u00b7 score not reported yet",
-          "status": "scheduled",
-          "time": "6:00 PM"
-        }
-      ],
-      "label": "Girls \u2014 Tuesday, Dec. 8 \u00b7 No score reported yet",
-      "type": "group"
-    },
-    {
-      "games": [
-        {
-          "away": "University Heights",
-          "away_score": 58,
-          "connector": "at",
-          "home": "Murray",
-          "home_score": 84,
-          "note": "Tigers roll at home in Murray",
-          "winner": "home"
-        },
-        {
-          "away": "Ballard Memorial",
-          "away_score": 54,
-          "connector": "at",
-          "home": "St. Mary",
-          "home_score": 79,
-          "note": "Vikings win at home in Paducah",
-          "winner": "home"
-        }
-      ],
-      "label": "Boys \u2014 Final \u00b7 Monday, Dec. 7",
-      "type": "group"
-    },
-    {
-      "games": [
-        {
-          "away": "Ballard Memorial",
-          "away_score": 47,
-          "connector": "at",
-          "home": "St. Mary",
-          "home_score": 56,
-          "note": "Lady Vikings win at home in Paducah",
-          "winner": "home"
-        },
-        {
-          "away": "Carlisle County",
-          "away_score": 48,
-          "connector": "at",
-          "home": "Mayfield",
-          "home_score": 38,
-          "note": "Lady Comets win on the road at Mayfield",
-          "winner": "away"
-        }
-      ],
-      "label": "Girls \u2014 Final \u00b7 Monday, Dec. 7",
-      "type": "group"
-    },
-    {
-      "text": "Still awaiting a reported score from Monday, Dec. 7: Girls \u2014 Vienna/Goreville (IL) at Paducah Tilghman (6:00 PM).",
-      "type": "note"
-    },
-    {
-      "games": [],
-      "label": "Sunday, Dec. 6",
-      "note": "No Region 1 games were played on Sunday, Dec. 6 \u2014 no finals and no scheduled games on the scoreboard.",
-      "type": "group"
-    },
-    {
-      "games": [
-        {
-          "away": "North Hardin",
-          "away_score": 86,
-          "connector": "at",
-          "home": "St. Mary",
-          "home_score": 83,
-          "note": "Trojans edge the Vikings in a close one in Paducah",
-          "winner": "away"
-        },
-        {
-          "away": "Crittenden County",
-          "away_score": 34,
-          "connector": "at",
-          "home": "Mayfield",
-          "home_score": 82,
-          "note": "Cardinals run away from the Rockets at home",
-          "winner": "home"
-        },
-        {
-          "away": "Lake County (TN)",
-          "away_score": 76,
-          "connector": "at",
-          "home": "Fulton County",
-          "home_score": 99,
-          "note": "Pilots pour it on at home in Hickman",
-          "winner": "home"
-        },
-        {
-          "away": "Graves County",
-          "away_score": 67,
-          "connector": "at",
-          "home": "Bullitt Central",
-          "home_score": 60,
-          "note": "Eagles win on the road in Shepherdsville",
-          "winner": "away"
-        }
-      ],
-      "label": "Boys \u2014 Final \u00b7 Saturday, Dec. 5",
-      "type": "group"
-    },
-    {
-      "games": [
-        {
-          "away": "Carlisle County",
-          "away_score": 39,
-          "connector": "vs",
-          "home": "Marshall County",
-          "home_score": 66,
-          "note": "Lady Marshals pull away in Benton",
-          "winner": "home"
-        },
-        {
-          "away": "Lyon County",
-          "away_score": 64,
-          "connector": "at",
-          "home": "Calloway County",
-          "home_score": 66,
-          "note": "Lady Lakers hold off Lyon County in Murray",
-          "winner": "home"
-        },
-        {
-          "away": "McCracken County",
-          "away_score": 56,
-          "connector": "at",
-          "home": "Daviess County",
-          "home_score": 40,
-          "note": "Lady Mustangs win on the road in Owensboro to move to 3\u20130",
-          "winner": "away"
-        },
-        {
-          "away": "Lake County (TN)",
-          "away_score": 55,
-          "connector": "at",
-          "home": "Fulton County",
-          "home_score": 30,
-          "note": "Lady Falcons handle the Lady Pilots in Hickman",
-          "winner": "away"
-        }
-      ],
-      "label": "Girls \u2014 Final \u00b7 Saturday, Dec. 5",
-      "type": "group"
-    },
-    {
-      "games": [
-        {
-          "away": "Triad",
-          "connector": "at",
-          "home": "Murray",
-          "note": "Tigers host Triad at home \u00b7 score not reported yet",
-          "status": "scheduled",
-          "time": "2:15 PM"
-        },
-        {
-          "away": "Charleston",
-          "connector": "vs",
-          "home": "McCracken County",
-          "note": "Mustangs take on Charleston at Vienna \u00b7 score not reported yet",
-          "status": "scheduled",
-          "time": "3:30 PM"
-        },
-        {
-          "away": "Dyer County (TN)",
-          "connector": "at",
-          "home": "Calloway County",
-          "note": "Lakers host a Tennessee border matchup in Murray \u00b7 score not reported yet",
-          "status": "scheduled",
-          "time": "5:30 PM"
-        },
-        {
-          "away": "Clarksville (TN)",
-          "connector": "at",
-          "home": "Marshall County",
-          "note": "Marshals at home in Benton \u00b7 score not reported yet",
-          "status": "scheduled",
-          "time": "7:30 PM"
-        },
-        {
-          "away": "McLean County",
-          "connector": "at",
-          "home": "Christian Fellowship",
-          "note": "Eagles host the Cougars in Benton \u00b7 tip time TBA \u00b7 score not reported yet",
-          "status": "scheduled",
-          "time": "TBA"
-        }
-      ],
-      "label": "Boys \u2014 Saturday, Dec. 5 \u00b7 No score reported yet",
-      "type": "group"
-    },
-    {
-      "games": [
-        {
-          "away": "Opponent TBA",
-          "connector": "at",
-          "home": "Murray",
-          "note": "Lady Tigers at home in Murray \u00b7 opponent to be announced \u00b7 score not reported yet",
-          "status": "scheduled",
-          "time": "1:30 PM"
-        }
-      ],
-      "label": "Girls \u2014 Saturday, Dec. 5 \u00b7 No score reported yet",
-      "type": "group"
-    },
-    {
-      "games": [
-        {
-          "away": "Fulton City",
-          "away_score": 20,
-          "connector": "vs",
-          "home": "Ballard Memorial",
-          "home_score": 77,
-          "note": "Bombers roll in Barlow",
-          "winner": "home"
-        },
-        {
-          "away": "Mayfield",
-          "away_score": 64,
-          "connector": "at",
-          "home": "Fulton County",
-          "home_score": 40,
-          "note": "Cardinals handle the Pilots on the road in Hickman",
-          "winner": "away"
-        },
-        {
-          "away": "Livingston Central",
-          "away_score": 64,
-          "connector": "at",
-          "home": "Christian Fellowship",
-          "home_score": 49,
-          "note": "Cardinals top the Eagles in Benton",
-          "winner": "away"
-        },
-        {
-          "away": "McCallie (TN)",
-          "away_score": 55,
-          "connector": "vs",
-          "home": "Marshall County",
-          "home_score": 44,
-          "note": "Marshals fall to the Tennessee visitors at the Hoopfest in Benton",
-          "winner": "away"
-        },
-        {
-          "away": "Huntsville (AL)",
-          "away_score": 68,
-          "connector": "vs",
-          "home": "McCracken County",
-          "home_score": 62,
-          "note": "Mustangs come up short in the 10:00 PM Hoopfest game at Marshall County",
-          "winner": "away"
-        }
-      ],
-      "label": "Boys \u2014 Final \u00b7 Friday, Dec. 4",
-      "type": "group"
-    },
-    {
-      "games": [
-        {
-          "away": "Fulton City",
-          "away_score": 16,
-          "connector": "vs",
-          "home": "Ballard Memorial",
-          "home_score": 60,
-          "note": "Lady Bombers cruise in Barlow",
-          "winner": "home"
-        },
-        {
-          "away": "Mayfield",
-          "away_score": 59,
-          "connector": "at",
-          "home": "Fulton County",
-          "home_score": 19,
-          "note": "Lady Cardinals win big on the road in Hickman",
-          "winner": "away"
-        },
-        {
-          "away": "McCracken County",
-          "away_score": 41,
-          "connector": "vs",
-          "home": "Henderson County",
-          "home_score": 40,
-          "note": "Lady Mustangs survive a one-point thriller in Paducah",
-          "winner": "away"
-        },
-        {
-          "away": "Union City (TN)",
-          "away_score": 42,
-          "connector": "vs",
-          "home": "Calloway County",
-          "home_score": 64,
-          "note": "Lady Lakers handle the Tennessee visitors in Murray",
-          "winner": "home"
-        },
-        {
-          "away": "Livingston Central",
-          "away_score": 70,
-          "connector": "at",
-          "home": "Christian Fellowship",
-          "home_score": 28,
-          "note": "Lady Cardinals roll past the Eagles in Benton",
-          "winner": "away"
-        },
-        {
-          "away": "Crittenden County",
-          "away_score": 52,
-          "connector": "vs",
-          "home": "Murray",
-          "home_score": 47,
-          "note": "Lady Rockets edge the Lady Tigers",
-          "winner": "away"
-        }
-      ],
-      "label": "Girls \u2014 Final \u00b7 Friday, Dec. 4",
-      "type": "group"
-    },
-    {
-      "text": "Score not reported yet for this Dec. 4 game: Boys \u2014 Union City (TN) at Calloway County (7:30 PM).",
-      "type": "note"
+     "away": "St. Mary",
+     "away_score": 66,
+     "connector": "vs",
+     "home": "Lexington Christian",
+     "home_score": 101,
+     "note": "Vikings fall to Lexington Christian in the Central Bank Jim Rose Classic at Lexington Christian \u00b7 Jude Harmon 25 points",
+     "winner": "home"
     }
-  ],
-  "finals_lede": "Tuesday, December 29, Monday, December 28, Sunday, December 27, Saturday, December 26, Wednesday, December 23, Tuesday, December 22, Monday, December 21, Sunday, December 20, Saturday, December 19, Friday, December 18, Thursday, December 17, Tuesday, December 15, Monday, December 14, Saturday, December 12, Friday, December 11, Thursday, December 10, Tuesday, December 8, Monday, December 7, Saturday, December 5 and Friday, December 4, 2026 \u2014 Region 1 results via the Kentucky High School Sports scoreboard. A few games from those dates still have no score reported \u2014 they\u2019re listed below the finals.",
-  "today": {
-    "boys": [
-      {
-        "away": "Murray",
-        "connector": "vs",
-        "home": "Webster County",
-        "note": "Tigers face Webster County in the Planet Fitness Christmas Tournament at Central Hardin \u00b7 12:00 PM ET",
-        "status": "scheduled",
-        "time": "11:00 AM"
-      },
-      {
-        "away": "Calloway County",
-        "connector": "vs",
-        "home": "Greenbrier (TN)",
-        "note": "Lakers face Greenbrier (TN) in the Big M Christmas Classic at East Robertson",
-        "status": "scheduled",
-        "time": "11:30 AM"
-      },
-      {
-        "away": "Carlisle County",
-        "connector": "at",
-        "home": "Logan County",
-        "note": "Comets at Logan County in the H&H Holiday Hoopfest third-place game",
-        "status": "scheduled",
-        "time": "3:45 PM"
-      },
-      {
-        "away": "Caldwell County",
-        "connector": "at",
-        "home": "Ballard Memorial",
-        "note": "Bombers host Caldwell County for the Newton's Bomber Christmas Classic championship in Barlow",
-        "status": "scheduled",
-        "time": "5:15 PM"
-      },
-      {
-        "away": "Paducah Tilghman",
-        "connector": "at",
-        "home": "Westview (TN)",
-        "note": "Blue Tornado on the road at Westview (TN) in Martin in the Dynamix Christmas HoopFest",
-        "status": "scheduled",
-        "time": "7:00 PM"
-      }
-    ],
-    "girls": [
-      {
-        "away": "Marshall County",
-        "connector": "vs",
-        "home": "Owensboro",
-        "note": "Lady Marshals face Owensboro in the Dairy Queen Classic at Ohio County",
-        "status": "scheduled",
-        "time": "2:00 PM"
-      },
-      {
-        "away": "St. Mary",
-        "connector": "vs",
-        "home": "Taylor County",
-        "note": "Lady Vikings face Taylor County in the Lady Invitational of the South fifth-place game at Allen County-Scottsville",
-        "status": "scheduled",
-        "time": "2:30 PM"
-      },
-      {
-        "away": "Calloway County",
-        "connector": "vs",
-        "home": "Opponent TBA",
-        "note": "Lady Lakers in the KSA Holiday Tournament in Orlando \u00b7 opponent to be announced \u00b7 3:30 PM ET",
-        "status": "scheduled",
-        "time": "2:30 PM"
-      },
-      {
-        "away": "Paducah Tilghman",
-        "connector": "at",
-        "home": "Stewart County (TN)",
-        "note": "Lady Tornado on the road at Stewart County (TN)",
-        "status": "scheduled",
-        "time": "3:30 PM"
-      },
-      {
-        "away": "Carlisle County",
-        "connector": "at",
-        "home": "Logan County",
-        "note": "Lady Comets at Logan County for the H&H Holiday Hoopfest championship",
-        "status": "scheduled",
-        "time": "5:30 PM"
-      }
-    ]
+   ],
+   "label": "Boys \u2014 Final \u00b7 Tuesday, Dec. 29",
+   "type": "group"
   },
-  "today_label": "Wednesday, December 30, 2026",
-  "today_lede": "Wednesday, December 30, 2026 \u2014 five Region 1 boys games and five girls games found so far. Times are Central.",
-  "updated_as_of": "Wednesday, December 30, 2026, 12:53 AM CT"
+  {
+   "games": [
+    {
+     "away": "Fulton City",
+     "connector": "at",
+     "home": "Christian Fellowship",
+     "note": "Bulldogs on the road at Christian Fellowship \u00b7 final score not reported yet (last reported Christian Fellowship 25, Fulton City 18 in the 2nd quarter)",
+     "status": "scheduled",
+     "time": "4:30 PM"
+    }
+   ],
+   "label": "Boys \u2014 Tuesday, Dec. 29 \u00b7 No score reported yet",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "Calloway County",
+     "away_score": 41,
+     "connector": "vs",
+     "home": "Martins Mill",
+     "home_score": 52,
+     "note": "Lady Lakers fall to Martins Mill in the KSA Holiday Tournament in Orlando",
+     "winner": "home"
+    },
+    {
+     "away": "Mayfield",
+     "away_score": 36,
+     "connector": "vs",
+     "home": "Hancock County",
+     "home_score": 39,
+     "note": "Lady Cardinals fall to Hancock County in the Murray Bank Lady Tiger Classic in Murray",
+     "winner": "home"
+    },
+    {
+     "away": "Murray",
+     "away_score": 44,
+     "connector": "vs",
+     "home": "Union County",
+     "home_score": 61,
+     "note": "Lady Tigers fall to Union County in the Murray Bank Lady Tiger Classic in Murray",
+     "winner": "home"
+    },
+    {
+     "away": "Graves County",
+     "away_score": 32,
+     "connector": "vs",
+     "home": "McKenzie (TN)",
+     "home_score": 33,
+     "note": "Lady Eagles fall to McKenzie (TN) on a buzzer-beater in the Murray Bank Lady Tiger Classic championship in Murray",
+     "winner": "home"
+    },
+    {
+     "away": "Carlisle County",
+     "away_score": 65,
+     "connector": "vs",
+     "home": "Greenwood",
+     "home_score": 62,
+     "note": "Lady Comets edge Greenwood in the H&H Holiday Hoopfest at Logan County",
+     "winner": "away"
+    },
+    {
+     "away": "Fulton City",
+     "away_score": 21,
+     "connector": "at",
+     "home": "Christian Fellowship",
+     "home_score": 55,
+     "note": "Lady Eagles roll at home vs Fulton City",
+     "winner": "home"
+    },
+    {
+     "away": "Paducah Tilghman",
+     "away_score": 28,
+     "connector": "vs",
+     "home": "Sycamore (TN)",
+     "home_score": 49,
+     "note": "Lady Tornado fall to Sycamore (TN) at Stewart County",
+     "winner": "home"
+    },
+    {
+     "away": "Ballard Memorial",
+     "away_score": 44,
+     "connector": "vs",
+     "home": "St. Henry",
+     "home_score": 58,
+     "note": "Lady Bombers fall to St. Henry in the Kelly Holiday Classic at Bourbon County",
+     "winner": "home"
+    },
+    {
+     "away": "St. Mary",
+     "away_score": 50,
+     "connector": "vs",
+     "home": "Christian County",
+     "home_score": 39,
+     "note": "Lady Vikings beat Christian County in the Lady Invitational of the South at Allen County-Scottsville",
+     "winner": "away"
+    },
+    {
+     "away": "Marshall County",
+     "away_score": 67,
+     "connector": "at",
+     "home": "Ohio County",
+     "home_score": 29,
+     "note": "Lady Marshals roll at Ohio County in the Dairy Queen Classic",
+     "winner": "away"
+    }
+   ],
+   "label": "Girls \u2014 Final \u00b7 Tuesday, Dec. 29",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "Murray",
+     "away_score": 74,
+     "connector": "vs",
+     "home": "Muhlenberg County",
+     "home_score": 68,
+     "note": "Tigers beat Muhlenberg County in the Planet Fitness Christmas Tournament at Central Hardin",
+     "winner": "away"
+    },
+    {
+     "away": "St. Mary",
+     "away_score": 63,
+     "connector": "vs",
+     "home": "Montgomery County",
+     "home_score": 78,
+     "note": "Vikings fall to Montgomery County in the Central Bank Jim Rose Classic semifinal at Lexington Christian \u00b7 Jude Harmon 22 points",
+     "winner": "home"
+    },
+    {
+     "away": "Graves County",
+     "away_score": 78,
+     "connector": "vs",
+     "home": "Wayne County",
+     "home_score": 67,
+     "note": "Eagles beat Wayne County in the Taylor County Farm Bureau Holiday Classic at Campbellsville",
+     "winner": "away"
+    },
+    {
+     "away": "Carlisle County",
+     "away_score": 63,
+     "connector": "vs",
+     "home": "South Warren",
+     "home_score": 58,
+     "note": "Comets beat South Warren in the H&H Holiday Hoopfest at Logan County",
+     "winner": "away"
+    },
+    {
+     "away": "Trimble County",
+     "away_score": 40,
+     "connector": "at",
+     "home": "Ballard Memorial",
+     "home_score": 56,
+     "note": "Bombers beat Trimble County at home in Barlow in the Newton's Bomber Christmas Classic",
+     "winner": "home"
+    },
+    {
+     "away": "Marshall County",
+     "away_score": 30,
+     "connector": "vs",
+     "home": "Taylor County",
+     "home_score": 67,
+     "note": "Marshals fall to Taylor County in the White, Greer & Maggard Holiday Classic quarterfinal at Lexington Catholic",
+     "winner": "home"
+    },
+    {
+     "away": "Mayfield",
+     "away_score": 55,
+     "connector": "vs",
+     "home": "RePublic (TN)",
+     "home_score": 27,
+     "note": "Cardinals beat RePublic (TN) in the Smoky Mountain Winter Classic in Gatlinburg",
+     "winner": "away"
+    },
+    {
+     "away": "Paducah Tilghman",
+     "away_score": 58,
+     "connector": "at",
+     "home": "Westview (TN)",
+     "home_score": 69,
+     "note": "Blue Tornado fall on the road at Westview (TN) in Martin",
+     "winner": "home"
+    }
+   ],
+   "label": "Boys \u2014 Final \u00b7 Monday, Dec. 28",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "Calloway County",
+     "connector": "at",
+     "home": "East Robertson (TN)",
+     "note": "Lakers on the road at East Robertson (TN) in the Big M Christmas Classic \u00b7 score not reported yet",
+     "status": "scheduled",
+     "time": "5:30 PM"
+    }
+   ],
+   "label": "Boys \u2014 Monday, Dec. 28 \u00b7 No score reported yet",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "McKenzie (TN)",
+     "away_score": 55,
+     "connector": "vs",
+     "home": "Murray",
+     "home_score": 43,
+     "note": "Lady Tigers fall to McKenzie (TN) in the Murray Bank Lady Tiger Classic in Murray",
+     "winner": "away"
+    },
+    {
+     "away": "Webster County",
+     "away_score": 44,
+     "connector": "vs",
+     "home": "Mayfield",
+     "home_score": 40,
+     "note": "Lady Cardinals fall to Webster County in the Murray Bank Lady Tiger Classic in Murray",
+     "winner": "away"
+    },
+    {
+     "away": "Calloway County",
+     "away_score": 55,
+     "connector": "vs",
+     "home": "Pisgah (NC)",
+     "home_score": 41,
+     "note": "Lady Lakers beat Pisgah (NC) at the KSA Holiday Tournament in Orlando",
+     "winner": "away"
+    },
+    {
+     "away": "Hancock County",
+     "away_score": 36,
+     "connector": "vs",
+     "home": "Graves County",
+     "home_score": 57,
+     "note": "Lady Eagles beat Hancock County in the Murray Bank Lady Tiger Classic in Murray",
+     "winner": "home"
+    },
+    {
+     "away": "Paducah Tilghman",
+     "away_score": 44,
+     "connector": "at",
+     "home": "Clarksville (TN)",
+     "home_score": 32,
+     "note": "Lady Tornado win on the road at Clarksville (TN)",
+     "winner": "away"
+    },
+    {
+     "away": "McKenzie (TN)",
+     "away_score": 72,
+     "connector": "vs",
+     "home": "Mayfield",
+     "home_score": 36,
+     "note": "Lady Cardinals fall to McKenzie (TN) in the Murray Bank Lady Tiger Classic in Murray",
+     "winner": "away"
+    },
+    {
+     "away": "Webster County",
+     "away_score": 53,
+     "connector": "vs",
+     "home": "Murray",
+     "home_score": 48,
+     "note": "Lady Tigers fall to Webster County in the Murray Bank Lady Tiger Classic in Murray",
+     "winner": "away"
+    },
+    {
+     "away": "Marshall County",
+     "away_score": 71,
+     "connector": "vs",
+     "home": "Edmonson County",
+     "home_score": 47,
+     "note": "Lady Marshals beat Edmonson County in the Dairy Queen Classic at Ohio County",
+     "winner": "away"
+    },
+    {
+     "away": "Ballard Memorial",
+     "away_score": 62,
+     "connector": "vs",
+     "home": "Male",
+     "home_score": 51,
+     "note": "Lady Bombers beat Male in the Kelly Holiday Classic at Bourbon County",
+     "winner": "away"
+    },
+    {
+     "away": "Whitesville Trinity",
+     "away_score": 49,
+     "connector": "vs",
+     "home": "Carlisle County",
+     "home_score": 70,
+     "note": "Lady Comets beat Whitesville Trinity in the H&H Holiday Hoopfest at Logan County",
+     "winner": "home"
+    },
+    {
+     "away": "Butler County",
+     "away_score": 43,
+     "connector": "vs",
+     "home": "Graves County",
+     "home_score": 62,
+     "note": "Lady Eagles beat Butler County in the Murray Bank Lady Tiger Classic in Murray",
+     "winner": "home"
+    },
+    {
+     "away": "St. Mary",
+     "away_score": 48,
+     "connector": "vs",
+     "home": "Russell County",
+     "home_score": 54,
+     "note": "Lady Vikings fall to Russell County in the Lady Invitational of the South quarterfinal at Allen County-Scottsville",
+     "winner": "home"
+    },
+    {
+     "away": "White Station (TN)",
+     "away_score": 78,
+     "connector": "vs",
+     "home": "Fulton County",
+     "home_score": 26,
+     "note": "Lady Pilots fall to White Station (TN) in tournament play",
+     "winner": "away"
+    }
+   ],
+   "label": "Girls \u2014 Final \u00b7 Monday, Dec. 28",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "St. Mary",
+     "away_score": 58,
+     "connector": "vs",
+     "home": "South Laurel",
+     "home_score": 49,
+     "note": "Vikings rally past South Laurel in the Central Bank Jim Rose Classic at Lexington Christian \u00b7 Griffin Mayes 22 points",
+     "winner": "away"
+    },
+    {
+     "away": "Graves County",
+     "away_score": 52,
+     "connector": "vs",
+     "home": "Glasgow",
+     "home_score": 68,
+     "note": "Eagles fall to Glasgow at the Taylor County Farm Bureau Holiday Classic in Campbellsville",
+     "winner": "home"
+    },
+    {
+     "away": "Marshall County",
+     "away_score": 65,
+     "connector": "vs",
+     "home": "Simon Kenton",
+     "home_score": 45,
+     "note": "Marshals rally past Simon Kenton in the White, Greer & Maggard Holiday Classic at Lexington Catholic \u00b7 Matthew Langhi 34 points",
+     "winner": "away"
+    }
+   ],
+   "label": "Boys \u2014 Final \u00b7 Sunday, Dec. 27",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "Ballard Memorial",
+     "away_score": 56,
+     "connector": "vs",
+     "home": "Thomas Nelson",
+     "home_score": 38,
+     "note": "Lady Bombers beat Thomas Nelson in the Kelly Holiday Classic at Bourbon County",
+     "winner": "away"
+    },
+    {
+     "away": "St. Mary",
+     "away_score": 65,
+     "connector": "at",
+     "home": "Allen County-Scottsville",
+     "home_score": 44,
+     "note": "Lady Vikings win at Allen County-Scottsville in the Lady Invitational of the South",
+     "winner": "away"
+    }
+   ],
+   "label": "Girls \u2014 Final \u00b7 Sunday, Dec. 27",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "Graves County",
+     "away_score": 69,
+     "connector": "vs",
+     "home": "Thomas Nelson",
+     "home_score": 61,
+     "note": "Eagles beat Thomas Nelson at the Taylor County Farm Bureau Holiday Classic in Campbellsville",
+     "winner": "away"
+    }
+   ],
+   "label": "Boys \u2014 Final \u00b7 Saturday, Dec. 26",
+   "type": "group"
+  },
+  {
+   "games": [],
+   "label": "Friday, Dec. 25",
+   "note": "No Region 1 games were played on Friday, Dec. 25.",
+   "type": "group"
+  },
+  {
+   "games": [],
+   "label": "Thursday, Dec. 24",
+   "note": "No Region 1 games were played on Thursday, Dec. 24.",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "Marshall County",
+     "away_score": 77,
+     "connector": "vs",
+     "home": "Wenonah (AL)",
+     "home_score": 61,
+     "note": "Lady Marshals beat Wenonah (AL) on their Gatlinburg trip",
+     "winner": "away"
+    }
+   ],
+   "label": "Girls \u2014 Final \u00b7 Wednesday, Dec. 23",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "Hickman County",
+     "away_score": 50,
+     "connector": "vs",
+     "home": "University Heights",
+     "home_score": 53,
+     "note": "Falcons fall to University Heights in the St. Mary Christmas Classic fifth-place game in Paducah",
+     "winner": "home"
+    },
+    {
+     "away": "Calloway County",
+     "away_score": 35,
+     "connector": "at",
+     "home": "Marion (IL)",
+     "home_score": 63,
+     "note": "Lakers fall at Marion (IL) in the Southern Illinois Shootout",
+     "winner": "home"
+    },
+    {
+     "away": "Daviess County",
+     "away_score": 63,
+     "connector": "at",
+     "home": "Murray",
+     "home_score": 65,
+     "note": "Tigers edge Daviess County at home in Murray",
+     "winner": "home"
+    },
+    {
+     "away": "Graves County",
+     "away_score": 52,
+     "connector": "at",
+     "home": "Owensboro",
+     "home_score": 46,
+     "note": "Eagles win on the road at Owensboro",
+     "winner": "away"
+    },
+    {
+     "away": "Carlisle County",
+     "away_score": 58,
+     "connector": "at",
+     "home": "St. Mary",
+     "home_score": 77,
+     "note": "Vikings beat Carlisle County for the St. Mary Christmas Classic championship in Paducah",
+     "winner": "home"
+    },
+    {
+     "away": "Mayfield",
+     "away_score": 74,
+     "connector": "at",
+     "home": "Clarksville Academy (TN)",
+     "home_score": 33,
+     "note": "Cardinals roll big on the road at Clarksville Academy (TN)",
+     "winner": "away"
+    },
+    {
+     "away": "McCracken County",
+     "away_score": 55,
+     "connector": "at",
+     "home": "Henderson County",
+     "home_score": 45,
+     "note": "Mustangs win on the road at Henderson County \u00b7 Kate Faupel Colonel Classic",
+     "winner": "away"
+    }
+   ],
+   "label": "Boys \u2014 Final \u00b7 Tuesday, Dec. 22",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "McCracken County",
+     "away_score": 50,
+     "connector": "vs",
+     "home": "Nicholas County",
+     "home_score": 45,
+     "note": "Lady Mustangs beat Nicholas County at the Queen of the Commonwealth at Bullitt East",
+     "winner": "away"
+    },
+    {
+     "away": "Muhlenberg County",
+     "away_score": 45,
+     "connector": "at",
+     "home": "Calloway County",
+     "home_score": 75,
+     "note": "Lady Lakers roll big at home in Murray vs Muhlenberg County",
+     "winner": "home"
+    },
+    {
+     "away": "Trigg County",
+     "away_score": 54,
+     "connector": "at",
+     "home": "Paducah Tilghman",
+     "home_score": 62,
+     "note": "Lady Tornado rally past Trigg County at home in Paducah",
+     "winner": "home"
+    },
+    {
+     "away": "Marshall County",
+     "away_score": 36,
+     "connector": "at",
+     "home": "David Lipscomb (TN)",
+     "home_score": 64,
+     "note": "Lady Marshals fall on the road at David Lipscomb (TN)",
+     "winner": "home"
+    }
+   ],
+   "label": "Girls \u2014 Final \u00b7 Tuesday, Dec. 22",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "Ballard Memorial",
+     "connector": "vs",
+     "home": "Whitesville Trinity",
+     "note": "Bombers vs Whitesville Trinity at the WXMZ Classic at Ohio County \u00b7 score not reported yet",
+     "status": "scheduled",
+     "time": "4:00 PM"
+    }
+   ],
+   "label": "Boys \u2014 Tuesday, Dec. 22 \u00b7 No score reported yet",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "Hancock County",
+     "away_score": 61,
+     "connector": "vs",
+     "home": "Hickman County",
+     "home_score": 76,
+     "note": "Falcons beat Hancock County in the St. Mary Christmas Classic consolation in Paducah",
+     "winner": "home"
+    },
+    {
+     "away": "Mayfield",
+     "away_score": 55,
+     "connector": "at",
+     "home": "Stewart County (TN)",
+     "home_score": 52,
+     "note": "Cardinals edge Stewart County (TN) on the road",
+     "winner": "away"
+    },
+    {
+     "away": "Union County",
+     "away_score": 65,
+     "connector": "vs",
+     "home": "St. Mary",
+     "home_score": 76,
+     "note": "Vikings beat Union County in the St. Mary Christmas Classic semifinal in Paducah",
+     "winner": "home"
+    },
+    {
+     "away": "Bowling Green",
+     "away_score": 69,
+     "connector": "vs",
+     "home": "McCracken County",
+     "home_score": 61,
+     "note": "Mustangs fall to Bowling Green at the Kate Faupel Colonel Classic at Henderson County",
+     "winner": "away"
+    },
+    {
+     "away": "Russellville",
+     "away_score": 44,
+     "connector": "vs",
+     "home": "Carlisle County",
+     "home_score": 54,
+     "note": "Comets beat Russellville in the St. Mary Christmas Classic semifinal in Paducah",
+     "winner": "home"
+    },
+    {
+     "away": "Christian Fellowship",
+     "away_score": 48,
+     "connector": "at",
+     "home": "Heritage Christian Academy (Hopkinsville)",
+     "home_score": 64,
+     "note": "Eagles fall on the road at Heritage Christian Academy (Hopkinsville)",
+     "winner": "home"
+    },
+    {
+     "away": "Marshall County",
+     "away_score": 74,
+     "connector": "vs",
+     "home": "Male",
+     "home_score": 55,
+     "note": "Marshals beat Male in the King of the Bluegrass consolation bracket at Fairdale",
+     "winner": "away"
+    },
+    {
+     "away": "Ballard Memorial",
+     "away_score": 35,
+     "connector": "at",
+     "home": "Daviess County",
+     "home_score": 67,
+     "note": "Bombers fall on the road at Daviess County",
+     "winner": "home"
+    },
+    {
+     "away": "Murray",
+     "away_score": 50,
+     "connector": "at",
+     "home": "Ohio County",
+     "home_score": 71,
+     "note": "Tigers fall on the road at Ohio County \u00b7 WXMZ Classic",
+     "winner": "home"
+    },
+    {
+     "away": "Graves County",
+     "away_score": 74,
+     "connector": "at",
+     "home": "Oldham County",
+     "home_score": 91,
+     "note": "Eagles fall to Oldham County",
+     "winner": "home"
+    },
+    {
+     "away": "Graves County",
+     "away_score": 60,
+     "connector": "vs",
+     "home": "Beech",
+     "home_score": 36,
+     "note": "Eagles beat Beech (TN) at South Warren",
+     "winner": "away"
+    }
+   ],
+   "label": "Boys \u2014 Final \u00b7 Monday, Dec. 21",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "McCracken County",
+     "away_score": 44,
+     "connector": "vs",
+     "home": "Taylor County",
+     "home_score": 54,
+     "note": "Lady Mustangs fall to Taylor County at the Queen of the Commonwealth at Bullitt East",
+     "winner": "home"
+    },
+    {
+     "away": "Marshall County",
+     "away_score": 47,
+     "connector": "at",
+     "home": "Notre Dame",
+     "home_score": 75,
+     "note": "Lady Marshals fall on the road at Notre Dame",
+     "winner": "home"
+    },
+    {
+     "away": "Lake County (TN)",
+     "away_score": 43,
+     "connector": "at",
+     "home": "St. Mary",
+     "home_score": 70,
+     "note": "Lady Vikings win at home in Paducah vs Lake County (TN)",
+     "winner": "home"
+    },
+    {
+     "away": "Dresden (TN)",
+     "away_score": 23,
+     "connector": "at",
+     "home": "St. Mary",
+     "home_score": 57,
+     "note": "Lady Vikings beat Dresden (TN) in the CCA Christmas Tournament in Paducah",
+     "winner": "home"
+    }
+   ],
+   "label": "Girls \u2014 Final \u00b7 Monday, Dec. 21",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "Christian Fellowship",
+     "connector": "at",
+     "home": "Heritage Christian Academy (Hopkinsville)",
+     "note": "Lady Eagles at Heritage Christian Academy (Hopkinsville) \u00b7 postponed (scoreboard lists PPD)",
+     "status": "scheduled",
+     "time": "PPD"
+    }
+   ],
+   "label": "Girls \u2014 Monday, Dec. 21 \u00b7 Postponed",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "Marshall County",
+     "away_score": 55,
+     "connector": "vs",
+     "home": "Saint Mary's Hall (TX)",
+     "home_score": 83,
+     "note": "Marshals fall to Saint Mary's Hall (TX) in the King of the Bluegrass consolation bracket at Fairdale",
+     "winner": "home"
+    }
+   ],
+   "label": "Boys \u2014 Final \u00b7 Sunday, Dec. 20",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "McCracken County",
+     "away_score": 52,
+     "connector": "vs",
+     "home": "Boyle County",
+     "home_score": 41,
+     "note": "Lady Mustangs win at the Queen of the Commonwealth at Bullitt East",
+     "winner": "away"
+    }
+   ],
+   "label": "Girls \u2014 Final \u00b7 Sunday, Dec. 20",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "Union County",
+     "away_score": 62,
+     "connector": "vs",
+     "home": "Hickman County",
+     "home_score": 50,
+     "note": "Falcons fall vs Union County at the St. Mary Christmas Classic in Paducah",
+     "winner": "away"
+    },
+    {
+     "away": "Hancock County",
+     "away_score": 41,
+     "connector": "at",
+     "home": "St. Mary",
+     "home_score": 94,
+     "note": "Vikings roll big at home in Paducah vs Hancock County at the St. Mary Christmas Classic",
+     "winner": "home"
+    },
+    {
+     "away": "Fulton City",
+     "away_score": 40,
+     "connector": "at",
+     "home": "Heritage Christian Academy (Hopkinsville)",
+     "home_score": 73,
+     "note": "Bulldogs fall on the road at Heritage Christian Academy (Hopkinsville)",
+     "winner": "home"
+    },
+    {
+     "away": "Trigg County",
+     "away_score": 38,
+     "connector": "vs",
+     "home": "Carlisle County",
+     "home_score": 81,
+     "note": "Comets roll big vs Trigg County at the St. Mary Christmas Classic in Paducah",
+     "winner": "home"
+    },
+    {
+     "away": "Livingston Central",
+     "away_score": 38,
+     "connector": "at",
+     "home": "Community Christian",
+     "home_score": 58,
+     "note": "Warriors win at home in Paducah vs Livingston Central",
+     "winner": "home"
+    },
+    {
+     "away": "Paducah Tilghman",
+     "away_score": 50,
+     "connector": "vs",
+     "home": "Daviess County",
+     "home_score": 47,
+     "note": "Blue Tornado edge Daviess County at the Owensboro Sportscenter",
+     "winner": "away"
+    },
+    {
+     "away": "Marshall County",
+     "away_score": 55,
+     "connector": "vs",
+     "home": "Ballard",
+     "home_score": 77,
+     "note": "Marshals fall to Louisville Ballard in the King of the Bluegrass nightcap at Fairdale",
+     "winner": "home"
+    },
+    {
+     "away": "Christian Fellowship",
+     "away_score": 20,
+     "connector": "vs",
+     "home": "Dresden (TN)",
+     "home_score": 71,
+     "note": "Eagles fall to Dresden (TN)",
+     "winner": "home"
+    },
+    {
+     "away": "Calloway County",
+     "away_score": 43,
+     "connector": "vs",
+     "home": "Obion Co. Central (TN)",
+     "home_score": 38,
+     "note": "Lakers edge Obion Co. Central (TN)",
+     "winner": "away"
+    }
+   ],
+   "label": "Boys \u2014 Final \u00b7 Saturday, Dec. 19",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "Muhlenberg County",
+     "away_score": 64,
+     "connector": "at",
+     "home": "Marshall County",
+     "home_score": 79,
+     "note": "Lady Marshals win at home in Benton vs Muhlenberg County",
+     "winner": "home"
+    },
+    {
+     "away": "Fulton City",
+     "away_score": 43,
+     "connector": "at",
+     "home": "Heritage Christian Academy (Hopkinsville)",
+     "home_score": 8,
+     "note": "Lady Bulldogs roll big on the road at Heritage Christian Academy (Hopkinsville)",
+     "winner": "away"
+    },
+    {
+     "away": "Calloway County",
+     "away_score": 52,
+     "connector": "at",
+     "home": "Trinity Christian Acad. (TN)",
+     "home_score": 55,
+     "note": "Lady Lakers fall in a close one on the road at Trinity Christian Acad. (TN)",
+     "winner": "home"
+    },
+    {
+     "away": "Carlisle County",
+     "away_score": 45,
+     "connector": "at",
+     "home": "Crittenden County",
+     "home_score": 46,
+     "note": "Lady Comets fall by one on the road at Crittenden County",
+     "winner": "home"
+    },
+    {
+     "away": "McCracken County",
+     "away_score": 28,
+     "connector": "at",
+     "home": "Paul Laurence Dunbar",
+     "home_score": 61,
+     "note": "Lady Mustangs fall on the road at Paul Laurence Dunbar",
+     "winner": "home"
+    }
+   ],
+   "label": "Girls \u2014 Final \u00b7 Saturday, Dec. 19",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "Ballard Memorial",
+     "away_score": 38,
+     "connector": "at",
+     "home": "Lyon County",
+     "home_score": 81,
+     "note": "Bombers fall on the road at Lyon County",
+     "winner": "home"
+    },
+    {
+     "away": "Caldwell County",
+     "away_score": 53,
+     "connector": "at",
+     "home": "Mayfield",
+     "home_score": 55,
+     "note": "Cardinals win at home in Mayfield",
+     "winner": "home"
+    },
+    {
+     "away": "Calloway County",
+     "away_score": 42,
+     "connector": "at",
+     "home": "Murray",
+     "home_score": 55,
+     "note": "Tigers win at home in Murray",
+     "winner": "home"
+    },
+    {
+     "away": "Christian Fellowship",
+     "away_score": 27,
+     "connector": "at",
+     "home": "Community Christian",
+     "home_score": 73,
+     "note": "Community Christian wins big at home in Paducah",
+     "winner": "home"
+    },
+    {
+     "away": "Graves County",
+     "away_score": 51,
+     "connector": "at",
+     "home": "Dyer County (TN)",
+     "home_score": 56,
+     "note": "Eagles fall on the road at Dyer County (TN)",
+     "winner": "home"
+    }
+   ],
+   "label": "Boys \u2014 Final \u00b7 Friday, Dec. 18",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "Calloway County",
+     "away_score": 69,
+     "connector": "at",
+     "home": "Murray",
+     "home_score": 37,
+     "note": "Lady Lakers win big on the road in Murray",
+     "winner": "away"
+    },
+    {
+     "away": "Christian Fellowship",
+     "away_score": 37,
+     "connector": "at",
+     "home": "Lake County (TN)",
+     "home_score": 57,
+     "note": "Lady Eagles fall on the road at Lake County (TN)",
+     "winner": "home"
+    },
+    {
+     "away": "Hickman County",
+     "away_score": 30,
+     "connector": "at",
+     "home": "Mayfield",
+     "home_score": 46,
+     "note": "Lady Cardinals win at home in Mayfield",
+     "winner": "home"
+    }
+   ],
+   "label": "Girls \u2014 Final \u00b7 Friday, Dec. 18",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "Cairo (IL)",
+     "connector": "at",
+     "home": "Fulton County",
+     "note": "Pilots at home in Hickman vs Cairo (IL) \u00b7 score not reported yet",
+     "status": "scheduled",
+     "time": "7:30 PM"
+    },
+    {
+     "away": "McCracken County",
+     "connector": "at",
+     "home": "Obion Co. Central (TN)",
+     "note": "Mustangs on the road at Obion Co. Central (TN) \u00b7 tip time TBA \u00b7 score not reported yet",
+     "status": "scheduled",
+     "time": "TBA"
+    }
+   ],
+   "label": "Boys \u2014 Friday, Dec. 18 \u00b7 No score reported yet",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "Carlisle County",
+     "connector": "at",
+     "home": "Crittenden County",
+     "note": "Lady Comets on the road at Crittenden County \u00b7 score not reported yet",
+     "status": "scheduled",
+     "time": "3:30 PM"
+    },
+    {
+     "away": "Cairo (IL)",
+     "connector": "at",
+     "home": "Fulton County",
+     "note": "Lady Pilots at home in Hickman vs Cairo (IL) \u00b7 score not reported yet",
+     "status": "scheduled",
+     "time": "6:00 PM"
+    },
+    {
+     "away": "Gleason (TN)",
+     "connector": "at",
+     "home": "St. Mary",
+     "note": "Lady Vikings at home in Paducah vs Gleason (TN) \u00b7 score not reported yet",
+     "status": "scheduled",
+     "time": "TBA"
+    }
+   ],
+   "label": "Girls \u2014 Friday, Dec. 18 \u00b7 No score reported yet",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "Graves County",
+     "away_score": 52,
+     "connector": "at",
+     "home": "Paducah Tilghman",
+     "home_score": 63,
+     "note": "Tornado win at home in Paducah",
+     "winner": "home"
+    },
+    {
+     "away": "Fulton City",
+     "away_score": 10,
+     "connector": "at",
+     "home": "Crittenden County",
+     "home_score": 74,
+     "note": "Bulldogs fall on the road at Crittenden County",
+     "winner": "home"
+    }
+   ],
+   "label": "Boys \u2014 Final \u00b7 Thursday, Dec. 17",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "Ballard Memorial",
+     "away_score": 54,
+     "connector": "at",
+     "home": "Dawson Springs",
+     "home_score": 31,
+     "note": "Lady Bombers win on the road at Dawson Springs",
+     "winner": "away"
+    },
+    {
+     "away": "Paducah Tilghman",
+     "away_score": 27,
+     "connector": "at",
+     "home": "Crittenden County",
+     "home_score": 65,
+     "note": "Lady Tornado fall on the road at Crittenden County \u00b7 played Thursday, Dec. 17 (ArbiterLive); the Friday, Dec. 18 listing was canceled",
+     "winner": "home"
+    }
+   ],
+   "label": "Girls \u2014 Final \u00b7 Thursday, Dec. 17",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "Christian Fellowship",
+     "connector": "vs",
+     "home": "Opponent TBA",
+     "note": "Eagles at the CCA Christmas Tournament \u00b7 opponent and tip time to be announced \u00b7 score not reported yet",
+     "status": "scheduled",
+     "time": "TBA"
+    }
+   ],
+   "label": "Boys \u2014 Thursday, Dec. 17 \u00b7 No score reported yet",
+   "type": "group"
+  },
+  {
+   "games": [],
+   "label": "Wednesday, Dec. 16",
+   "note": "No Region 1 games were played on Wednesday, Dec. 16.",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "Carlisle County",
+     "away_score": 84,
+     "connector": "at",
+     "home": "Fulton City",
+     "home_score": 18,
+     "note": "Comets roll big on the road in Fulton",
+     "winner": "away"
+    },
+    {
+     "away": "Henderson County",
+     "away_score": 61,
+     "connector": "at",
+     "home": "Graves County",
+     "home_score": 54,
+     "note": "Eagles fall at home in Mayfield",
+     "winner": "away"
+    },
+    {
+     "away": "Murray",
+     "away_score": 52,
+     "connector": "at",
+     "home": "Marshall County",
+     "home_score": 51,
+     "note": "Tigers edge the Marshals by one on the road in Benton",
+     "winner": "away"
+    },
+    {
+     "away": "McCracken County",
+     "away_score": 57,
+     "connector": "at",
+     "home": "Mayfield",
+     "home_score": 40,
+     "note": "Mustangs win on the road in Mayfield",
+     "winner": "away"
+    },
+    {
+     "away": "Paducah Tilghman",
+     "away_score": 53,
+     "connector": "at",
+     "home": "Webster County",
+     "home_score": 63,
+     "note": "Tornado fall on the road at Webster County",
+     "winner": "home"
+    },
+    {
+     "away": "Hickman County",
+     "away_score": 55,
+     "connector": "at",
+     "home": "Ballard Memorial",
+     "home_score": 38,
+     "note": "Falcons win on the road in Barlow",
+     "winner": "away"
+    },
+    {
+     "away": "Christian Fellowship",
+     "away_score": 31,
+     "connector": "at",
+     "home": "Trigg County",
+     "home_score": 74,
+     "note": "Eagles fall on the road at Trigg County",
+     "winner": "home"
+    }
+   ],
+   "label": "Boys \u2014 Final \u00b7 Tuesday, Dec. 15",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "Hickman County",
+     "away_score": 28,
+     "connector": "at",
+     "home": "Ballard Memorial",
+     "home_score": 57,
+     "note": "Lady Bombers roll at home in Barlow",
+     "winner": "home"
+    },
+    {
+     "away": "Livingston Central",
+     "away_score": 40,
+     "connector": "at",
+     "home": "Calloway County",
+     "home_score": 80,
+     "note": "Lady Lakers roll big at home in Murray",
+     "winner": "home"
+    },
+    {
+     "away": "Carlisle County",
+     "away_score": 78,
+     "connector": "at",
+     "home": "Fulton City",
+     "home_score": 6,
+     "note": "Lady Comets roll big on the road in Fulton",
+     "winner": "away"
+    },
+    {
+     "away": "Murray",
+     "away_score": 33,
+     "connector": "at",
+     "home": "Marshall County",
+     "home_score": 73,
+     "note": "Lady Marshals roll big at home in Benton",
+     "winner": "home"
+    },
+    {
+     "away": "McCracken County",
+     "away_score": 60,
+     "connector": "at",
+     "home": "Mayfield",
+     "home_score": 24,
+     "note": "Lady Mustangs roll big on the road in Mayfield",
+     "winner": "away"
+    },
+    {
+     "away": "St. Mary",
+     "away_score": 46,
+     "connector": "at",
+     "home": "Crittenden County",
+     "home_score": 47,
+     "note": "Lady Vikings fall by one on the road at Crittenden County",
+     "winner": "home"
+    }
+   ],
+   "label": "Girls \u2014 Final \u00b7 Tuesday, Dec. 15",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "Community Christian",
+     "away_score": 42,
+     "connector": "at",
+     "home": "Paducah Tilghman",
+     "home_score": 58,
+     "note": "Tornado win at home in Paducah",
+     "winner": "home"
+    },
+    {
+     "away": "Ballard Memorial",
+     "away_score": 80,
+     "connector": "at",
+     "home": "Livingston Central",
+     "home_score": 29,
+     "note": "Bombers roll big on the road at Livingston Central",
+     "winner": "away"
+    }
+   ],
+   "label": "Boys \u2014 Final \u00b7 Monday, Dec. 14",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "Community Christian",
+     "away_score": 23,
+     "connector": "at",
+     "home": "Paducah Tilghman",
+     "home_score": 62,
+     "note": "Lady Tornado roll at home in Paducah",
+     "winner": "home"
+    },
+    {
+     "away": "Westview (TN)",
+     "away_score": 58,
+     "connector": "at",
+     "home": "Graves County",
+     "home_score": 28,
+     "note": "Lady Eagles fall at home in Mayfield",
+     "winner": "away"
+    },
+    {
+     "away": "Ballard Memorial",
+     "away_score": 65,
+     "connector": "at",
+     "home": "Livingston Central",
+     "home_score": 46,
+     "note": "Lady Bombers win on the road at Livingston Central",
+     "winner": "away"
+    },
+    {
+     "away": "Christian Fellowship",
+     "away_score": 43,
+     "connector": "at",
+     "home": "Mayfield",
+     "home_score": 80,
+     "note": "Lady Cardinals roll big at home in Mayfield",
+     "winner": "home"
+    }
+   ],
+   "label": "Girls \u2014 Final \u00b7 Monday, Dec. 14",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "Opponent TBA",
+     "connector": "at",
+     "home": "Fulton City",
+     "note": "Fulton City at home in Fulton \u00b7 opponent to be announced \u00b7 score not reported yet",
+     "status": "scheduled",
+     "time": "6:00 PM"
+    },
+    {
+     "away": "Opponent TBA",
+     "connector": "at",
+     "home": "Graves County",
+     "note": "Lady Eagles at home in Mayfield \u00b7 opponent to be announced \u00b7 score not reported yet",
+     "status": "scheduled",
+     "time": "6:00 PM"
+    }
+   ],
+   "label": "Girls \u2014 Monday, Dec. 14 \u00b7 No score reported yet",
+   "type": "group"
+  },
+  {
+   "games": [],
+   "label": "Sunday, Dec. 13",
+   "note": "No Region 1 games were played on Sunday, Dec. 13 \u2014 no finals and no scheduled games on the scoreboard.",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "Madisonville-North Hopkins",
+     "away_score": 38,
+     "connector": "at",
+     "home": "Paducah Tilghman",
+     "home_score": 81,
+     "note": "Tornado roll big at home in Paducah",
+     "winner": "home"
+    },
+    {
+     "away": "Obion Co. Central TN",
+     "away_score": 43,
+     "connector": "at",
+     "home": "Calloway County",
+     "home_score": 66,
+     "note": "Lakers win at home in Murray",
+     "winner": "home"
+    },
+    {
+     "away": "Southwind (TN)",
+     "away_score": 46,
+     "connector": "at",
+     "home": "Marshall County",
+     "home_score": 66,
+     "note": "Marshals win at home in Benton",
+     "winner": "home"
+    }
+   ],
+   "label": "Boys \u2014 Final \u00b7 Saturday, Dec. 12",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "Obion County Central TN",
+     "away_score": 35,
+     "connector": "at",
+     "home": "Calloway County",
+     "home_score": 68,
+     "note": "Lady Lakers roll at home in Murray",
+     "winner": "home"
+    },
+    {
+     "away": "Henderson County",
+     "away_score": 35,
+     "connector": "at",
+     "home": "Carlisle County",
+     "home_score": 39,
+     "note": "Lady Comets win at home in Bardwell",
+     "winner": "home"
+    },
+    {
+     "away": "Madisonville-North Hopkins",
+     "away_score": 39,
+     "connector": "at",
+     "home": "Paducah Tilghman",
+     "home_score": 44,
+     "note": "Lady Tornado win at home in Paducah",
+     "winner": "home"
+    },
+    {
+     "away": "Muhlenberg County",
+     "away_score": 33,
+     "connector": "at",
+     "home": "Graves County",
+     "home_score": 37,
+     "note": "Lady Eagles win at home in Mayfield",
+     "winner": "home"
+    }
+   ],
+   "label": "Girls \u2014 Final \u00b7 Saturday, Dec. 12",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "Evansville Reitz",
+     "connector": "at",
+     "home": "McCracken County",
+     "note": "Lady Mustangs at home in Paducah \u00b7 score not reported yet",
+     "status": "scheduled",
+     "time": "5:30 PM"
+    },
+    {
+     "away": "Trigg County",
+     "connector": "at",
+     "home": "Marshall County",
+     "note": "Lady Marshals at home in Benton \u00b7 tip time TBA \u00b7 score not reported yet",
+     "status": "scheduled",
+     "time": "TBA"
+    }
+   ],
+   "label": "Girls \u2014 Saturday, Dec. 12 \u00b7 No score reported yet",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "Hickman County",
+     "away_score": 46,
+     "connector": "at",
+     "home": "Carlisle County",
+     "home_score": 61,
+     "note": "Comets win at home in Bardwell",
+     "winner": "home"
+    },
+    {
+     "away": "Ballard Memorial",
+     "away_score": 59,
+     "connector": "at",
+     "home": "Christian Fellowship",
+     "home_score": 21,
+     "note": "Bombers roll big on the road",
+     "winner": "away"
+    },
+    {
+     "away": "Fulton County",
+     "away_score": 67,
+     "connector": "at",
+     "home": "Community Christian",
+     "home_score": 56,
+     "note": "Pilots win on the road in Paducah",
+     "winner": "away"
+    },
+    {
+     "away": "Marshall County",
+     "away_score": 25,
+     "connector": "at",
+     "home": "McCracken County",
+     "home_score": 36,
+     "note": "Mustangs close it out at home in Paducah",
+     "winner": "home"
+    },
+    {
+     "away": "Graves County",
+     "away_score": 80,
+     "connector": "at",
+     "home": "St. Mary",
+     "home_score": 70,
+     "note": "Eagles win on the road in Paducah",
+     "winner": "away"
+    }
+   ],
+   "label": "Boys \u2014 Final \u00b7 Friday, Dec. 11",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "Hickman County",
+     "away_score": 38,
+     "connector": "at",
+     "home": "Carlisle County",
+     "home_score": 63,
+     "note": "Lady Comets win big at home in Bardwell",
+     "winner": "home"
+    },
+    {
+     "away": "Ballard Memorial",
+     "away_score": 53,
+     "connector": "at",
+     "home": "Christian Fellowship",
+     "home_score": 15,
+     "note": "Lady Bombers roll big on the road",
+     "winner": "away"
+    },
+    {
+     "away": "Fulton County",
+     "away_score": 54,
+     "connector": "at",
+     "home": "Community Christian",
+     "home_score": 27,
+     "note": "Lady Pilots win big on the road in Paducah",
+     "winner": "away"
+    },
+    {
+     "away": "Calloway County",
+     "away_score": 63,
+     "connector": "at",
+     "home": "Henry County TN",
+     "home_score": 33,
+     "note": "Lady Lakers win big on the road",
+     "winner": "away"
+    },
+    {
+     "away": "Marshall County",
+     "away_score": 48,
+     "connector": "at",
+     "home": "McCracken County",
+     "home_score": 47,
+     "note": "Lady Marshals edge the Lady Mustangs by one in Paducah",
+     "winner": "away"
+    },
+    {
+     "away": "Paducah Tilghman",
+     "away_score": 51,
+     "connector": "at",
+     "home": "Muhlenberg County",
+     "home_score": 60,
+     "note": "Lady Tornado fall on the road",
+     "winner": "home"
+    },
+    {
+     "away": "Graves County",
+     "away_score": 52,
+     "connector": "at",
+     "home": "St. Mary",
+     "home_score": 33,
+     "note": "Lady Eagles win on the road in Paducah",
+     "winner": "away"
+    }
+   ],
+   "label": "Girls \u2014 Final \u00b7 Friday, Dec. 11",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "Calloway County",
+     "connector": "at",
+     "home": "Henry County TN",
+     "note": "Lakers on the road in Tennessee \u00b7 score not reported yet",
+     "status": "scheduled",
+     "time": "7:30 PM"
+    }
+   ],
+   "label": "Boys \u2014 Friday, Dec. 11 \u00b7 No score reported yet",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "Carlisle County",
+     "away_score": 52,
+     "connector": "at",
+     "home": "Paducah Tilghman",
+     "home_score": 60,
+     "note": "Tornado win at home in Paducah",
+     "winner": "home"
+    },
+    {
+     "away": "Murray",
+     "away_score": 90,
+     "connector": "at",
+     "home": "Fulton County",
+     "home_score": 64,
+     "note": "Tigers roll big on the road in Hickman",
+     "winner": "away"
+    },
+    {
+     "away": "Mayfield",
+     "away_score": 75,
+     "connector": "at",
+     "home": "Dawson Springs",
+     "home_score": 25,
+     "note": "Cardinals roll on the road in Dawson Springs",
+     "winner": "away"
+    }
+   ],
+   "label": "Boys \u2014 Final \u00b7 Thursday, Dec. 10",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "Mayfield",
+     "away_score": 49,
+     "connector": "at",
+     "home": "Dawson Springs",
+     "home_score": 23,
+     "note": "Lady Cardinals win on the road in Dawson Springs",
+     "winner": "away"
+    },
+    {
+     "away": "Murray",
+     "away_score": 61,
+     "connector": "at",
+     "home": "Fulton County",
+     "home_score": 40,
+     "note": "Lady Tigers win on the road in Hickman",
+     "winner": "away"
+    },
+    {
+     "away": "Paducah Tilghman",
+     "away_score": 50,
+     "connector": "at",
+     "home": "Fort Campbell",
+     "home_score": 30,
+     "note": "Lady Tornado win on the road at Fort Campbell",
+     "winner": "away"
+    },
+    {
+     "away": "Trigg County",
+     "away_score": 32,
+     "connector": "at",
+     "home": "Graves County",
+     "home_score": 71,
+     "note": "Lady Eagles roll at home in Mayfield",
+     "winner": "home"
+    }
+   ],
+   "label": "Girls \u2014 Final \u00b7 Thursday, Dec. 10",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "Opponent TBA",
+     "connector": "at",
+     "home": "Graves County",
+     "note": "Lady Eagles at home in Mayfield \u00b7 opponent to be announced \u00b7 score not reported yet",
+     "status": "scheduled",
+     "time": "6:00 PM"
+    }
+   ],
+   "label": "Girls \u2014 Thursday, Dec. 10 \u00b7 No score reported yet",
+   "type": "group"
+  },
+  {
+   "games": [],
+   "label": "Wednesday, Dec. 9",
+   "note": "No Region 1 games were played on Wednesday, Dec. 9 \u2014 no finals and no scheduled games on the scoreboard.",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "Graves County",
+     "away_score": 74,
+     "connector": "at",
+     "home": "Calloway County",
+     "home_score": 48,
+     "note": "Eagles win big on the road in Murray",
+     "winner": "away"
+    },
+    {
+     "away": "Marshall County",
+     "away_score": 68,
+     "connector": "at",
+     "home": "Carlisle County",
+     "home_score": 63,
+     "note": "Marshals hold on for a close win on the road in Bardwell",
+     "winner": "away"
+    },
+    {
+     "away": "Murray",
+     "away_score": 95,
+     "connector": "at",
+     "home": "Fulton City",
+     "home_score": 32,
+     "note": "Tigers roll big on the road in Fulton",
+     "winner": "away"
+    },
+    {
+     "away": "Christian Fellowship",
+     "away_score": 48,
+     "connector": "at",
+     "home": "Hickman County",
+     "home_score": 100,
+     "note": "Falcons roll big at home in Clinton",
+     "winner": "home"
+    },
+    {
+     "away": "Community Christian",
+     "away_score": 50,
+     "connector": "at",
+     "home": "McCracken County",
+     "home_score": 86,
+     "note": "Mustangs roll at home in Paducah",
+     "winner": "home"
+    }
+   ],
+   "label": "Boys \u2014 Final \u00b7 Tuesday, Dec. 8",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "Graves County",
+     "away_score": 43,
+     "connector": "at",
+     "home": "Calloway County",
+     "home_score": 62,
+     "note": "Lady Lakers win at home in Murray",
+     "winner": "home"
+    },
+    {
+     "away": "Murray",
+     "away_score": 44,
+     "connector": "at",
+     "home": "Fulton City",
+     "home_score": 14,
+     "note": "Lady Tigers win big on the road in Fulton",
+     "winner": "away"
+    },
+    {
+     "away": "Community Christian",
+     "away_score": 10,
+     "connector": "at",
+     "home": "McCracken County",
+     "home_score": 61,
+     "note": "Lady Mustangs roll at home in Paducah",
+     "winner": "home"
+    },
+    {
+     "away": "Marshall County",
+     "away_score": 59,
+     "connector": "at",
+     "home": "Todd County Central",
+     "home_score": 35,
+     "note": "Lady Marshals win on the road in Elkton",
+     "winner": "away"
+    },
+    {
+     "away": "Mayfield",
+     "away_score": 47,
+     "connector": "at",
+     "home": "Trigg County",
+     "home_score": 49,
+     "note": "Lady Cardinals fall in a close one on the road in Cadiz",
+     "winner": "home"
+    },
+    {
+     "away": "Opponent TBA",
+     "away_score": 17,
+     "connector": "at",
+     "home": "Paducah Tilghman",
+     "home_score": 69,
+     "note": "Lady Tornado roll at home in Paducah",
+     "winner": "home"
+    }
+   ],
+   "label": "Girls \u2014 Final \u00b7 Tuesday, Dec. 8",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "Opponent TBA",
+     "connector": "at",
+     "home": "Fulton County",
+     "note": "Pilots at home in Hickman \u00b7 opponent to be announced \u00b7 score not reported yet",
+     "status": "scheduled",
+     "time": "7:30 PM"
+    }
+   ],
+   "label": "Boys \u2014 Tuesday, Dec. 8 \u00b7 No score reported yet",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "Opponent TBA",
+     "connector": "at",
+     "home": "Fulton County",
+     "note": "Lady Pilots at home in Hickman \u00b7 opponent to be announced \u00b7 score not reported yet",
+     "status": "scheduled",
+     "time": "6:00 PM"
+    },
+    {
+     "away": "Christian Fellowship",
+     "connector": "at",
+     "home": "Hickman County",
+     "note": "Lady Eagles on the road in Clinton \u00b7 score not reported yet",
+     "status": "scheduled",
+     "time": "6:00 PM"
+    }
+   ],
+   "label": "Girls \u2014 Tuesday, Dec. 8 \u00b7 No score reported yet",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "University Heights",
+     "away_score": 58,
+     "connector": "at",
+     "home": "Murray",
+     "home_score": 84,
+     "note": "Tigers roll at home in Murray",
+     "winner": "home"
+    },
+    {
+     "away": "Ballard Memorial",
+     "away_score": 54,
+     "connector": "at",
+     "home": "St. Mary",
+     "home_score": 79,
+     "note": "Vikings win at home in Paducah",
+     "winner": "home"
+    }
+   ],
+   "label": "Boys \u2014 Final \u00b7 Monday, Dec. 7",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "Ballard Memorial",
+     "away_score": 47,
+     "connector": "at",
+     "home": "St. Mary",
+     "home_score": 56,
+     "note": "Lady Vikings win at home in Paducah",
+     "winner": "home"
+    },
+    {
+     "away": "Carlisle County",
+     "away_score": 48,
+     "connector": "at",
+     "home": "Mayfield",
+     "home_score": 38,
+     "note": "Lady Comets win on the road at Mayfield",
+     "winner": "away"
+    }
+   ],
+   "label": "Girls \u2014 Final \u00b7 Monday, Dec. 7",
+   "type": "group"
+  },
+  {
+   "text": "Still awaiting a reported score from Monday, Dec. 7: Girls \u2014 Vienna/Goreville (IL) at Paducah Tilghman (6:00 PM).",
+   "type": "note"
+  },
+  {
+   "games": [],
+   "label": "Sunday, Dec. 6",
+   "note": "No Region 1 games were played on Sunday, Dec. 6 \u2014 no finals and no scheduled games on the scoreboard.",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "North Hardin",
+     "away_score": 86,
+     "connector": "at",
+     "home": "St. Mary",
+     "home_score": 83,
+     "note": "Trojans edge the Vikings in a close one in Paducah",
+     "winner": "away"
+    },
+    {
+     "away": "Crittenden County",
+     "away_score": 34,
+     "connector": "at",
+     "home": "Mayfield",
+     "home_score": 82,
+     "note": "Cardinals run away from the Rockets at home",
+     "winner": "home"
+    },
+    {
+     "away": "Lake County (TN)",
+     "away_score": 76,
+     "connector": "at",
+     "home": "Fulton County",
+     "home_score": 99,
+     "note": "Pilots pour it on at home in Hickman",
+     "winner": "home"
+    },
+    {
+     "away": "Graves County",
+     "away_score": 67,
+     "connector": "at",
+     "home": "Bullitt Central",
+     "home_score": 60,
+     "note": "Eagles win on the road in Shepherdsville",
+     "winner": "away"
+    }
+   ],
+   "label": "Boys \u2014 Final \u00b7 Saturday, Dec. 5",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "Carlisle County",
+     "away_score": 39,
+     "connector": "vs",
+     "home": "Marshall County",
+     "home_score": 66,
+     "note": "Lady Marshals pull away in Benton",
+     "winner": "home"
+    },
+    {
+     "away": "Lyon County",
+     "away_score": 64,
+     "connector": "at",
+     "home": "Calloway County",
+     "home_score": 66,
+     "note": "Lady Lakers hold off Lyon County in Murray",
+     "winner": "home"
+    },
+    {
+     "away": "McCracken County",
+     "away_score": 56,
+     "connector": "at",
+     "home": "Daviess County",
+     "home_score": 40,
+     "note": "Lady Mustangs win on the road in Owensboro to move to 3\u20130",
+     "winner": "away"
+    },
+    {
+     "away": "Lake County (TN)",
+     "away_score": 55,
+     "connector": "at",
+     "home": "Fulton County",
+     "home_score": 30,
+     "note": "Lady Falcons handle the Lady Pilots in Hickman",
+     "winner": "away"
+    }
+   ],
+   "label": "Girls \u2014 Final \u00b7 Saturday, Dec. 5",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "Triad",
+     "connector": "at",
+     "home": "Murray",
+     "note": "Tigers host Triad at home \u00b7 score not reported yet",
+     "status": "scheduled",
+     "time": "2:15 PM"
+    },
+    {
+     "away": "Charleston",
+     "connector": "vs",
+     "home": "McCracken County",
+     "note": "Mustangs take on Charleston at Vienna \u00b7 score not reported yet",
+     "status": "scheduled",
+     "time": "3:30 PM"
+    },
+    {
+     "away": "Dyer County (TN)",
+     "connector": "at",
+     "home": "Calloway County",
+     "note": "Lakers host a Tennessee border matchup in Murray \u00b7 score not reported yet",
+     "status": "scheduled",
+     "time": "5:30 PM"
+    },
+    {
+     "away": "Clarksville (TN)",
+     "connector": "at",
+     "home": "Marshall County",
+     "note": "Marshals at home in Benton \u00b7 score not reported yet",
+     "status": "scheduled",
+     "time": "7:30 PM"
+    },
+    {
+     "away": "McLean County",
+     "connector": "at",
+     "home": "Christian Fellowship",
+     "note": "Eagles host the Cougars in Benton \u00b7 tip time TBA \u00b7 score not reported yet",
+     "status": "scheduled",
+     "time": "TBA"
+    }
+   ],
+   "label": "Boys \u2014 Saturday, Dec. 5 \u00b7 No score reported yet",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "Opponent TBA",
+     "connector": "at",
+     "home": "Murray",
+     "note": "Lady Tigers at home in Murray \u00b7 opponent to be announced \u00b7 score not reported yet",
+     "status": "scheduled",
+     "time": "1:30 PM"
+    }
+   ],
+   "label": "Girls \u2014 Saturday, Dec. 5 \u00b7 No score reported yet",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "Fulton City",
+     "away_score": 20,
+     "connector": "vs",
+     "home": "Ballard Memorial",
+     "home_score": 77,
+     "note": "Bombers roll in Barlow",
+     "winner": "home"
+    },
+    {
+     "away": "Mayfield",
+     "away_score": 64,
+     "connector": "at",
+     "home": "Fulton County",
+     "home_score": 40,
+     "note": "Cardinals handle the Pilots on the road in Hickman",
+     "winner": "away"
+    },
+    {
+     "away": "Livingston Central",
+     "away_score": 64,
+     "connector": "at",
+     "home": "Christian Fellowship",
+     "home_score": 49,
+     "note": "Cardinals top the Eagles in Benton",
+     "winner": "away"
+    },
+    {
+     "away": "McCallie (TN)",
+     "away_score": 55,
+     "connector": "vs",
+     "home": "Marshall County",
+     "home_score": 44,
+     "note": "Marshals fall to the Tennessee visitors at the Hoopfest in Benton",
+     "winner": "away"
+    },
+    {
+     "away": "Huntsville (AL)",
+     "away_score": 68,
+     "connector": "vs",
+     "home": "McCracken County",
+     "home_score": 62,
+     "note": "Mustangs come up short in the 10:00 PM Hoopfest game at Marshall County",
+     "winner": "away"
+    }
+   ],
+   "label": "Boys \u2014 Final \u00b7 Friday, Dec. 4",
+   "type": "group"
+  },
+  {
+   "games": [
+    {
+     "away": "Fulton City",
+     "away_score": 16,
+     "connector": "vs",
+     "home": "Ballard Memorial",
+     "home_score": 60,
+     "note": "Lady Bombers cruise in Barlow",
+     "winner": "home"
+    },
+    {
+     "away": "Mayfield",
+     "away_score": 59,
+     "connector": "at",
+     "home": "Fulton County",
+     "home_score": 19,
+     "note": "Lady Cardinals win big on the road in Hickman",
+     "winner": "away"
+    },
+    {
+     "away": "McCracken County",
+     "away_score": 41,
+     "connector": "vs",
+     "home": "Henderson County",
+     "home_score": 40,
+     "note": "Lady Mustangs survive a one-point thriller in Paducah",
+     "winner": "away"
+    },
+    {
+     "away": "Union City (TN)",
+     "away_score": 42,
+     "connector": "vs",
+     "home": "Calloway County",
+     "home_score": 64,
+     "note": "Lady Lakers handle the Tennessee visitors in Murray",
+     "winner": "home"
+    },
+    {
+     "away": "Livingston Central",
+     "away_score": 70,
+     "connector": "at",
+     "home": "Christian Fellowship",
+     "home_score": 28,
+     "note": "Lady Cardinals roll past the Eagles in Benton",
+     "winner": "away"
+    },
+    {
+     "away": "Crittenden County",
+     "away_score": 52,
+     "connector": "vs",
+     "home": "Murray",
+     "home_score": 47,
+     "note": "Lady Rockets edge the Lady Tigers",
+     "winner": "away"
+    }
+   ],
+   "label": "Girls \u2014 Final \u00b7 Friday, Dec. 4",
+   "type": "group"
+  },
+  {
+   "text": "Score not reported yet for this Dec. 4 game: Boys \u2014 Union City (TN) at Calloway County (7:30 PM).",
+   "type": "note"
+  }
+ ],
+ "finals_lede": "Tuesday, December 29, Monday, December 28, Sunday, December 27, Saturday, December 26, Wednesday, December 23, Tuesday, December 22, Monday, December 21, Sunday, December 20, Saturday, December 19, Friday, December 18, Thursday, December 17, Tuesday, December 15, Monday, December 14, Saturday, December 12, Friday, December 11, Thursday, December 10, Tuesday, December 8, Monday, December 7, Saturday, December 5 and Friday, December 4, 2026 \u2014 Region 1 results via the Kentucky High School Sports scoreboard. A few games from those dates still have no score reported \u2014 they\u2019re listed below the finals.",
+ "today": {
+  "boys": [
+   {
+    "away": "Murray",
+    "connector": "vs",
+    "home": "Webster County",
+    "note": "Tigers face Webster County in the Planet Fitness Christmas Tournament at Central Hardin \u00b7 12:00 PM ET",
+    "status": "scheduled",
+    "time": "11:00 AM"
+   },
+   {
+    "away": "Calloway County",
+    "connector": "vs",
+    "home": "Greenbrier (TN)",
+    "note": "Lakers face Greenbrier (TN) in the Big M Christmas Classic at East Robertson",
+    "status": "scheduled",
+    "time": "11:30 AM"
+   },
+   {
+    "away": "Carlisle County",
+    "connector": "vs",
+    "home": "Opponent TBA",
+    "note": "Comets in the H&H Holiday Hoopfest third-place game at Logan County \u00b7 opponent Logan County or Montgomery Bell Academy (TN)",
+    "status": "scheduled",
+    "time": "3:45 PM"
+   },
+   {
+    "away": "Caldwell County",
+    "connector": "at",
+    "home": "Ballard Memorial",
+    "note": "Bombers host Caldwell County for the Newton's Bomber Christmas Classic championship in Barlow",
+    "status": "scheduled",
+    "time": "5:15 PM"
+   },
+   {
+    "away": "Paducah Tilghman",
+    "connector": "vs",
+    "home": "Bradford (TN)",
+    "note": "Blue Tornado face Bradford (TN) in the Dynamix Christmas HoopFest at Westview in Martin",
+    "status": "scheduled",
+    "time": "7:00 PM"
+   },
+   {
+    "away": "Mayfield",
+    "connector": "vs",
+    "home": "Opponent TBA",
+    "note": "Cardinals in the Smoky Mountain Winter Classic in Gatlinburg, TN \u00b7 opponent and tip time to be announced",
+    "status": "scheduled",
+    "time": "TBA"
+   }
+  ],
+  "girls": [
+   {
+    "away": "Marshall County",
+    "connector": "at",
+    "home": "Owensboro",
+    "note": "Lady Marshals on the road at Owensboro",
+    "status": "scheduled",
+    "time": "2:00 PM"
+   },
+   {
+    "away": "St. Mary",
+    "connector": "vs",
+    "home": "Taylor County",
+    "note": "Lady Vikings face Taylor County in the Lady Invitational of the South fifth-place game at Allen County-Scottsville",
+    "status": "scheduled",
+    "time": "2:30 PM"
+   },
+   {
+    "away": "Calloway County",
+    "connector": "vs",
+    "home": "Stephenville (TX)",
+    "note": "Lady Lakers face Stephenville (TX) in the KSA Holiday Tournament third-place game in Orlando \u00b7 3:30 PM ET",
+    "status": "scheduled",
+    "time": "2:30 PM"
+   },
+   {
+    "away": "Paducah Tilghman",
+    "connector": "at",
+    "home": "Stewart County (TN)",
+    "note": "Lady Tornado on the road at Stewart County (TN)",
+    "status": "scheduled",
+    "time": "3:30 PM"
+   },
+   {
+    "away": "Carlisle County",
+    "connector": "at",
+    "home": "Logan County",
+    "note": "Lady Comets at Logan County for the H&H Holiday Hoopfest championship",
+    "status": "scheduled",
+    "time": "5:30 PM"
+   }
+  ]
+ },
+ "today_label": "Wednesday, December 30, 2026",
+ "today_lede": "Wednesday, December 30, 2026 \u2014 six Region 1 boys games and five girls games found so far. Times are Central.",
+ "updated_as_of": "Wednesday, December 30, 2026, 12:53 AM CT"
 }
