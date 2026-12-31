@@ -3,6 +3,130 @@
     {
       "games": [
         {
+          "away": "Murray",
+          "away_score": 60,
+          "connector": "vs",
+          "home": "Webster County",
+          "home_score": 65,
+          "note": "Tigers fall to Webster County in the Planet Fitness Christmas Tournament at Central Hardin",
+          "winner": "home"
+        },
+        {
+          "away": "Calloway County",
+          "away_score": 44,
+          "connector": "vs",
+          "home": "Greenbrier (TN)",
+          "home_score": 38,
+          "note": "Lakers beat Greenbrier (TN) in the Big M Christmas Classic at East Robertson",
+          "winner": "away"
+        },
+        {
+          "away": "Carlisle County",
+          "away_score": 52,
+          "connector": "vs",
+          "home": "Logan County",
+          "home_score": 39,
+          "note": "Comets beat Logan County in the H&H Holiday Hoopfest third-place game at Logan County",
+          "winner": "away"
+        },
+        {
+          "away": "Caldwell County",
+          "away_score": 66,
+          "connector": "at",
+          "home": "Ballard Memorial",
+          "home_score": 46,
+          "note": "Bombers fall to Caldwell County in the Newton's Bomber Christmas Classic championship in Barlow",
+          "winner": "away"
+        },
+        {
+          "away": "Mayfield",
+          "away_score": 76,
+          "connector": "vs",
+          "home": "Lewis County (TN)",
+          "home_score": 67,
+          "note": "Cardinals beat Lewis County (TN) in the Smoky Mountain Winter Classic in Gatlinburg, TN",
+          "winner": "away"
+        }
+      ],
+      "label": "Boys \u2014 Final \u00b7 Wednesday, Dec. 30",
+      "type": "group"
+    },
+    {
+      "games": [
+        {
+          "away": "Paducah Tilghman",
+          "connector": "vs",
+          "home": "Bradford (TN)",
+          "note": "Blue Tornado face Bradford (TN) in the Dynamix Christmas HoopFest at Westview in Martin \u00b7 score not reported yet",
+          "status": "scheduled",
+          "time": "7:00 PM"
+        },
+        {
+          "away": "McCracken County",
+          "connector": "vs",
+          "home": "Louisville Central",
+          "note": "Mustangs face Louisville Central at Franklin-Simpson \u00b7 score not reported yet",
+          "status": "scheduled",
+          "time": "4:00 PM"
+        }
+      ],
+      "label": "Boys \u2014 Wednesday, Dec. 30 \u00b7 No score reported yet",
+      "type": "group"
+    },
+    {
+      "games": [
+        {
+          "away": "Marshall County",
+          "away_score": 85,
+          "connector": "at",
+          "home": "Owensboro",
+          "home_score": 30,
+          "note": "Lady Marshals roll big on the road at Owensboro",
+          "winner": "away"
+        },
+        {
+          "away": "St. Mary",
+          "away_score": 54,
+          "connector": "vs",
+          "home": "Taylor County",
+          "home_score": 80,
+          "note": "Lady Vikings fall to Taylor County in the Lady Invitational of the South fifth-place game at Allen County-Scottsville",
+          "winner": "home"
+        },
+        {
+          "away": "Calloway County",
+          "away_score": 43,
+          "connector": "vs",
+          "home": "Stephenville (TX)",
+          "home_score": 25,
+          "note": "Lady Lakers beat Stephenville (TX) in the KSA Holiday Tournament third-place game in Orlando",
+          "winner": "away"
+        },
+        {
+          "away": "Paducah Tilghman",
+          "away_score": 38,
+          "connector": "at",
+          "home": "Stewart County (TN)",
+          "home_score": 60,
+          "note": "Lady Tornado fall on the road at Stewart County (TN)",
+          "winner": "home"
+        },
+        {
+          "away": "Carlisle County",
+          "away_score": 48,
+          "connector": "at",
+          "home": "Logan County",
+          "home_score": 51,
+          "note": "Lady Comets fall to Logan County in the H&H Holiday Hoopfest championship at Logan County",
+          "winner": "home"
+        }
+      ],
+      "label": "Girls \u2014 Final \u00b7 Wednesday, Dec. 30",
+      "type": "group"
+    },
+    {
+      "games": [
+        {
           "away": "Calloway County",
           "away_score": 51,
           "connector": "vs",
@@ -2178,130 +2302,12 @@
       "type": "note"
     }
   ],
-  "finals_lede": "Tuesday, December 29, Monday, December 28, Sunday, December 27, Saturday, December 26, Wednesday, December 23, Tuesday, December 22, Monday, December 21, Sunday, December 20, Saturday, December 19, Friday, December 18, Thursday, December 17, Tuesday, December 15, Monday, December 14, Saturday, December 12, Friday, December 11, Thursday, December 10, Tuesday, December 8, Monday, December 7, Saturday, December 5 and Friday, December 4, 2026 \u2014 Region 1 results via the Kentucky High School Sports scoreboard. A few games from those dates still have no score reported \u2014 they\u2019re listed below the finals.",
+  "finals_lede": "Wednesday, December 30, Tuesday, December 29, Monday, December 28, Sunday, December 27, Saturday, December 26, Wednesday, December 23, Tuesday, December 22, Monday, December 21, Sunday, December 20, Saturday, December 19, Friday, December 18, Thursday, December 17, Tuesday, December 15, Monday, December 14, Saturday, December 12, Friday, December 11, Thursday, December 10, Tuesday, December 8, Monday, December 7, Saturday, December 5 and Friday, December 4, 2026 \u2014 Region 1 results via the Kentucky High School Sports scoreboard. A few games from those dates still have no score reported \u2014 they\u2019re listed below the finals.",
   "today": {
-    "boys": [
-      {
-        "away": "Murray",
-        "away_score": 60,
-        "connector": "vs",
-        "home": "Webster County",
-        "home_score": 65,
-        "note": "Tigers fall to Webster County in the Planet Fitness Christmas Tournament at Central Hardin",
-        "status": "final",
-        "winner": "home"
-      },
-      {
-        "away": "Calloway County",
-        "away_score": 44,
-        "connector": "vs",
-        "home": "Greenbrier (TN)",
-        "home_score": 38,
-        "note": "Lakers beat Greenbrier (TN) in the Big M Christmas Classic at East Robertson",
-        "status": "final",
-        "winner": "away"
-      },
-      {
-        "away": "Carlisle County",
-        "away_score": 52,
-        "connector": "vs",
-        "home": "Logan County",
-        "home_score": 39,
-        "note": "Comets beat Logan County in the H&H Holiday Hoopfest third-place game at Logan County",
-        "status": "final",
-        "winner": "away"
-      },
-      {
-        "away": "Caldwell County",
-        "away_score": 66,
-        "connector": "at",
-        "home": "Ballard Memorial",
-        "home_score": 46,
-        "note": "Bombers fall to Caldwell County in the Newton's Bomber Christmas Classic championship in Barlow",
-        "status": "final",
-        "winner": "away"
-      },
-      {
-        "away": "Paducah Tilghman",
-        "connector": "vs",
-        "home": "Bradford (TN)",
-        "note": "Blue Tornado face Bradford (TN) in the Dynamix Christmas HoopFest at Westview in Martin",
-        "status": "scheduled",
-        "time": "7:00 PM"
-      },
-      {
-        "away": "Mayfield",
-        "away_score": 76,
-        "connector": "vs",
-        "home": "Lewis County (TN)",
-        "home_score": 67,
-        "note": "Cardinals beat Lewis County (TN) in the Smoky Mountain Winter Classic in Gatlinburg, TN",
-        "status": "final",
-        "winner": "away"
-      },
-      {
-        "away": "McCracken County",
-        "connector": "vs",
-        "home": "Louisville Central",
-        "note": "Mustangs face Louisville Central at Franklin-Simpson",
-        "status": "scheduled",
-        "time": "4:00 PM"
-      }
-    ],
-    "girls": [
-      {
-        "away": "Marshall County",
-        "away_score": 85,
-        "connector": "at",
-        "home": "Owensboro",
-        "home_score": 30,
-        "note": "Lady Marshals roll big on the road at Owensboro",
-        "status": "final",
-        "winner": "away"
-      },
-      {
-        "away": "St. Mary",
-        "away_score": 54,
-        "connector": "vs",
-        "home": "Taylor County",
-        "home_score": 80,
-        "note": "Lady Vikings fall to Taylor County in the Lady Invitational of the South fifth-place game at Allen County-Scottsville",
-        "status": "final",
-        "winner": "home"
-      },
-      {
-        "away": "Calloway County",
-        "away_score": 43,
-        "connector": "vs",
-        "home": "Stephenville (TX)",
-        "home_score": 25,
-        "note": "Lady Lakers beat Stephenville (TX) in the KSA Holiday Tournament third-place game in Orlando",
-        "status": "final",
-        "winner": "away"
-      },
-      {
-        "away": "Paducah Tilghman",
-        "away_score": 38,
-        "connector": "at",
-        "home": "Stewart County (TN)",
-        "home_score": 60,
-        "note": "Lady Tornado fall on the road at Stewart County (TN)",
-        "status": "final",
-        "winner": "home"
-      },
-      {
-        "away": "Carlisle County",
-        "away_score": 48,
-        "connector": "at",
-        "home": "Logan County",
-        "home_score": 51,
-        "note": "Lady Comets fall to Logan County in the H&H Holiday Hoopfest championship at Logan County",
-        "status": "final",
-        "winner": "home"
-      }
-    ]
+    "boys": [],
+    "girls": []
   },
-  "today_label": "Wednesday, December 30, 2026",
-  "today_lede": "Wednesday, December 30, 2026 \u2014 seven Region 1 boys games and five girls games found so far. Times are Central.",
-  "updated_as_of": "Wednesday, December 30, 2026, 10:19 PM CT"
+  "today_label": "Thursday, December 31, 2026",
+  "today_lede": "Thursday, December 31, 2026 \u2014 no Region 1 boys or girls games found so far. Times are Central.",
+  "updated_as_of": "Thursday, December 31, 2026, 12:49 AM CT"
 }
