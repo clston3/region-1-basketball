@@ -2208,11 +2208,13 @@
       },
       {
         "away": "Carlisle County",
+        "away_score": 52,
         "connector": "vs",
         "home": "Logan County",
-        "note": "Comets face Logan County in the H&H Holiday Hoopfest third-place game at Logan County",
-        "status": "scheduled",
-        "time": "3:45 PM"
+        "home_score": 39,
+        "note": "Comets beat Logan County in the H&H Holiday Hoopfest third-place game at Logan County",
+        "status": "final",
+        "winner": "away"
       },
       {
         "away": "Caldwell County",
@@ -2298,5 +2300,5 @@
   },
   "today_label": "Wednesday, December 30, 2026",
   "today_lede": "Wednesday, December 30, 2026 \u2014 seven Region 1 boys games and five girls games found so far. Times are Central.",
-  "updated_as_of": "Wednesday, December 30, 2026, 5:48 PM CT"
+  "updated_as_of": "Wednesday, December 30, 2026, 6:35 PM CT"
 }
