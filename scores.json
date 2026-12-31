@@ -82,23 +82,18 @@
           "home_score": 101,
           "note": "Vikings fall to Lexington Christian in the Central Bank Jim Rose Classic at Lexington Christian · Jude Harmon 25 points",
           "winner": "home"
+        },
+        {
+          "away": "Fulton City",
+          "away_score": 54,
+          "connector": "at",
+          "home": "Christian Fellowship",
+          "home_score": 69,
+          "note": "Eagles beat Fulton City at home",
+          "winner": "home"
         }
       ],
       "label": "Boys — Final · Tuesday, Dec. 29",
-      "type": "group"
-    },
-    {
-      "games": [
-        {
-          "away": "Fulton City",
-          "connector": "at",
-          "home": "Christian Fellowship",
-          "note": "Bulldogs on the road at Christian Fellowship · final score not reported yet (last reported Christian Fellowship 25, Fulton City 18 in the 2nd quarter)",
-          "status": "scheduled",
-          "time": "4:30 PM"
-        }
-      ],
-      "label": "Boys — Tuesday, Dec. 29 · No score reported yet",
       "type": "group"
     },
     {
@@ -2306,5 +2301,5 @@
   },
   "today_label": "Wednesday, December 30, 2026",
   "today_lede": "Wednesday, December 30, 2026 — seven Region 1 boys games and five girls games found so far. Times are Central.",
-  "updated_as_of": "Wednesday, December 30, 2026, 8:37 PM CT"
+  "updated_as_of": "Wednesday, December 30, 2026, 9:21 PM CT"
 }
