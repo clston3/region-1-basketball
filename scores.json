@@ -2254,11 +2254,13 @@
     "girls": [
       {
         "away": "Marshall County",
+        "away_score": 85,
         "connector": "at",
         "home": "Owensboro",
-        "note": "Lady Marshals on the road at Owensboro",
-        "status": "scheduled",
-        "time": "2:00 PM"
+        "home_score": 30,
+        "note": "Lady Marshals roll big on the road at Owensboro",
+        "status": "final",
+        "winner": "away"
       },
       {
         "away": "St. Mary",
@@ -2290,15 +2292,17 @@
       },
       {
         "away": "Carlisle County",
+        "away_score": 48,
         "connector": "at",
         "home": "Logan County",
-        "note": "Lady Comets at Logan County for the H&H Holiday Hoopfest championship",
-        "status": "scheduled",
-        "time": "5:30 PM"
+        "home_score": 51,
+        "note": "Lady Comets fall to Logan County in the H&H Holiday Hoopfest championship at Logan County",
+        "status": "final",
+        "winner": "home"
       }
     ]
   },
   "today_label": "Wednesday, December 30, 2026",
   "today_lede": "Wednesday, December 30, 2026 \u2014 seven Region 1 boys games and five girls games found so far. Times are Central.",
-  "updated_as_of": "Wednesday, December 30, 2026, 6:35 PM CT"
+  "updated_as_of": "Wednesday, December 30, 2026, 7:34 PM CT"
 }
