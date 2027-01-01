@@ -95,7 +95,7 @@
         },
         {
           "away": "Calloway County",
-          "away_score": 45,
+          "away_score": 43,
           "connector": "vs",
           "home": "Stephenville (TX)",
           "home_score": 25,
@@ -2309,5 +2309,5 @@
   },
   "today_label": "Thursday, December 31, 2026",
   "today_lede": "Thursday, December 31, 2026 \u2014 no Region 1 boys or girls games found so far. Times are Central.",
-  "updated_as_of": "Thursday, December 31, 2026, 6:34 PM CT"
+  "updated_as_of": "Thursday, December 31, 2026, 6:48 PM CT"
 }
