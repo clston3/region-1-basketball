@@ -1,6 +1,12 @@
 {
   "finals": [
     {
+      "games": [],
+      "label": "Thursday, Dec. 31",
+      "note": "No Region 1 games were played on Thursday, Dec. 31.",
+      "type": "group"
+    },
+    {
       "games": [
         {
           "away": "Murray",
@@ -2307,7 +2313,7 @@
     "boys": [],
     "girls": []
   },
-  "today_label": "Thursday, December 31, 2026",
-  "today_lede": "Thursday, December 31, 2026 \u2014 no Region 1 boys or girls games found so far. Times are Central.",
-  "updated_as_of": "Thursday, December 31, 2026, 6:48 PM CT"
+  "today_label": "Friday, January 1, 2027",
+  "today_lede": "Friday, January 1, 2027 \u2014 no Region 1 boys or girls games found so far. Times are Central.",
+  "updated_as_of": "Friday, January 1, 2027, 12:49 AM CT"
 }
